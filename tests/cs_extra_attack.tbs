@@ -1,0 +1,349 @@
+# mod-custom-spells: 901102 Extra Attack never swings at the player or a friend.
+# Abilities of the melee class proc it as well, Recklessness (1719, on the
+# warrior himself) and Sunder Armor (7386, no damage) included. The helper
+# 901108 has no victim of its own: the core takes the enemy damaged last and,
+# without one, the current selection. Until 2026-12-26 the extra swing of
+# Recklessness hit the warrior himself while he was his own target (raid lab,
+# 84 times, up to 57 % of his health), and a selected friend in melee range.
+# The proc has a 25 % chance and a 1 s cooldown: 30 casts without one happen
+# once in 5,600 runs. Test ground as in cs_global.tbs (map 13, AoE Training
+# Dummies 920018, which take no damage); spell 0 in the spell log = swings.
+name    Custom spells - Extra Attack finds the enemy
+timeout 260s
+
+bot gl warrior slot=4
+bot fr warrior slot=5
+
+place 13 -279 150 -423.2 0
+require gl alive
+require fr alive
+pick d1 creature:920018 near gl
+require d1 exists
+do gm target gl
+as gm .unlearn 901101
+as gm .unlearn 901103
+as gm .unlearn 901104
+do gl learn 2458
+do gl learn 1719
+do gl learn 7386
+do gl learn 901102
+as gm .additem 25
+wait 500ms
+do gl equip 25
+do gl cast 2458 triggered
+wait 1s
+
+# ----------------------------------------------------------------------
+log The warrior has himself selected: Recklessness, on himself, hits nobody
+do gl target gl
+spelllog start
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+spelllog stop
+expect gl spell 1719 casts >= 30
+expect gl spell 901108 casts == 0
+expect gl spell 0 hits == 0
+expect gl health == 100%
+
+# ----------------------------------------------------------------------
+do gl reset
+log A friend in melee range is selected: Recklessness hits nobody
+do fr goto -278 150 -423.2
+wait 500ms
+do gl target fr
+spelllog start
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+as gm .cooldown
+do gl cast 1719
+wait 1600ms
+spelllog stop
+expect gl spell 1719 casts >= 30
+expect gl spell 901108 casts == 0
+expect gl spell 0 hits == 0
+expect fr health == 100%
+expect fr outofcombat
+
+# ----------------------------------------------------------------------
+do gl reset
+do fr reset
+log A friend is selected, Sunder Armor goes to the dummy: the extra swing hits the dummy
+do gl approach d1
+wait 500ms
+do fr approach gl
+wait 500ms
+do gl target fr
+spelllog start
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+as gm .modify rage 100
+do gl cast 7386 on d1
+wait 1600ms
+spelllog stop
+expect gl spell 7386 casts >= 30
+expect gl spell 901108 casts >= 1
+expect fr health == 100%
+expect fr outofcombat
+
+cleanup
+do gl stop
+do gm target gl
+as gm .unlearn 901102

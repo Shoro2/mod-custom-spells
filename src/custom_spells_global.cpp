@@ -81,10 +81,20 @@ class spell_custom_global_kill_heal : public AuraScript
 //  to grant 1 extra attack. Uses SPELL_AURA_ADD_EXTRA_ATTACKS
 //  in DBC for the melee part. C++ proc handler prevents
 //  recursive procs by checking triggered flag.
+//  Only an enemy is hit again: melee-class abilities cast on
+//  oneself (Recklessness) proc as well.
 // ============================================================
 class spell_custom_global_extra_attack : public AuraScript
 {
     PrepareAuraScript(spell_custom_global_extra_attack);
+
+    bool CheckProc(ProcEventInfo& eventInfo)
+    {
+        Unit* player = GetTarget();
+        Unit* target = eventInfo.GetActionTarget();
+        return player && target && target != player && target->IsAlive()
+            && player->IsValidAttackTarget(target);
+    }
 
     void HandleProc(AuraEffect const* /*aurEff*/, ProcEventInfo& eventInfo)
     {
@@ -111,12 +121,16 @@ class spell_custom_global_extra_attack : public AuraScript
         if (!target || !target->IsAlive())
             return;
 
-        // Grant 1 extra melee attack via helper spell (SPELL_EFFECT_ADD_EXTRA_ATTACKS)
+        // Grant 1 extra melee attack via helper spell (SPELL_EFFECT_ADD_EXTRA_ATTACKS).
+        // The helper names no victim and the core takes the unit damaged last, or the
+        // current selection after an ability without damage - which may be a friend.
+        player->SetLastDamagedTargetGuid(target->GetGUID());
         player->CastSpell(player, SPELL_GLOBAL_EXTRA_ATTACK_HELPER, true);
     }
 
     void Register() override
     {
+        DoCheckProc += AuraCheckProcFn(spell_custom_global_extra_attack::CheckProc);
         OnEffectProc += AuraEffectProcFn(spell_custom_global_extra_attack::HandleProc,
             EFFECT_0, SPELL_AURA_DUMMY);
     }
