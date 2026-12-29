@@ -49,6 +49,8 @@ as gm .additem 36528
 do ro equip 25
 do ro equip 36528
 require ro worn 25
+# an untrained sword (skill 1 of 400) is blocked by every fifth enemy and then deals nothing
+as gm .maxskill
 require ro worn 36528
 as gm .aura 59756
 as gm .aura 62627

@@ -73,6 +73,10 @@ do ro learn 48657
 do ro destroy 2139
 as gm .additem 2139
 do ro equip 2139
+# cs_r3_rogue leaves its off hand empty
+do ro destroy 50055
+as gm .additem 50055
+do ro equip 50055
 as gm .aura 59756
 as gm .aura 62627
 waitfor ro aura 62627 timeout 2s
