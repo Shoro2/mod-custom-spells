@@ -18,6 +18,7 @@
 #include "custom_spells_common.h"
 #include "Pet.h"
 #include "TemporarySummon.h"
+#include "WorldConfig.h"
 
 // ============================================================
 //  NON-CLASS GLOBAL SPELLS (901100-901199)

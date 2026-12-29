@@ -16,6 +16,7 @@
  */
 
 #include "custom_spells_common.h"
+#include "SpellHistory.h"
 
 // ============================================================
 //  Druid spells of the concept revision of 2026-10-08 (share-public
@@ -134,7 +135,7 @@ class spell_custom_bal_sf_cd_reduce : public AuraScript
         // 48505, and the top rank alone never moved; report 2026-10-29)
         for (uint32 rank = sSpellMgr->GetFirstSpellInChain(SPELL_STARFALL_R2); rank;
             rank = sSpellMgr->GetNextSpellInChain(rank))
-            player->ModifySpellCooldown(rank, -1000);
+            player->GetSpellHistory()->ModifyCooldown(rank, -1000);
     }
 
     void Register() override

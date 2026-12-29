@@ -17,6 +17,7 @@
 
 #include "custom_spells_common.h"
 #include "AllSpellScript.h"
+#include "SpellHistory.h"
 
 // ============================================================
 //  Mage spells of the third concept list, wave 2 (share-public
@@ -377,7 +378,7 @@ class spell_custom_mage_blink_through : public SpellScript
         if (!through)
             return;
 
-        player->RemoveSpellCooldown(SPELL_BLINK, true);
+        player->GetSpellHistory()->ResetCooldown(SPELL_BLINK, true);
         if (Aura* strain = player->GetAura(SPELL_MAGE_ARC_BLINK_STRAIN))
             strain->ModStackAmount(1);
         else
@@ -878,7 +879,7 @@ public:
 
         state->Spent -= MAGE_OVERFLOW_MANA;
         player->CastSpell(player, SPELL_MAGE_ARC_OVERFLOW_EXPLOSION, true);
-        player->RemoveSpellCooldown(SPELL_MAGE_BLINK, true);
+        player->GetSpellHistory()->ResetCooldown(SPELL_MAGE_BLINK, true);
     }
 };
 
@@ -1027,7 +1028,7 @@ public:
         if (!player || !player->HasAura(SPELL_MAGE_FIRE_FBLAST_GCD_PASSIVE))
             return;
 
-        player->GetGlobalCooldownMgr().CancelGlobalCooldown(spellInfo);
+        player->GetSpellHistory()->CancelGlobalCooldown(spellInfo);
     }
 };
 

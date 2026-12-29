@@ -18,6 +18,7 @@
 #include "custom_spells_common.h"
 #include "AllSpellScript.h"
 #include "GlobalScript.h"
+#include "SpellHistory.h"
 
 #include <algorithm>
 #include <map>
@@ -599,13 +600,13 @@ public:
 
         Player* player = caster->ToPlayer();
         if (!player || !player->HasAura(SPELL_ROG_SUB_DANCE_FLOW_AURA)
-            || !player->GetGlobalCooldownMgr().HasGlobalCooldown(spellInfo))
+            || !player->GetSpellHistory()->HasGlobalCooldown(spellInfo))
             return;
 
         int32 gcd = int32(spellInfo->StartRecoveryTime);
         player->ApplySpellMod(spellInfo->Id, SPELLMOD_GLOBAL_COOLDOWN, gcd, spell);
         gcd = std::clamp(gcd, DANCE_GCD_FLOOR_MS, CORE_GCD_MAX_MS);
-        player->GetGlobalCooldownMgr().AddGlobalCooldown(spellInfo, uint32(gcd));
+        player->GetSpellHistory()->AddGlobalCooldown(spellInfo, uint32(gcd));
     }
 };
 

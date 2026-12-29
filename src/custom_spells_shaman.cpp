@@ -17,6 +17,7 @@
 
 #include "custom_spells_common.h"
 #include "AllCreatureScript.h"
+#include "SpellHistory.h"
 #include "Totem.h"
 
 // Re-entrancy guard for the Lava Burst hooks (overload / charges / spread-FS).
@@ -849,7 +850,7 @@ class spell_custom_ele_fs_reset_lvb : public AuraScript
         for (uint32 rankId = sSpellMgr->GetFirstSpellInChain(SPELL_LAVA_BURST_R1);
             rankId; rankId = sSpellMgr->GetNextSpellInChain(rankId))
             if (player->HasSpell(rankId))
-                player->RemoveSpellCooldown(rankId, true);
+                player->GetSpellHistory()->ResetCooldown(rankId, true);
 
         LOG_INFO("module",
             "mod-custom-spells: Player {} -> FS tick reset LvB CD",
@@ -910,7 +911,7 @@ class spell_custom_ele_lvb_charges : public SpellScript
         {
             // First charge used, reset CD immediately and mark
             chargeAura->SetStackAmount(2);
-            player->RemoveSpellCooldown(GetSpellInfo()->Id, true);
+            player->GetSpellHistory()->ResetCooldown(GetSpellInfo()->Id, true);
         }
     }
 

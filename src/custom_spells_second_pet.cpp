@@ -24,11 +24,13 @@
 #include "ObjectMgr.h"
 #include "Pet.h"
 #include "PetAI.h"
+#include "SpellHistory.h"
 #include "SpellMgr.h"
 #include "StringConvert.h"
 #include "TemporarySummon.h"
 #include "Util.h"
 #include "World.h"
+#include "WorldConfig.h"
 #include "WorldPacket.h"
 #include "WorldSession.h"
 #include <cmath>
@@ -618,13 +620,19 @@ namespace
     void SyncPetAuras(Player* player, SecondPetState& state, Creature* second)
     {
         std::set<uint32> wanted;
-        for (PetAura const* petAura : player->m_petAuras)
+        for (auto const& [spellId, effIndex] : player->m_petAuras)
+        {
+            PetAura const* petAura = sSpellMgr->GetPetAura(spellId, effIndex);
+            if (!petAura)
+                continue;
+
             if (uint32 const auraId = petAura->GetAura(second->GetEntry()))
             {
                 wanted.insert(auraId);
                 if (state.PetAuras.insert(auraId).second)
                     second->CastPetAura(petAura);
             }
+        }
 
         for (auto itr = state.PetAuras.begin(); itr != state.PetAuras.end();)
         {
@@ -1008,7 +1016,7 @@ namespace
             if (!spellId)
                 continue;
 
-            uint32 const left = second->GetSpellCooldown(spellId);
+            uint32 const left = second->GetSpellHistory()->GetRemainingCooldown(spellId);
             uint32& last = state.LastCooldown[spellId];
             if ((force && left) || left > last + BAR_INTERVAL_MS || (!left && last > 2 * BAR_INTERVAL_MS))
                 SendBar(player, Acore::StringFormat("C;{};{}", spellId, left));
@@ -1086,8 +1094,7 @@ namespace
 
         if (result == SPELL_CAST_OK)
         {
-            second->AddSpellCooldown(spellInfo->Id, 0, 0);
-
+            // The spell itself starts the cooldown of a unit with a pet bar (Spell::SendSpellCooldown)
             Unit* unitTarget = spell->m_targets.GetUnitTarget();
             if (unitTarget && !player->IsFriendlyTo(unitTarget) && second->GetVictim() != unitTarget
                 && second->IsAIEnabled)
@@ -1459,7 +1466,7 @@ public:
             handler->PSendSysMessage("Spell {} {}: autocast {}, cooldown {} ms", spellId,
                 name ? name : "", !spellInfo->IsAutocastable() ? "-"
                 : charmSpell->GetType() == ACT_ENABLED ? "on" : "off",
-                second->GetSpellCooldown(spellId));
+                second->GetSpellHistory()->GetRemainingCooldown(spellId));
         }
         return true;
     }

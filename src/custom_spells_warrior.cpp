@@ -16,6 +16,7 @@
  */
 
 #include "custom_spells_common.h"
+#include "SpellHistory.h"
 
 // ============================================================
 //  SPELL 900106: Paragon Strike (SpellScript)
@@ -87,7 +88,7 @@ class spell_custom_bladestorm_cd_reduce : public AuraScript
     {
         // Only proc when Bladestorm is actually on cooldown
         Player* player = GetTarget()->ToPlayer();
-        return player && player->HasSpellCooldown(SPELL_BLADESTORM);
+        return player && player->GetSpellHistory()->HasCooldown(SPELL_BLADESTORM);
     }
 
     void HandleProc(ProcEventInfo& /*eventInfo*/)
@@ -105,7 +106,7 @@ class spell_custom_bladestorm_cd_reduce : public AuraScript
         if (!g_CustomSpellsEnabled)
             return;
 
-        player->ModifySpellCooldown(SPELL_BLADESTORM, BLADESTORM_CD_REDUCE_MS);
+        player->GetSpellHistory()->ModifyCooldown(SPELL_BLADESTORM, BLADESTORM_CD_REDUCE_MS);
     }
 
     void Register() override
@@ -151,7 +152,7 @@ class spell_custom_warr_whirlwind_combo : public SpellScript
             return;
 
         if (player->HasAura(SPELL_FURY_WW_RESETS_BT_PASSIVE))
-            player->RemoveSpellCooldown(SPELL_BLOODTHIRST, true);
+            player->GetSpellHistory()->ResetCooldown(SPELL_BLOODTHIRST, true);
 
         if (_targetCount != 1)
             return;

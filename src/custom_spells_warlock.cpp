@@ -19,6 +19,7 @@
 #include "Containers.h"
 #include "DynamicObject.h"
 #include "Pet.h"
+#include "SpellHistory.h"
 
 // ============================================================
 //  Concept revision of 2026-10-08 (share-public custom-spells/09):
@@ -1318,7 +1319,7 @@ class spell_custom_wlk_demon_charge : public SpellScript
         }
 
         if (killed)
-            player->RemoveSpellCooldown(SPELL_WLK_DEMON_CHARGE_ID, true);
+            player->GetSpellHistory()->ResetCooldown(SPELL_WLK_DEMON_CHARGE_ID, true);
     }
 
     void Register() override
