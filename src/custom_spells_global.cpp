@@ -282,8 +282,8 @@ class spell_custom_global_counter_attack : public AuraScript
 //  Kept in sync once a second per owner; the auras are added and
 //  removed only here. A rule reaches every minion CollectMinions
 //  finds - the pet, the guardians and totems in m_Controlled and the
-//  summon slots, the custom summons below - so a guardian demon of
-//  the pet's entry gets the same aura as the pet.
+//  summon slots, what those totems summoned, the custom summons below -
+//  so a guardian demon of the pet's entry gets the same aura as the pet.
 // ============================================================
 namespace
 {
@@ -362,6 +362,14 @@ namespace
                 if (Creature* totem = player->GetMap()->GetCreature(
                     player->m_SummonSlot[slot]))
                     minions.push_back(totem);
+
+        // the Fire and Earth Elemental belong to their totem, not to the shaman
+        std::vector<Unit*> const direct = minions;
+        for (Unit* minion : direct)
+            if (minion->IsTotem())
+                for (Unit* summoned : minion->m_Controlled)
+                    if (summoned && summoned->IsInWorld())
+                        minions.push_back(summoned);
 
         for (uint32 entry : CUSTOM_MINION_ENTRIES)
         {
