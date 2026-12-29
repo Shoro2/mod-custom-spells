@@ -108,15 +108,16 @@ do wl goto -293 150 -423.2
 wait 500ms
 do wl reset
 spelllog start
-do wl cast 47813 on d1
-wait 1600ms
-do wl cast 47813 on dn
-wait 1600ms
-do wl cast 47813 on ds
-wait 1600ms
-do wl cast 47813 on de
-wait 1600ms
-do wl cast 47813 on dne
+# all five before the first tick (3 s): otherwise two eruptions fit in before anybody looks
+do wl cast 47813 on d1 triggered
+wait 100ms
+do wl cast 47813 on dn triggered
+wait 100ms
+do wl cast 47813 on ds triggered
+wait 100ms
+do wl cast 47813 on de triggered
+wait 100ms
+do wl cast 47813 on dne triggered
 waitfor wl spell 900803 casts >= 1 timeout 40s
 spelllog stop
 expect wl spell 900803 casts == 1

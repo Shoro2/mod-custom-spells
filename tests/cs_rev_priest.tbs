@@ -99,15 +99,16 @@ do pr goto -293 150 -423.2
 wait 500ms
 do pr reset
 spelllog start
-do pr cast 48125 on d1
-wait 1600ms
-do pr cast 48125 on dn
-wait 1600ms
-do pr cast 48125 on ds
-wait 1600ms
-do pr cast 48125 on de
-wait 1600ms
-do pr cast 48125 on dne
+# all five before the first tick (3 s): otherwise two eruptions fit in before anybody looks
+do pr cast 48125 on d1 triggered
+wait 100ms
+do pr cast 48125 on dn triggered
+wait 100ms
+do pr cast 48125 on ds triggered
+wait 100ms
+do pr cast 48125 on de triggered
+wait 100ms
+do pr cast 48125 on dne triggered
 waitfor pr spell 900968 casts >= 1 timeout 40s
 spelllog stop
 expect pr spell 900968 casts == 1
