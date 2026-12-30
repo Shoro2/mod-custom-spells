@@ -14,7 +14,7 @@
 name    Custom spells - Warrior
 timeout 300s
 
-bot wa warrior slot=4
+bot wa warrior slot=3
 
 place 13 -279 150 -423.2 0
 require wa alive

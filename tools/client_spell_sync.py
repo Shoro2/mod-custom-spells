@@ -55,6 +55,7 @@ MANIFEST = os.path.join(MODULE, "data", "spellbook_enUS.json")
 PICKER_LUA = os.path.join(MODULE, "lua", "CustomSpells_Server.lua")
 CORE = os.path.dirname(os.path.dirname(MODULE))
 DDL = os.path.join(CORE, "data", "sql", "base", "db_world", "spell_dbc.sql")
+SERVER_DBC = r"C:\wowstuff\dcore\Data\dbc\Spell.dbc"
 CARRIERS = [("hot_dbc", r"C:\wowstuff\ForgottenLand2.0\output\hot_dbc\DBFilesClient\Spell.dbc"),
             ("overlay", r"F:\wowstuff\coa-program\pack\overlay\DBFilesClient\Spell.dbc")]
 BACKUP_DIR = r"F:\Backups\fl-restore-backups"
@@ -162,9 +163,34 @@ def server_rows(tsv=None):
         if len(parts) != FIELDS or not parts[0].isdigit():
             continue
         rows[int(parts[0])] = parts
+    resolve_nulls(rows)
     if not rows:
         raise SystemExit("no server rows %d-%d" % (ID_LO, ID_HI))
     return rows
+
+
+def resolve_nulls(rows):
+    """A NULL column of spell_dbc keeps the value of the server's Spell.dbc FILE, or reads as 0
+    without a record there (the core since AzerothCore #28021, DBCDatabaseLoader.cpp)."""
+    data = open(SERVER_DBC, "rb").read()
+    count, fields, size = struct.unpack_from("<III", data, 4)
+    if data[:4] != b"WDBC" or fields != FIELDS:
+        raise SystemExit("unexpected server file %s" % SERVER_DBC)
+    file_rows = {}
+    for n in range(count):
+        offset = 20 + n * size
+        sid = struct.unpack_from("<I", data, offset)[0]
+        if sid in rows:
+            file_rows[sid] = offset
+    for sid, parts in rows.items():
+        for i, text in enumerate(parts):
+            if text != "NULL":
+                continue
+            if sid not in file_rows:
+                parts[i] = "0"
+            else:
+                kind = "<f" if i in FLOAT_COLS else "<I"
+                parts[i] = repr(struct.unpack_from(kind, data, file_rows[sid] + 4 * i)[0])
 
 
 def dword(col_index, text):

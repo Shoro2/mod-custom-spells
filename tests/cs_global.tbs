@@ -19,7 +19,7 @@
 name    Custom spells - Global (all classes)
 timeout 300s
 
-bot gl warrior slot=4
+bot gl warrior slot=3
 
 place 13 -279 150 -423.2 0
 require gl alive
