@@ -19,7 +19,7 @@
 name    Custom spells - Priest revision 2026-10-08
 timeout 360s
 
-bot pr priest slot=4
+bot pr priest slot=4 paragon=1
 
 place 13 -279 150 -423.2 0
 require pr alive

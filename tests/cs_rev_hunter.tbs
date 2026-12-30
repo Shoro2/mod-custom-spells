@@ -68,6 +68,11 @@ do hu learn 49067
 do hu destroy 2516
 as gm .additem 2516 1000
 expect hu item 2516 == 1000
+# a hunter that already owns the wolf is not given a second one: Call Pet brings it,
+# and says nothing when the wolf is out already
+do hu learn 883
+do gm target hu
+as gm .cast self 883 triggered
 do hu tame 1138
 waitfor hu pet timeout 5s
 pick pt creature:1138 near hu

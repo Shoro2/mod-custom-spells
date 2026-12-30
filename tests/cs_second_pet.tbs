@@ -54,6 +54,10 @@ as gm .unlearn 900836
 do hu learn 883
 do hu learn 982
 do hu learn 2641
+# a hunter that already owns the wolf is not given a second one: Call Pet brings it,
+# and says nothing when the wolf is out already
+do gm target hu
+as gm .cast self 883 triggered
 do hu tame 1138
 waitfor hu pet timeout 5s
 do wl learn 688

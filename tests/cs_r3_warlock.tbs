@@ -20,7 +20,7 @@
 name    Custom spells - Warlock third list
 timeout 360s
 
-bot wl warlock slot=4
+bot wl warlock slot=4 paragon=1
 
 place 13 -279 150 -423.2 0
 require wl alive

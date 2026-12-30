@@ -192,6 +192,11 @@ as gm .unlearn 900575
 # ---------------------------------------------------------------- wave 3
 log BM - 900509 setup: the hunter gets its Snow Tracker Wolf and stands 15 yd west of d1
 do hu learn 900509
+# a hunter that already owns the wolf is not given a second one: Call Pet brings it,
+# and says nothing when the wolf is out already
+do hu learn 883
+do gm target hu
+as gm .cast self 883 triggered
 do hu tame 1138
 waitfor hu pet timeout 5s
 do hu goto -288.9 150 -423.2
