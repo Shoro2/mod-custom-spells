@@ -6,7 +6,7 @@
 > (local checkout `C:\Users\Anwender\Documents\GitHub\share-public`). Update them there,
 > in a vault worktree, in the same session as the code change.
 
-> **Signpost only.** Cross-cutting documentation, code patterns, the proc system, the `spell_dbc` column reference and the step-by-step recipe for new spells live in [`share-public/docs/custom-spells/`](https://github.com/Shoro2/share-public/tree/main/docs/custom-spells) and [`share-public/docs/03-spell-system.md`](https://github.com/Shoro2/share-public/blob/main/docs/03-spell-system.md). Read only what you need for the task.
+> **Signpost only.** Cross-cutting documentation, code patterns, the proc system, the `spell_dbc` column reference and the step-by-step recipe for new spells live in [`share-public/docs/World of Warcraft/custom-spells/`](https://github.com/Shoro2/share-public/tree/main/docs/World%20of%20Warcraft/custom-spells) and [`share-public/docs/World of Warcraft/reference/03-spell-system.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/reference/03-spell-system.md). Read only what you need for the task.
 
 ## What is the module?
 
@@ -22,15 +22,15 @@ AzerothCore module that defines custom spell effects via C++ SpellScripts. Each 
 
 | Looking for… | Read |
 |----------------|----------------|
-| Module overview, ID block scheme | [`share-public/docs/custom-spells/00-overview.md`](https://github.com/Shoro2/share-public/blob/main/docs/custom-spells/00-overview.md) |
-| Architecture (DBC + C++ + AIO + DB), three hook strategies | [`share-public/docs/custom-spells/01-architecture.md`](https://github.com/Shoro2/share-public/blob/main/docs/custom-spells/01-architecture.md) |
-| ID range of a class / next free ID | [`share-public/docs/custom-spells/02-id-blocks.md`](https://github.com/Shoro2/share-public/blob/main/docs/custom-spells/02-id-blocks.md) |
-| `spell_proc` setup, ProcFlags, `PROC_HIT_*` masks, off-by-one BasePoints | [`share-public/docs/custom-spells/03-procs-and-flags.md`](https://github.com/Shoro2/share-public/blob/main/docs/custom-spells/03-procs-and-flags.md) |
-| **Step-by-step recipe** for a new spell (Path A pure-DBC vs. Path B DBC + C++, all 4 patterns, `spell_dbc` insert example, registration, build, test, checklist) | [`share-public/docs/custom-spells/04-adding-a-spell.md`](https://github.com/Shoro2/share-public/blob/main/docs/custom-spells/04-adding-a-spell.md) |
-| Tricky patterns (recursion guards, target caps, ICDs, custom NPCs, `OnRemove` detection, channel/cast, owner→pet) | [`share-public/docs/custom-spells/05-complex-spells.md`](https://github.com/Shoro2/share-public/blob/main/docs/custom-spells/05-complex-spells.md) |
-| What does spell X do? Status? Implementation notes? | `share-public/docs/custom-spells/specs/<class>-<spec>.md` (e.g. [`warrior-arms`](https://github.com/Shoro2/share-public/blob/main/docs/custom-spells/specs/warrior-arms.md)) |
-| SpellScript / AuraScript hook lifecycle, proc full chain, **`spell_dbc` column reference** (257 cols), `EffectAura` values, `EffectSpellClassMask`, DBC override pipeline | [`share-public/docs/03-spell-system.md`](https://github.com/Shoro2/share-public/blob/main/docs/03-spell-system.md) |
-| Cross-repo change log, plans, TODOs | [`share-public/claude_log.md`](https://github.com/Shoro2/share-public/blob/main/claude_log.md) |
+| Module overview, ID block scheme | [`share-public/docs/World of Warcraft/custom-spells/00-INDEX.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/custom-spells/00-INDEX.md) |
+| Architecture (DBC + C++ + AIO + DB), three hook strategies | [`share-public/docs/World of Warcraft/custom-spells/01-architecture.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/custom-spells/01-architecture.md) |
+| ID range of a class / next free ID | [`share-public/docs/World of Warcraft/custom-spells/02-id-blocks.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/custom-spells/02-id-blocks.md) |
+| `spell_proc` setup, ProcFlags, `PROC_HIT_*` masks, off-by-one BasePoints | [`share-public/docs/World of Warcraft/custom-spells/authoring/03-procs-and-flags.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/custom-spells/authoring/03-procs-and-flags.md) |
+| **Step-by-step recipe** for a new spell (Path A pure-DBC vs. Path B DBC + C++, all 4 patterns, `spell_dbc` insert example, registration, build, test, checklist) | [`share-public/docs/World of Warcraft/custom-spells/authoring/04-adding-a-spell.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/custom-spells/authoring/04-adding-a-spell.md) |
+| Tricky patterns (recursion guards, target caps, ICDs, custom NPCs, `OnRemove` detection, channel/cast, owner→pet) | [`share-public/docs/World of Warcraft/custom-spells/authoring/05-complex-spells.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/custom-spells/authoring/05-complex-spells.md) |
+| What does spell X do? Status? Implementation notes? | `share-public/docs/World of Warcraft/custom-spells/specs/<class>-<spec>.md` (e.g. [`warrior-arms`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/custom-spells/specs/warrior-arms.md)) |
+| SpellScript / AuraScript hook lifecycle, proc full chain, **`spell_dbc` column reference** (257 cols), `EffectAura` values, `EffectSpellClassMask`, DBC override pipeline | [`share-public/docs/World of Warcraft/reference/03-spell-system.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/reference/03-spell-system.md) |
+| Cross-repo change log, plans, TODOs | [`share-public/docs/General/changelog/claude_log.md`](https://github.com/Shoro2/share-public/blob/main/docs/General/changelog/claude_log.md) |
 | ID schema + current allocation summary in this repo | [`./CustomSpells.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/module-repos/mod-custom-spells/custom-spells-catalog.md) |
 | Corrected ProcFlags reference (verified against `SpellMgr.h`) | [`./PROCFLAGS_REFERENCE.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/module-repos/mod-custom-spells/procflags-reference.md) |
 
@@ -46,7 +46,7 @@ check in `tests/` + the two generators. The hunter's/warlock's second pet has it
 
 ## DBC status (quick overview)
 
-> **Curated per-spec view** with status, source links, implementation notes for every spell ID: [`share-public/docs/custom-spells/specs/`](https://github.com/Shoro2/share-public/tree/main/docs/custom-spells/specs).
+> **Curated per-spec view** with status, source links, implementation notes for every spell ID: [`share-public/docs/World of Warcraft/custom-spells/specs/`](https://github.com/Shoro2/share-public/tree/main/docs/World%20of%20Warcraft/custom-spells/specs).
 
 Class blocks contain spells in `Spell.dbc` (including manual Warrior entries)
 or the `spell_dbc` override table. Existence and catalog "implemented" labels do
@@ -78,10 +78,10 @@ make -j$(nproc) && make install
 
 After a spell is implemented, update both:
 - the row in this repo's [`CustomSpells.md`](https://github.com/Shoro2/share-public/blob/main/docs/World%20of%20Warcraft/module-repos/mod-custom-spells/custom-spells-catalog.md) "current allocation" table (set the spec status if it changed)
-- the row + per-spell `Status` column in `share-public/docs/custom-spells/specs/<class>-<spec>.md`
+- the row + per-spell `Status` column in `share-public/docs/World of Warcraft/custom-spells/specs/<class>-<spec>.md`
 
 After in-game testing, change the per-spell status from `implemented` to `tested`.
 
 ## Logging duty
 
-Every change to this module (or any of the related repos) must be logged in [`share-public/claude_log.md`](https://github.com/Shoro2/share-public/blob/main/claude_log.md). Format: ISO 8601 timestamp, repo, files, commit hash.
+Every change to this module (or any of the related repos) must be logged in [`share-public/docs/General/changelog/claude_log.md`](https://github.com/Shoro2/share-public/blob/main/docs/General/changelog/claude_log.md). Format: ISO 8601 timestamp, repo, files, commit hash.
