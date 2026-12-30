@@ -89,18 +89,18 @@ expect ro power energy >= 90
 as gm .unlearn 900666
 
 # ---------------------------------------------------------------- Assassination
-log Assassination - 900601 Mutilate +50 %: Mutilate and the two hits that deal its damage
+log Assassination - 900601 Mutilate +25 %: Mutilate and the two hits that deal its damage
 do ro learn 900601
-expect ro spellmod 48666 damage 100 == 150
-expect ro spellmod 48665 damage 100 == 150
-expect ro spellmod 48664 damage 100 == 150
+expect ro spellmod 48666 damage 100 == 125
+expect ro spellmod 48665 damage 100 == 125
+expect ro spellmod 48664 damage 100 == 125
 as gm .unlearn 900601
 
-log Assassination - 900602 Poison +50 %: Instant and Wound Poison hits, Deadly Poison ticks
+log Assassination - 900602 Poison +25 %: Instant and Wound Poison hits, Deadly Poison ticks
 do ro learn 900602
-expect ro spellmod 57965 damage 100 == 150
-expect ro spellmod 57975 damage 100 == 150
-expect ro spellmod 57970 dot 100 == 150
+expect ro spellmod 57965 damage 100 == 125
+expect ro spellmod 57975 damage 100 == 125
+expect ro spellmod 57970 dot 100 == 125
 as gm .unlearn 900602
 
 log Assassination - 900603 Poison Nova (revision 2026-10-08): dealing damage with a poison has a 5 % chance, no cooldown, to set off Poison Nova 900604 - 666 + 5 x the Paragon level Nature on every other enemy within 10 yd of the target (the spelllog line's damage / hits). Weapon poisons are triggered casts: 150 triggered Instant Poison IX hits in one tick, about 7 novas - at least 2 shows there is no cooldown any more, at most 16 that the chance is no longer 15 % (statistical)
@@ -266,9 +266,9 @@ expect ro spell 900604 damage >= 666
 as gm .unlearn 900603
 
 # ---------------------------------------------------------------- Combat + Subtlety strikes
-log Combat - 900633 Sinister Strike +50 %
+log Combat - 900633 Sinister Strike +25 %
 do ro learn 900633
-expect ro spellmod 48638 damage 100 == 150
+expect ro spellmod 48638 damage 100 == 125
 as gm .unlearn 900633
 
 log Combat - 900634 Sinister Strike +9 targets: 10 in all (a cleave in front of you)
@@ -281,9 +281,9 @@ spelllog stop
 expect ro spell 48638 maxtargets >= 6
 as gm .unlearn 900634
 
-log Subtlety - 900667 Hemorrhage +50 %
+log Subtlety - 900667 Hemorrhage +25 %
 do ro learn 900667
-expect ro spellmod 48660 damage 100 == 150
+expect ro spellmod 48660 damage 100 == 125
 as gm .unlearn 900667
 
 log Subtlety - 900668 Hemorrhage +9 targets: 10 in all (a cleave in front of you)

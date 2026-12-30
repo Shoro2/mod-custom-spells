@@ -19,10 +19,10 @@
 # Chimera Shot 53209 (talent), Aimed Shot 49050 (rank 9), Raptor Strike 48996
 # (rank 11), Explosive Trap 49067 -> Explosive Trap Effect 49065 (rank 6).
 # New/changed: 900507 Pet Health (pet aura 900508), 900537 Multi-Shot ->
-# Serpent Sting, 900538 / 900539 Chimera Shot +9 targets / +50 %, 900540
+# Serpent Sting, 900538 / 900539 Chimera Shot +9 targets / +25 %, 900540
 # Running Aim (buff 900541), 900566 explosive trap on any physical damage,
 # 900568 Blade and Shot (buffs 900569 / 900570), 900571 / 900572 Raptor Strike
-# +9 targets / +50 %.
+# +9 targets / +25 %.
 name    Custom spells - Hunter revision 2026-10-08
 timeout 300s
 
@@ -111,11 +111,11 @@ expect hu spell 49001 casts <= 3
 expect d1 aura 49001
 as gm .unlearn 900537
 
-log MM - 900538 / 900539 Chimera Shot +9 targets (jump targets 0 -> 10: ten in all) and +50 % damage
+log MM - 900538 / 900539 Chimera Shot +9 targets (jump targets 0 -> 10: ten in all) and +25 % damage
 do hu learn 900538
 do hu learn 900539
 expect hu spellmod 53209 jumptargets 0 == 10
-expect hu spellmod 53209 damage 100 == 150
+expect hu spellmod 53209 damage 100 == 125
 spelllog start
 do hu cast 53209 on d1 triggered
 wait 1500ms
@@ -207,11 +207,11 @@ as gm .unlearn 900568
 as gm .unaura 900569
 as gm .unaura 900570
 
-log Survival - 900571 / 900572 Raptor Strike +9 targets (jump targets 0 -> 10, a melee chain in front of you) and +50 % damage (from the west of d1, facing the ring)
+log Survival - 900571 / 900572 Raptor Strike +9 targets (jump targets 0 -> 10, a melee chain in front of you) and +25 % damage (from the west of d1, facing the ring)
 do hu learn 900571
 do hu learn 900572
 expect hu spellmod 48996 jumptargets 0 == 10
-expect hu spellmod 48996 damage 100 == 150
+expect hu spellmod 48996 damage 100 == 125
 do hu approach d1
 wait 300ms
 spelllog start

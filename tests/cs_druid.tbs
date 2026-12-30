@@ -62,10 +62,10 @@ do dr approach d1
 wait 1s
 
 # ---------------------------------------------------------------- Balance
-log Balance - 901001 Moonfire +50 % on both parts: the direct hit ('damage', op 0) and the ticks ('dot', op 22)
+log Balance - 901001 Moonfire +25 % on both parts: the direct hit ('damage', op 0) and the ticks ('dot', op 22)
 do dr learn 901001
-expect dr spellmod 48463 damage 100 == 150
-expect dr spellmod 48463 dot 100 == 150
+expect dr spellmod 48463 damage 100 == 125
+expect dr spellmod 48463 dot 100 == 125
 as gm .unlearn 901001
 
 log Balance - 901000 Moonfire +9 targets = 10 targets (jump targets 0 -> 10, wave F); 8 dummies, one miss allowed
@@ -78,10 +78,10 @@ spelllog stop
 expect dr spell 48463 maxtargets >= 7
 as gm .unlearn 901000
 
-log Balance - 901003 Starfall +50 %: its stars (53195) and their splash (53190)
+log Balance - 901003 Starfall +25 %: its stars (53195) and their splash (53190)
 do dr learn 901003
-expect dr spellmod 53195 damage 100 == 150
-expect dr spellmod 53190 damage 100 == 150
+expect dr spellmod 53195 damage 100 == 125
+expect dr spellmod 53190 damage 100 == 125
 as gm .unlearn 901003
 
 log Balance - 901002 Starfall area +50 % (revision 2026-10-08, was +9 targets): the volley's search (53198, 30 yd) and the stars' splash (53190, 5 yd) grow by half
@@ -191,12 +191,12 @@ as gm .unaura 768
 as gm .unlearn 901051
 
 # ---------------------------------------------------------------- Restoration
-log Restoration - 901070 HoTs heal +50 %: the ticks ('dot', op 22) of Rejuvenation, Regrowth, Lifebloom and Wild Growth
+log Restoration - 901070 HoTs heal +25 %: the ticks ('dot', op 22) of Rejuvenation, Regrowth, Lifebloom and Wild Growth
 do dr learn 901070
-expect dr spellmod 48441 dot 100 == 150
-expect dr spellmod 48443 dot 100 == 150
-expect dr spellmod 48451 dot 100 == 150
-expect dr spellmod 53251 dot 100 == 150
+expect dr spellmod 48441 dot 100 == 125
+expect dr spellmod 48443 dot 100 == 125
+expect dr spellmod 48451 dot 100 == 125
+expect dr spellmod 53251 dot 100 == 125
 as gm .unlearn 901070
 
 log Restoration - 901071 CONCEPT: HoTs tick twice as fast (periodic interval, op 19: 3000 -> 1500 ms) and last twice as long (Rejuvenation 15 -> 30 s)

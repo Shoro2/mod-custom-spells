@@ -10,7 +10,7 @@ INSERT INTO `spell_proc` (`SpellId`, `SchoolMask`, `SpellFamilyName`, `SpellFami
 DELETE FROM `spell_dbc` WHERE `ID` IN (900700, 900701, 900702, 900703, 900704, 900705, 900706, 900707, 900708, 900709, 900710, 900711, 900712, 900713);
 INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectTriggerSpell_1`, `EffectSpellClassMaskA_1`, `EffectSpellClassMaskA_2`, `EffectAuraPeriod_1`, `SpellClassSet`, `SpellIconID`, `SchoolMask`, `CumulativeAura`, `Name_Lang_enUS`, `Name_Lang_Mask`, `Category`, `CategoryRecoveryTime`, `EffectSpellClassMaskA_3`) VALUES
 (900700, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 3, 33, 0, 0, 'Arcane: Mana Regen', 0x003F3F, 0, 0, 0),
-(900701, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0, 0x8000, 0, 3, 33, 0, 0, 'Arcane: Barrage +50%', 0x003F3F, 0, 0, 0),
+(900701, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0, 0x8000, 0, 3, 33, 0, 0, 'Arcane: Barrage +25%', 0x003F3F, 0, 0, 0),
 (900702, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0, 0x8000, 0, 3, 33, 0, 0, 'Arcane: Barrage +9', 0x003F3F, 0, 0, 0),
 (900703, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, -50, 1, 108, 10, 0, 0x20000000, 0, 0, 3, 33, 0, 0, 'Arcane: Blast -50% Cast', 0x003F3F, 0, 0, 0),
 (900704, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0x20000000, 0, 0, 3, 33, 0, 0, 'Arcane: Blast +9', 0x003F3F, 0, 0, 0),
@@ -27,10 +27,10 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `A
 -- Mage Fire: spell_dbc 900733-900740
 DELETE FROM `spell_dbc` WHERE `ID` IN (900733, 900734, 900735, 900736, 900737, 900738, 900739, 900740);
 INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectTriggerSpell_1`, `EffectSpellClassMaskA_1`, `EffectSpellClassMaskA_2`, `EffectAuraPeriod_1`, `SpellClassSet`, `SpellIconID`, `SchoolMask`, `CumulativeAura`, `Name_Lang_enUS`, `Name_Lang_Mask`, `Effect_2`, `EffectAura_2`, `EffectMiscValue_2`, `EffectBasePoints_2`, `ImplicitTargetA_2`, `EffectSpellClassMaskB_1`, `EffectDieSides_2`) VALUES
-(900733, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0x1, 0, 0, 3, 185, 4, 0, 'Fire: Fireball +50%', 0x003F3F, 6, 108, 22, 50, 1, 0x1, 0),
+(900733, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0x1, 0, 0, 3, 185, 4, 0, 'Fire: Fireball +25%', 0x003F3F, 6, 108, 22, 25, 1, 0x1, 0),
 (900734, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0x1, 0, 0, 3, 185, 0, 0, 'Fire: Fireball +9', 0x003F3F, 0, 0, 0, 0, 0, 0, 0),
 (900735, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0x400000, 0, 0, 3, 1726, 0, 0, 'Fire: Pyro +9', 0x003F3F, 0, 0, 0, 0, 0, 0, 0),
-(900736, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0x400000, 0, 0, 3, 1726, 4, 0, 'Fire: Pyro +50%', 0x003F3F, 6, 108, 22, 50, 1, 0x400000, 0),
+(900736, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0x400000, 0, 0, 3, 1726, 4, 0, 'Fire: Pyro +25%', 0x003F3F, 6, 108, 22, 25, 1, 0x400000, 0),
 (900737, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, -1500, 1, 107, 21, 0, 0x2, 0, 0, 3, 12, 0, 0, 'Fire: Blast Off GCD', 0x003F3F, 6, 107, 7, 100, 1, 0x2, 0),
 (900738, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 3, 1726, 0, 0, 'Fire: Pyro Hot Streak', 0x003F3F, 0, 0, 0, 0, 0, 0, 0),
 (900739, 0, 0, 0, 0, 1, 0, 1, -1, 2, 0, 0, 6, 0, 0, 0, 0, 0, 0, 3, 185, 4, 0, 'Fireball Bounce', 0x003F3F, 0, 0, 0, 0, 0, 0, 0),
@@ -39,9 +39,9 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `A
 -- Mage Frost: spell_dbc 900766-900774
 DELETE FROM `spell_dbc` WHERE `ID` IN (900766, 900767, 900768, 900769, 900770, 900771, 900772, 900773, 900774);
 INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectTriggerSpell_1`, `EffectSpellClassMaskA_1`, `EffectSpellClassMaskA_2`, `EffectAuraPeriod_1`, `SpellClassSet`, `SpellIconID`, `SchoolMask`, `CumulativeAura`, `Name_Lang_enUS`, `Name_Lang_Mask`, `RecoveryTime`) VALUES
-(900766, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0x20, 0, 0, 3, 188, 16, 0, 'Frost: Frostbolt +50%', 0x003F3F, 0),
+(900766, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0x20, 0, 0, 3, 188, 16, 0, 'Frost: Frostbolt +25%', 0x003F3F, 0),
 (900767, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0x20, 0, 0, 3, 188, 0, 0, 'Frost: Frostbolt +9', 0x003F3F, 0),
-(900768, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0x20000, 0, 0, 3, 2723, 16, 0, 'Frost: Ice Lance +50%', 0x003F3F, 0),
+(900768, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0x20000, 0, 0, 3, 2723, 16, 0, 'Frost: Ice Lance +25%', 0x003F3F, 0),
 (900769, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0x20000, 0, 0, 3, 2723, 0, 0, 'Frost: Ice Lance +9', 0x003F3F, 0),
 (900770, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 3, 2735, 0, 0, 'Frost: Perm Elemental', 0x003F3F, 0),
 (900771, 0, 0, 0, 0, 1, 0, 5, -1, 3, 0, 0, 16, 0, 0, 0, 0, 0, 0, 3, 188, 16, 0, 'Frost Comet Shower', 0x003F3F, 30000),

@@ -58,7 +58,7 @@ namespace
     constexpr int32 PARAGON_DAMAGE_BASE             = 666;
     constexpr int32 PARAGON_DAMAGE_PER_LEVEL        = 5;
 
-    constexpr uint8 HARVEST_MAX_STACKS              = 100;
+    constexpr uint8 HARVEST_MAX_STACKS              = 30;  // the aura's CumulativeAura
     constexpr float HARVEST_DRAIN_RANGE             = 30.0f;
     constexpr float FELHUNTER_AOE_RADIUS            = 10.0f;
     constexpr float ROF_VISUAL_RADIUS               = 8.0f;
@@ -290,14 +290,14 @@ class spell_custom_wlk_dot_spread : public AuraScript
 // ============================================================
 //  WARLOCK AFFLICTION: 900804 Withering Harvest (2026-10-08)
 //  Concept: "dealing damage with a dot increases your dot damage by
-//  1% (100 stacks). At 100 stacks auto cast life leech on a random
+//  1% (30 stacks). At 30 stacks auto cast life leech on a random
 //  target every 5 seconds (the triggered cast is not interruptible
 //  and doesnt affect the players normal cast during that time)".
 //  - Effect 0 (spell_proc: warlock periodic damage, every tick): one
 //    stack of 900805 (aura 108 SPELLMOD_DOT +1 % on every warlock
-//    spell, 100 stacks, 30 s, refreshed by each tick). A DoT takes the
+//    spell, 30 stacks, 30 s, refreshed by each tick). A DoT takes the
 //    bonus when it is applied (the core snapshots DoT bonuses).
-//  - Effect 1 (periodic dummy, 5 s): at 100 stacks the warlock drains
+//  - Effect 1 (periodic dummy, 5 s): at 30 stacks the warlock drains
 //    a random enemy in combat within 30 yd with 900806 - Drain Life's
 //    damage and heal (aura 53, 133 a second for 5 sec, 0.143 spell
 //    power, family flags of Drain Life) as an aura on the enemy, not a
@@ -820,12 +820,12 @@ private:
 };
 
 // ============================================================
-//  900853 / 900854: Shadow Cleave unlimited targets / +50 % damage
+//  900853 / 900854: Shadow Cleave unlimited targets / +25 % damage
 //  (third concept list 2026-10-31). Hooked on Shadow Cleave (50581),
 //  the Metamorphosis melee strike. It carries no family flags, so no
 //  spell modifier can reach it: 900853 widens its 3-target chain to
 //  every enemy in front of the warlock within 8 yd (each one a real
-//  hit of the spell), 900854 raises every hit by 50 %.
+//  hit of the spell), 900854 raises every hit by 25 %.
 // ============================================================
 class spell_custom_wlk_shadow_cleave : public SpellScript
 {
@@ -861,7 +861,7 @@ class spell_custom_wlk_shadow_cleave : public SpellScript
             || !player->HasAura(SPELL_WLK_DEMO_SC_DMG))
             return;
 
-        SetHitDamage(GetHitDamage() * 3 / 2);
+        SetHitDamage(CalculatePct(GetHitDamage(), 125));
     }
 
     void Register() override

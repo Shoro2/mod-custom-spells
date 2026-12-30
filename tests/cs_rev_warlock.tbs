@@ -134,9 +134,9 @@ wait 7s
 expect wl aurastacks 900805 >= 2
 expect wl spellmod 47813 dot 100 >= 102
 
-log Affliction - 900804 CONCEPT at 100 stacks: every 5 sec a free Drain Life (900806: a leech, 133 a second for 5 s) on a random enemy in combat within 30 yd - an aura on the enemy, no channel: the warlock's own Shadow Bolt (3-s cast) goes on meanwhile. The enemy is a Combat Tester (11080: level 60, hostile, 305,200 health - no window can kill it -, melee only, no spells, a civilian: it fights only when attacked, so neither the GM nor the warlock draws it) 75 yd north of the ring, no dummy within 30 yd, put in combat by a triggered Shadow Bolt (a triggered hit engages, as the Hellfire Effect showed in bot run 478) and fighting the warlock; the warlock 3000 health down for the leech to fill. Not a dummy: the core caps a leech tick at the target's health and heals by the damage dealt - on a dummy (3 health, takes no damage) 3 a tick and no heal (bot run 478). A leech tick is a damage line, not a periodic one: hits and damage count, ticks stay 0
+log Affliction - 900804 CONCEPT at 30 stacks (the cap since 2026-12-30): every 5 sec a free Drain Life (900806: a leech, 133 a second for 5 s) on a random enemy in combat within 30 yd - an aura on the enemy, no channel: the warlock's own Shadow Bolt (3-s cast) goes on meanwhile. The enemy is a Combat Tester (11080: level 60, hostile, 305,200 health - no window can kill it -, melee only, no spells, a civilian: it fights only when attacked, so neither the GM nor the warlock draws it) 75 yd north of the ring, no dummy within 30 yd, put in combat by a triggered Shadow Bolt (a triggered hit engages, as the Hellfire Effect showed in bot run 478) and fighting the warlock; the warlock 3000 health down for the leech to fill. Not a dummy: the core caps a leech tick at the target's health and heals by the damage dealt - on a dummy (3 health, takes no damage) 3 a tick and no heal (bot run 478). A leech tick is a damage line, not a periodic one: hits and damage count, ticks stay 0
 as gm .aura stack 900805 99
-expect wl aurastacks 900805 == 100
+expect wl aurastacks 900805 == 30
 do wl goto -270 228 -422.72
 do gm goto -270 230 -422.72
 wait 500ms

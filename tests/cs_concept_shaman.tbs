@@ -34,16 +34,16 @@ do sh approach d1 20
 wait 1s
 
 # ---------------------------------------------------------------- Elemental
-log Elemental - 900410 Lightning Bolt +50 %, 900411 +9 targets (= 10), 900412 Chain Lightning +50 %, 900413 Lava Burst +50 %, 900414 +9 targets (= 10)
+log Elemental - 900410 Lightning Bolt +25 %, 900411 +9 targets (= 10), 900412 Chain Lightning +25 %, 900413 Lava Burst +25 %, 900414 +9 targets (= 10)
 do sh learn 900410
 do sh learn 900411
 do sh learn 900412
 do sh learn 900413
 do sh learn 900414
-expect sh spellmod 49238 damage 100 == 150
+expect sh spellmod 49238 damage 100 == 125
 expect sh spellmod 49238 jumptargets 0 == 10
-expect sh spellmod 49271 damage 100 == 150
-expect sh spellmod 60043 damage 100 == 150
+expect sh spellmod 49271 damage 100 == 125
+expect sh spellmod 60043 damage 100 == 125
 expect sh spellmod 60043 jumptargets 0 == 10
 spelllog start
 do sh cast 49238 on d1 triggered

@@ -93,10 +93,10 @@ expect ma power mana >= 1000
 expect ma power mana <= 1100
 as gm .unlearn 900700
 
-log Arcane - 900701 Arcane Barrage +50 %, 900703 Arcane Blast cast time -50 % (2.5 s -> 1.25 s)
+log Arcane - 900701 Arcane Barrage +25 %, 900703 Arcane Blast cast time -50 % (2.5 s -> 1.25 s)
 do ma learn 900701
 do ma learn 900703
-expect ma spellmod 44781 damage 100 == 150
+expect ma spellmod 44781 damage 100 == 125
 expect ma spellmod 42897 casttime 2500 == 1250
 
 log Arcane - 900702 Arcane Barrage +9 targets: the target and 9 more = 10 (jump-target value of a single-target spell: 0 -> 10); live: all 8 dummies
@@ -197,13 +197,13 @@ wait 500ms
 do ma approach d1
 
 # ---------------------------------------------------------------- Fire
-log Fire - 900733 Fireball +50 %, 900736 Pyroblast +50 % (the concept says damage: the DoT part counts too)
+log Fire - 900733 Fireball +25 %, 900736 Pyroblast +25 % (the concept says damage: the DoT part counts too)
 do ma learn 900733
 do ma learn 900736
-expect ma spellmod 42833 damage 100 == 150
-expect ma spellmod 42833 dot 100 == 150
-expect ma spellmod 42891 damage 100 == 150
-expect ma spellmod 42891 dot 100 == 150
+expect ma spellmod 42833 damage 100 == 125
+expect ma spellmod 42833 dot 100 == 125
+expect ma spellmod 42891 damage 100 == 125
+expect ma spellmod 42891 dot 100 == 125
 
 log Fire - 900734 Fireball +9 targets (10 in all)
 do ma learn 900734
@@ -254,11 +254,11 @@ as gm .unlearn 900738
 as gm .unaura 48108
 
 # ---------------------------------------------------------------- Frost
-log Frost - 900766 Frostbolt +50 %, 900768 Ice Lance +50 %
+log Frost - 900766 Frostbolt +25 %, 900768 Ice Lance +25 %
 do ma learn 900766
 do ma learn 900768
-expect ma spellmod 42842 damage 100 == 150
-expect ma spellmod 42914 damage 100 == 150
+expect ma spellmod 42842 damage 100 == 125
+expect ma spellmod 42914 damage 100 == 125
 
 log Frost - 900767 Frostbolt +9 targets (10 in all)
 do ma learn 900767

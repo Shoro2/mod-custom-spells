@@ -17,14 +17,14 @@ INSERT INTO `spell_proc` (`SpellId`, `SchoolMask`, `SpellFamilyName`, `SpellFami
 DELETE FROM `spell_dbc` WHERE `ID` IN (900800, 900801, 900802, 900803);
 INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `EffectRadiusIndex_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectTriggerSpell_1`, `EffectSpellClassMaskA_1`, `EffectSpellClassMaskB_1`, `EffectAuraPeriod_1`, `SpellClassSet`, `SpellIconID`, `SchoolMask`, `CumulativeAura`, `Name_Lang_enUS`, `Name_Lang_Mask`) VALUES
 (900800, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 0, 4, 0, 0, 0, 0, 0, 5, 313, 0, 0, 'Affl: DoT AoE', 0x003F3F),
-(900801, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 0, 108, 22, 0, 0x2, 0, 0, 5, 313, 0, 0, 'Affl: Corruption +50%', 0x003F3F),
+(900801, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 0, 108, 22, 0, 0x2, 0, 0, 5, 313, 0, 0, 'Affl: Corruption +25%', 0x003F3F),
 (900802, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 0, 4, 0, 0, 0, 0, 0, 5, 313, 0, 0, 'Affl: DoT Spread', 0x003F3F),
 (900803, 0, 0, 0, 0x40000, 1, 0, 1, -1, 2, 0, 666, 16, 13, 0, 0, 0, 0, 0, 0, 5, 313, 32, 0, 'Shadow Eruption', 0x003F3F);
 
 -- Warlock Affli: Withering Harvest (2026-10-08). 900804 marker: effect 0 dummy
 -- (the proc above), effect 1 periodic dummy every 5 s (the Drain Life pulse).
 -- 900805 the stacks: aura 108 SPELLMOD_DOT (22) +1 % on every warlock spell
--- (all three mask words), 100 stacks, 30 s. 900806 the free Drain Life: Drain
+-- (all three mask words), 30 stacks, 30 s. 900806 the free Drain Life: Drain
 -- Life rank 9's numbers (aura 53, 133 every 1 s for 5 s, 0.143 spell power, a
 -- heal of 100 % = EffectMultipleValue 1.0, family flags 0x8) as an aura on the
 -- enemy - no channel, so no cast bar; any range (the script picks within
@@ -32,7 +32,7 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `A
 DELETE FROM `spell_dbc` WHERE `ID` IN (900804, 900805, 900806);
 INSERT INTO `spell_dbc` (`ID`, `DispelType`, `Attributes`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectAuraPeriod_1`, `EffectSpellClassMaskA_1`, `EffectSpellClassMaskA_2`, `EffectSpellClassMaskA_3`, `Effect_2`, `EffectDieSides_2`, `EffectBasePoints_2`, `ImplicitTargetA_2`, `EffectAura_2`, `EffectMiscValue_2`, `EffectAuraPeriod_2`, `EffectSpellClassMaskB_1`, `CumulativeAura`, `SpellClassSet`, `SpellVisualID_1`, `SpellIconID`, `SchoolMask`, `Name_Lang_enUS`, `Name_Lang_Mask`) VALUES
 (900804, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 6, 0, 0, 1, 226, 0, 5000, 0, 0, 5, 0, 546, 0, 'Withering Harvest', 0x003F3F),
-(900805, 0, 0, 0, 1, 9, 1, -1, 6, 0, 1, 1, 108, 22, 0, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0, 0, 0, 0, 0, 0, 0, 0, 100, 5, 0, 546, 0, 'Withering Harvest', 0x003F3F);
+(900805, 0, 0, 0, 1, 9, 1, -1, 6, 0, 1, 1, 108, 22, 0, 0xFFFFFFFF, 0xFFFFFFFF, 0xFFFFFFFF, 0, 0, 0, 0, 0, 0, 0, 0, 30, 5, 0, 546, 0, 'Withering Harvest', 0x003F3F);
 INSERT INTO `spell_dbc` (`ID`, `DispelType`, `Attributes`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `ImplicitTargetB_1`, `EffectRadiusIndex_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectAuraPeriod_1`, `EffectMultipleValue_1`, `EffectBonusMultiplier_1`, `EffectChainAmplitude_1`, `Effect_2`, `EffectDieSides_2`, `EffectBasePoints_2`, `ImplicitTargetA_2`, `EffectAura_2`, `EffectMiscValue_2`, `EffectMechanic_2`, `EffectChainAmplitude_2`, `Effect_3`, `EffectBasePoints_3`, `ImplicitTargetA_3`, `EffectAura_3`, `EffectMiscValue_3`, `SpellClassSet`, `SpellClassMask_1`, `SpellVisualID_1`, `SpellIconID`, `SchoolMask`, `DefenseType`, `PreventionType`, `Name_Lang_enUS`, `Name_Lang_Mask`) VALUES
 (900806, 1, 0, 0, 1, 28, 13, -1, 6, 0, 133, 6, 0, 0, 53, 0, 1000, 1.0, 0.143, 1.0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 5, 0x8, 12655, 546, 32, 1, 1, 'Drain Life', 0x003F3F);
 
@@ -100,8 +100,8 @@ INSERT INTO `creature_template_model` (`CreatureID`, `Idx`, `CreatureDisplayID`,
 DELETE FROM `spell_dbc` WHERE `ID` IN (900866, 900867, 900868, 900869, 900870, 900871, 900872);
 INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectTriggerSpell_1`, `EffectSpellClassMaskA_1`, `EffectSpellClassMaskA_2`, `EffectAuraPeriod_1`, `SpellClassSet`, `SpellIconID`, `SchoolMask`, `CumulativeAura`, `Name_Lang_enUS`, `Name_Lang_Mask`) VALUES
 (900866, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0x1, 0, 0, 5, 313, 0, 0, 'Destro: SB +9', 0x003F3F),
-(900867, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0x1, 0, 0, 5, 313, 0, 0, 'Destro: SB +50%', 0x003F3F),
-(900868, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0, 0x20000, 0, 5, 313, 0, 0, 'Destro: CB +50%', 0x003F3F),
+(900867, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0x1, 0, 0, 5, 313, 0, 0, 'Destro: SB +25%', 0x003F3F),
+(900868, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0, 0x20000, 0, 5, 313, 0, 0, 'Destro: CB +25%', 0x003F3F),
 (900869, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, -2000, 1, 107, 11, 0, 0, 0x20000, 0, 5, 313, 0, 0, 'Destro: CB CD -2s', 0x003F3F),
 (900870, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0, 0x20000, 0, 5, 313, 0, 0, 'Destro: CB +9', 0x003F3F),
 (900871, 0, 0, 0, 0, 1, 0, 1, -1, 2, 0, 0, 6, 0, 0, 0, 0, 0, 0, 5, 313, 32, 0, 'Shadow Bolt Bounce', 0x003F3F),
@@ -138,12 +138,12 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `A
 
 -- Priest Disc, concept revision 2026-10-08: 900904 Atonement (marker, proc below),
 -- 900905 Smite +9 targets (SPELLMOD_JUMP_TARGETS value 10: Smite has no chain of
--- its own), 900906 Smite +50 % - Smite flags0 0x80.
+-- its own), 900906 Smite +25 % - Smite flags0 0x80.
 DELETE FROM `spell_dbc` WHERE `ID` IN (900904, 900905, 900906);
 INSERT INTO `spell_dbc` (`ID`, `DispelType`, `Attributes`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectAuraPeriod_1`, `EffectSpellClassMaskA_1`, `EffectSpellClassMaskA_2`, `EffectSpellClassMaskA_3`, `Effect_2`, `EffectDieSides_2`, `EffectBasePoints_2`, `ImplicitTargetA_2`, `EffectAura_2`, `EffectMiscValue_2`, `EffectAuraPeriod_2`, `EffectSpellClassMaskB_1`, `CumulativeAura`, `SpellClassSet`, `SpellVisualID_1`, `SpellIconID`, `SchoolMask`, `Name_Lang_enUS`, `Name_Lang_Mask`) VALUES
 (900904, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 2818, 0, 'Atonement', 0x003F3F),
 (900905, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0x80, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 237, 0, 'Smite: +9 Targets', 0x003F3F),
-(900906, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0x80, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 237, 0, 'Smite: +50% Damage', 0x003F3F);
+(900906, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0x80, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 237, 0, 'Smite: +25% Damage', 0x003F3F);
 
 -- Priest Holy: spell_dbc 900933
 DELETE FROM `spell_dbc` WHERE `ID` = 900933;
@@ -151,7 +151,7 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `A
 (900933, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 6, 566, 0, 0, 'Holy: Heal Fire', 0x003F3F);
 
 -- Priest Holy, concept revision 2026-10-08: 900935 Holy Fire +9 targets (value 10
--- on flags0 0x100000), 900936 Holy Fire +50 % (direct damage op 0 and its DoT op
+-- on flags0 0x100000), 900936 Holy Fire +25 % (direct damage op 0 and its DoT op
 -- 22, each effect with its own mask), 900937 Lightwell: Auto Renew (periodic
 -- dummy every 1 s), 900938 Spirit of Redemption: Guardian (marker, death proc
 -- below), 900939 Empowered Redemption (+50 % casting speed aura 65, damage aura
@@ -164,7 +164,7 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `A
 DELETE FROM `spell_dbc` WHERE `ID` IN (900935, 900936, 900937, 900938, 900939, 900940, 900941, 900942, 900943);
 INSERT INTO `spell_dbc` (`ID`, `DispelType`, `Attributes`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectAuraPeriod_1`, `EffectSpellClassMaskA_1`, `EffectSpellClassMaskA_2`, `EffectSpellClassMaskA_3`, `Effect_2`, `EffectDieSides_2`, `EffectBasePoints_2`, `ImplicitTargetA_2`, `EffectAura_2`, `EffectMiscValue_2`, `EffectAuraPeriod_2`, `EffectSpellClassMaskB_1`, `CumulativeAura`, `SpellClassSet`, `SpellVisualID_1`, `SpellIconID`, `SchoolMask`, `Name_Lang_enUS`, `Name_Lang_Mask`) VALUES
 (900935, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0x100000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 156, 0, 'Holy Fire: +9 Targets', 0x003F3F),
-(900936, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0x100000, 0, 0, 6, 0, 50, 1, 108, 22, 0, 0x100000, 0, 6, 0, 156, 0, 'Holy Fire: +50% Damage', 0x003F3F),
+(900936, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0x100000, 0, 0, 6, 0, 25, 1, 108, 22, 0, 0x100000, 0, 6, 0, 156, 0, 'Holy Fire: +25% Damage', 0x003F3F),
 (900937, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 226, 0, 1000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 1878, 0, 'Lightwell: Auto Renew', 0x003F3F),
 (900938, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 1654, 0, 'Spirit of Redemption: Guardian', 0x003F3F),
 (900940, 0, 0x80000000, 0x100000, 1, 5, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 241, 0, 'Redemption Spent', 0x003F3F),
@@ -183,11 +183,11 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `A
 (900967, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 0, 4, 0, 0, 0, 0, 0, 6, 566, 0, 0, 'Shadow: DoT Spread', 0x003F3F),
 (900968, 0, 0, 0, 0x40000, 1, 0, 1, -1, 2, 0, 666, 16, 13, 0, 0, 0, 0, 0, 0, 6, 566, 32, 0, 'Shadow Eruption', 0x003F3F);
 
--- Priest Shadow, concept revision 2026-10-08: 900969 Shadow Word: Pain +50 % (a pure
--- DoT: SPELLMOD_DOT 22, flags0 0x8000), 900970 Mind Blast +50 % and 900971 +9
+-- Priest Shadow, concept revision 2026-10-08: 900969 Shadow Word: Pain +25 % (a pure
+-- DoT: SPELLMOD_DOT 22, flags0 0x8000), 900970 Mind Blast +25 % and 900971 +9
 -- targets (value 10; flags0 0x2000), 900972 Shadowform: Soul Feast (periodic
 -- dummy every 5 s = the Mind Flay pulse; the kill stacks are a PlayerScript),
--- 900973 its stacks (aura 79 +1 % Shadow damage, 100 stacks, 60 s), 900974 the
+-- 900973 its stacks (aura 79 +1 % Shadow damage, 30 stacks, 60 s), 900974 the
 -- free Mind Flay (Mind Flay rank 9's tick 196 every 1 s for 3 s, 0.257 spell
 -- power, Mind Flay's damage flag 0x800000, and its 50 % slow) as an aura on the
 -- enemy - no channel, so no cast bar, 900975 Shadowform: Lesser Tentacles
@@ -195,19 +195,19 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `A
 -- none of the priest's modifiers).
 DELETE FROM `spell_dbc` WHERE `ID` IN (900969, 900970, 900971, 900972, 900973, 900974, 900975, 900976);
 INSERT INTO `spell_dbc` (`ID`, `DispelType`, `Attributes`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectAuraPeriod_1`, `EffectSpellClassMaskA_1`, `EffectSpellClassMaskA_2`, `EffectSpellClassMaskA_3`, `Effect_2`, `EffectDieSides_2`, `EffectBasePoints_2`, `ImplicitTargetA_2`, `EffectAura_2`, `EffectMiscValue_2`, `EffectAuraPeriod_2`, `EffectSpellClassMaskB_1`, `CumulativeAura`, `SpellClassSet`, `SpellVisualID_1`, `SpellIconID`, `SchoolMask`, `Name_Lang_enUS`, `Name_Lang_Mask`) VALUES
-(900969, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 108, 22, 0, 0x8000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 234, 0, 'Shadow Word: Pain: +50% Damage', 0x003F3F),
-(900970, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0x2000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 95, 0, 'Mind Blast: +50% Damage', 0x003F3F),
+(900969, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 108, 22, 0, 0x8000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 234, 0, 'Shadow Word: Pain: +25% Damage', 0x003F3F),
+(900970, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0x2000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 95, 0, 'Mind Blast: +25% Damage', 0x003F3F),
 (900971, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0x2000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 95, 0, 'Mind Blast: +9 Targets', 0x003F3F),
 (900972, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 226, 0, 5000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 1552, 0, 'Shadowform: Soul Feast', 0x003F3F),
-(900973, 0, 0, 0, 1, 3, 1, -1, 6, 0, 1, 1, 79, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 100, 6, 0, 1552, 0, 'Soul Feast', 0x003F3F),
+(900973, 0, 0, 0, 1, 3, 1, -1, 6, 0, 1, 1, 79, 32, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 30, 6, 0, 1552, 0, 'Soul Feast', 0x003F3F),
 (900975, 0, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 6, 0, 2296, 0, 'Shadowform: Lesser Tentacles', 0x003F3F);
 INSERT INTO `spell_dbc` (`ID`, `DispelType`, `Attributes`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `ImplicitTargetB_1`, `EffectRadiusIndex_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectAuraPeriod_1`, `EffectMultipleValue_1`, `EffectBonusMultiplier_1`, `EffectChainAmplitude_1`, `Effect_2`, `EffectDieSides_2`, `EffectBasePoints_2`, `ImplicitTargetA_2`, `EffectAura_2`, `EffectMiscValue_2`, `EffectMechanic_2`, `EffectChainAmplitude_2`, `Effect_3`, `EffectBasePoints_3`, `ImplicitTargetA_3`, `EffectAura_3`, `EffectMiscValue_3`, `SpellClassSet`, `SpellClassMask_1`, `SpellVisualID_1`, `SpellIconID`, `SchoolMask`, `DefenseType`, `PreventionType`, `Name_Lang_enUS`, `Name_Lang_Mask`) VALUES
 (900974, 1, 0, 0, 1, 27, 13, -1, 6, 0, 196, 6, 0, 0, 3, 0, 1000, 0, 0.257, 1.0, 6, 0, -50, 6, 33, 0, 11, 1.0, 0, 0, 0, 0, 0, 6, 0x800000, 12637, 548, 32, 1, 1, 'Mind Flay', 0x003F3F),
 (900976, 0, 0, 0, 1, 0, 11, -1, 2, 200, 400, 6, 0, 0, 0, 0, 0, 0, 0, 1.0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 3057, 95, 32, 1, 1, 'Tentacle Lash', 0x003F3F);
 
 -- Priest: spell_proc. 900933 (concept revision 2026-10-08): direct priest heals
--- (DONE_SPELL_MAGIC_DMG_CLASS_POS 0x4000, heal type 2, hit phase), 50 %, no
--- cooldown (was 20 %, 3 s). 900904 Atonement: melee 0x4, melee abilities 0x10,
+-- (DONE_SPELL_MAGIC_DMG_CLASS_POS 0x4000, heal type 2, hit phase), 50 %, once
+-- a second (since 2026-12-30). 900904 Atonement: melee 0x4, melee abilities 0x10,
 -- ranged/wand 0x40, ranged abilities 0x100, no-class spells 0x1000, spells
 -- 0x10000, ticks 0x40000; damage, hit phase; triggered damage counts too
 -- (PROC_ATTR_TRIGGERED_CAN_PROC 0x2); Holy damage only (SchoolMask 2, third
@@ -216,7 +216,7 @@ INSERT INTO `spell_dbc` (`ID`, `DispelType`, `Attributes`, `AttributesEx3`, `Cas
 DELETE FROM `spell_proc` WHERE `SpellId` IN (900904, 900933, 900938, 900966, 900967);
 INSERT INTO `spell_proc` (`SpellId`, `SchoolMask`, `SpellFamilyName`, `SpellFamilyMask0`, `SpellFamilyMask1`, `SpellFamilyMask2`, `ProcFlags`, `SpellTypeMask`, `SpellPhaseMask`, `HitMask`, `AttributesMask`, `DisableEffectsMask`, `ProcsPerMinute`, `Chance`, `Cooldown`, `Charges`) VALUES
 (900904, 2, 0, 0, 0, 0, 0x51154, 1, 2, 0, 0x2, 0, 0, 100, 0, 0),
-(900933, 0, 6, 0, 0, 0, 0x4000, 2, 2, 0, 0, 0, 0, 50, 0, 0),
+(900933, 0, 6, 0, 0, 0, 0x4000, 2, 2, 0, 0, 0, 0, 50, 1000, 0),
 (900938, 0, 0, 0, 0, 0, 0x01000000, 0, 0, 0, 0, 0, 0, 100, 0, 0),
 (900966, 0, 6, 0, 0, 0, 0x40000, 1, 2, 0, 0, 0, 0, 20, 2000, 0),
 (900967, 0, 6, 0, 0, 0, 0x40000, 1, 2, 0, 0, 0, 0, 15, 3000, 0);
@@ -261,7 +261,7 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `A
 DELETE FROM `spell_proc` WHERE `SpellId` IN (901101, 901102, 901103, 901104);
 INSERT INTO `spell_proc` (`SpellId`, `SchoolMask`, `SpellFamilyName`, `SpellFamilyMask0`, `SpellFamilyMask1`, `SpellFamilyMask2`, `ProcFlags`, `SpellTypeMask`, `SpellPhaseMask`, `HitMask`, `AttributesMask`, `DisableEffectsMask`, `ProcsPerMinute`, `Chance`, `Cooldown`, `Charges`) VALUES
 (901101, 0, 0, 0, 0, 0, 0x2, 0, 0, 0, 0, 0, 0, 100, 0, 0),
-(901102, 0, 0, 0, 0, 0, 0x14, 0, 2, 0, 0, 0, 0, 25, 1000, 0),
+(901102, 0, 0, 0, 0, 0, 0x14, 0, 2, 0, 0, 0, 0, 15, 1000, 0),
 (901103, 0, 0, 0, 0, 0, 0x10154, 1, 2, 0, 0, 0, 0, 10, 1000, 0),
 (901104, 0, 0, 0, 0, 0, 0x8, 0, 0, 0x2074, 0, 0, 0, 100, 2000, 0);
 

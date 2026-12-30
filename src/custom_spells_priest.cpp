@@ -62,7 +62,7 @@ namespace
     constexpr uint32 REDEMPTION_GUARDIAN_GRACE_MS     = 1000;
     constexpr int32 REDEMPTION_HEALTH_PCT             = 50;
     constexpr uint32 REDEMPTION_MANA_PCT              = 50;
-    constexpr uint8 SOUL_FEAST_MAX_STACKS             = 100;
+    constexpr uint8 SOUL_FEAST_MAX_STACKS             = 30; // the aura's CumulativeAura
     constexpr float FREE_FLAY_RANGE                   = 30.0f;
     constexpr uint32 TENTACLE_LIFETIME_MS             = 15000;
     constexpr uint32 TENTACLE_LIMIT                   = 10;
@@ -841,7 +841,7 @@ class spell_custom_pri_dot_spread : public AuraScript
 //  900972 Shadowform: Soul Feast, 900975 Shadowform: Lesser
 //  Tentacles (2026-10-08)
 //  Concept: "killing an enemy in shadow form infuses his soul an
-//  increases your shadow damage by 1% (100 stacks). At 100 stacks auto
+//  increases your shadow damage by 1% (30 stacks). At 30 stacks auto
 //  cast mind flay on a random target every 5 seconds (the triggered
 //  cast is not interruptible and doesnt affect the players normal
 //  cast during that time)" and "killing an enemy while in shadowform
@@ -850,8 +850,8 @@ class spell_custom_pri_dot_spread : public AuraScript
 //  The kill (the priest's own killing blow, a creature or a player;
 //  no critters or totems) in Shadowform:
 //  - Soul Feast: a stack of 900973 (aura 79 +1 % Shadow damage,
-//    100 stacks, 60 s, refreshed by each kill). The passive's 5-s
-//    pulse: at 100 stacks a random enemy in combat within 30 yd gets
+//    30 stacks, 60 s, refreshed by each kill). The passive's 5-s
+//    pulse: at 30 stacks a random enemy in combat within 30 yd gets
 //    900974 - Mind Flay's damage (196 a second for 3 sec, 0.257 spell
 //    power, Mind Flay's damage family flags) and its 50 % slow as an
 //    aura on the enemy, not a channel: no cast bar, nothing to

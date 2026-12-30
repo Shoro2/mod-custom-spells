@@ -55,10 +55,10 @@ expect dk spellmod 49924 jumptargets 0 == 0
 expect dk spellmod 47632 jumptargets 0 == 0
 
 # ---------------------------------------------------------------- Blood
-log Blood - 900309 "Death Strike damage" (+50 %), 900310 "Death Strike targets" (+9 = 10, a melee chain in front of you)
+log Blood - 900309 "Death Strike damage" (+25 %), 900310 "Death Strike targets" (+9 = 10, a melee chain in front of you)
 do dk learn 900309
 do dk learn 900310
-expect dk spellmod 49924 damage 100 == 150
+expect dk spellmod 49924 damage 100 == 125
 expect dk spellmod 49924 jumptargets 0 == 10
 spelllog start
 do dk cast 49924 on d1 triggered
@@ -67,11 +67,11 @@ spelllog stop
 expect dk spell 49924 maxtargets >= 6
 
 # ---------------------------------------------------------------- Frost
-log Frost - 900343 "frost strike damage" (+50 %), 900344 "frost strike targets" (+9 = 10)
+log Frost - 900343 "frost strike damage" (+25 %), 900344 "frost strike targets" (+9 = 10)
 do dk learn 900343
 do dk learn 900344
 as gm .modify runicpower 100
-expect dk spellmod 55268 damage 100 == 150
+expect dk spellmod 55268 damage 100 == 125
 expect dk spellmod 55268 jumptargets 0 == 10
 spelllog start
 do dk cast 55268 on d1 triggered
@@ -80,10 +80,10 @@ spelllog stop
 expect dk spell 55268 maxtargets >= 6
 
 # ---------------------------------------------------------------- Unholy
-log Unholy - 900375 "Scourge Strike damage" (+50 %), 900376 "Scourge Strike targets" (+9 = 10)
+log Unholy - 900375 "Scourge Strike damage" (+25 %), 900376 "Scourge Strike targets" (+9 = 10)
 do dk learn 900375
 do dk learn 900376
-expect dk spellmod 55271 damage 100 == 150
+expect dk spellmod 55271 damage 100 == 125
 expect dk spellmod 55271 jumptargets 0 == 10
 spelllog start
 do dk cast 55271 on d1 triggered
@@ -91,10 +91,10 @@ wait 1500ms
 spelllog stop
 expect dk spell 55271 maxtargets >= 6
 
-log Unholy - 900377 "Death Coil damage" (+50 %), 900378 "Death Coil targets" (+9 = 10): both sit on the damage spell 47632, never on the cast 49895 (its core script heals friends it reaches)
+log Unholy - 900377 "Death Coil damage" (+25 %), 900378 "Death Coil targets" (+9 = 10): both sit on the damage spell 47632, never on the cast 49895 (its core script heals friends it reaches)
 do dk learn 900377
 do dk learn 900378
-expect dk spellmod 47632 damage 100 == 150
+expect dk spellmod 47632 damage 100 == 125
 expect dk spellmod 47632 jumptargets 0 == 10
 expect dk spellmod 49895 jumptargets 0 == 0
 as gm .modify runicpower 100

@@ -39,11 +39,11 @@ log Control - without the passive the traps are unmodified
 expect hu spellmod 49065 damage 100 == 100
 expect hu spellmod 51740 dot 100 == 100
 
-log Survival - 900573 "traps +50% damage": Explosive Trap's hit and burn, Immolation Trap's burn
+log Survival - 900573 "traps +25 % damage": Explosive Trap's hit and burn, Immolation Trap's burn
 do hu learn 900573
-expect hu spellmod 49065 damage 100 == 150
-expect hu spellmod 49065 dot 100 == 150
-expect hu spellmod 51740 dot 100 == 150
+expect hu spellmod 49065 damage 100 == 125
+expect hu spellmod 49065 dot 100 == 125
+expect hu spellmod 51740 dot 100 == 125
 
 # ---------------------------------------------------------------- wave 2
 log Survival - 900574 "auto cast a random trap every 5 seconds while in combat": Explosive Trap is the only trap the hunter knows (Immolation unlearned), so the trap that goes off is the Explosive Trap Effect 49065 - out of combat nothing goes off in 6 s (the first tick is 5 s after the passive is learned)

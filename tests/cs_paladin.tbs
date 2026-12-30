@@ -56,10 +56,10 @@ do pa approach d1
 wait 1s
 
 # ---------------------------------------------------------------- Holy
-log Holy - 900203 Holy Shock +50 % (damage and heal)
+log Holy - 900203 Holy Shock +25 % (damage and heal)
 do pa learn 900203
-expect pa spellmod 48823 damage 100 == 150
-expect pa spellmod 48821 damage 100 == 150
+expect pa spellmod 48823 damage 100 == 125
+expect pa spellmod 48821 damage 100 == 125
 
 log Holy - 900200 a damaging Holy Shock bursts around its target (three tries: the bot has no spell hit, a miss is legal)
 do pa learn 900200
@@ -106,10 +106,10 @@ expect pa spell 48821 hits == 1
 expect pa spell 48823 casts == 1
 as gm .unlearn 900202
 
-log Holy - 900206 Consecration +50 %, 900207 +5 sec
+log Holy - 900206 Consecration +25 %, 900207 +5 sec
 do pa learn 900206
 do pa learn 900207
-expect pa spellmod 48819 dot 100 == 150
+expect pa spellmod 48819 dot 100 == 125
 expect pa spellmod 48819 duration 8000 == 13000
 
 log Holy - 900205 Consecration follows you; 900204 it also heals (from the middle)
@@ -141,24 +141,24 @@ as gm .additem 36458
 do pa equip 36500
 do pa equip 36458
 
-log Protection - 900235 Avenger's Shield +9 targets, 900236 +50 %
+log Protection - 900235 Avenger's Shield +9 targets, 900236 +25 %
 do pa goto -279 150 -423.2
 wait 500ms
 do pa approach d1
 do pa learn 900235
 do pa learn 900236
 expect pa spellmod 48827 jumptargets 0 == 9
-expect pa spellmod 48827 damage 100 == 150
+expect pa spellmod 48827 damage 100 == 125
 spelllog start
 do pa cast 48827 on d1 triggered
 wait 2s
 spelllog stop
 expect pa spell 48827 maxtargets >= 8
 
-log Protection - 900237 Holy Shield +99 charges, 900238 +50 %
+log Protection - 900237 Holy Shield +99 charges, 900238 +25 %
 do pa learn 900237
 do pa learn 900238
-expect pa spellmod 48952 damage 100 == 150
+expect pa spellmod 48952 damage 100 == 125
 do pa cast 48952 triggered
 wait 500ms
 expect pa auracharges 48952 >= 100
@@ -231,11 +231,11 @@ expect pa spell 53385 hits <= 8
 as gm .unaura 59756
 as gm .unaura 62627
 
-log Retribution - 900271 Divine Storm +50 %, 900272 Crusader Strike +50 %
+log Retribution - 900271 Divine Storm +25 %, 900272 Crusader Strike +25 %
 do pa learn 900271
 do pa learn 900272
-expect pa spellmod 53385 damage 100 == 150
-expect pa spellmod 35395 damage 100 == 150
+expect pa spellmod 53385 damage 100 == 125
+expect pa spellmod 35395 damage 100 == 125
 
 log Retribution - 900273 Crusader Strike +9 targets (a cleave in front of you)
 do pa learn 900273

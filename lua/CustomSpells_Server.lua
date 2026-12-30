@@ -38,17 +38,17 @@ end
 
 -- BEGIN GENERATED SPELL_BADGES (tools/client_spell_sync.py --lua; edit data/spellbook_enUS.json, not this block)
 local SPELL_BADGES = {
-	[900100] = "+50%", -- Mortal Strike: +50% Damage
+	[900100] = "+25%", -- Mortal Strike: +25% Damage
 	[900101] = "-2s", -- Mortal Strike: -2 sec Cooldown
-	[900102] = "+50%", -- Overpower: +50% Damage
+	[900102] = "+25%", -- Overpower: +25% Damage
 	[900103] = "+9", -- Mortal Strike: +9 Targets
 	[900104] = "+9", -- Overpower: +9 Targets
 	[900105] = "PROC", -- Critical Execution
 	[900107] = "-0.5s", -- Timed Attacks
 	[900108] = "ALL", -- Whirlwind: Unlimited Targets
-	[900109] = "+50%", -- Bloodthirst: +50% Damage
+	[900109] = "+25%", -- Bloodthirst: +25% Damage
 	[900110] = "+9", -- Bloodthirst: +9 Targets
-	[900111] = "+50%", -- Whirlwind: +50% Damage
+	[900111] = "+25%", -- Whirlwind: +25% Damage
 	[900112] = "ALL", -- Cleave: Unlimited Targets
 	[900114] = "PROC", -- Whirly Attacks
 	[900116] = "x5", -- Bloody Whirlwind
@@ -56,27 +56,27 @@ local SPELL_BADGES = {
 	[900118] = "+OP", -- Whirlwind: Overpower
 	[900119] = "+BT", -- Whirlwind: Bloodthirst
 	[900133] = "ANY", -- Whirlwind: Any Stance
-	[900168] = "+50%", -- Revenge: +50% Damage
+	[900168] = "+25%", -- Revenge: +25% Damage
 	[900169] = "AoE", -- Revenge: Sweeping
 	[900170] = "REND", -- Thunder Clap: Rend and Sunder
-	[900171] = "+50%", -- Thunder Clap: +50% Damage
+	[900171] = "+25%", -- Thunder Clap: +25% Damage
 	[900172] = "PROC", -- Devastate Lightning
 	[900173] = "PROC", -- Block: Enhanced Thunder Clap
 	[900200] = "BURST", -- Holy Shock: Burst
 	[900201] = "RAYS", -- Holy Shock: Radiance
 	[900202] = "BOTH", -- Holy Shock: Both Ways
-	[900203] = "+50%S", -- Holy Shock: +50% Effect
+	[900203] = "+25%S", -- Holy Shock: +25% Effect
 	[900204] = "HEAL", -- Consecration: Healing
 	[900205] = "MOVE", -- Consecration: Follows You
-	[900206] = "+50%", -- Consecration: +50% Damage
+	[900206] = "+25%", -- Consecration: +25% Damage
 	[900207] = "+5s", -- Consecration: +5 sec Duration
 	[900213] = "AoE", -- Enlightened Heals
 	[900214] = "ERUPT", -- Holy Shock: Light Erupts
 	[900234] = "MOVEP", -- Consecration: Follows You
 	[900235] = "+9", -- Avenger's Shield: +9 Targets
-	[900236] = "+50%", -- Avenger's Shield: +50% Damage
+	[900236] = "+25%", -- Avenger's Shield: +25% Damage
 	[900237] = "+99", -- Holy Shield: +99 Charges
-	[900238] = "+50%", -- Holy Shield: +50% Damage
+	[900238] = "+25%", -- Holy Shield: +25% Damage
 	[900239] = "CONS", -- Avenger's Shield: Consecration
 	[900240] = "+AS", -- Judgement: Avenger's Shield
 	[900241] = "-2s", -- Judgement: -2 sec Cooldown
@@ -84,8 +84,8 @@ local SPELL_BADGES = {
 	[900268] = "MOVER", -- Consecration: Follows You
 	[900269] = "-2s", -- Judgement: -2 sec Cooldown
 	[900270] = "+6", -- Divine Storm: +6 Targets
-	[900271] = "+50%", -- Divine Storm: +50% Damage
-	[900272] = "+50%", -- Crusader Strike: +50% Damage
+	[900271] = "+25%", -- Divine Storm: +25% Damage
+	[900272] = "+25%", -- Crusader Strike: +25% Damage
 	[900273] = "+9", -- Crusader Strike: +9 Targets
 	[900274] = "x10", -- Exorcism Power
 	[900266] = "x8", -- Divine Barrage
@@ -101,23 +101,23 @@ local SPELL_BADGES = {
 	[900534] = "x20", -- Barrage
 	[900537] = "STING", -- Multi-Shot: Serpent Sting
 	[900538] = "+9", -- Chimera Shot: +9 Targets
-	[900539] = "+50%", -- Chimera Shot: +50% Damage
+	[900539] = "+25%", -- Chimera Shot: +25% Damage
 	[900540] = "x5", -- Running Aim
 	[900566] = "PROC", -- Explosive Traps
 	[900568] = "+5%", -- Blade and Shot
 	[900571] = "+9R", -- Raptor Strike: +9 Targets
-	[900572] = "+50%R", -- Raptor Strike: +50% Damage
-	[900573] = "+50%", -- Traps: +50% Damage
+	[900572] = "+25%R", -- Raptor Strike: +25% Damage
+	[900573] = "+25%", -- Traps: +25% Damage
 	[900574] = "RAND", -- Random Traps
 	[900575] = "x2", -- Trap Echo
 	[900576] = "GRAB", -- Trap Grab
 	[900600] = "+50%", -- Energy: +50% Regeneration
-	[900601] = "+50%", -- Mutilate: +50% Damage
-	[900602] = "+50%", -- Poisons: +50% Damage
+	[900601] = "+25%", -- Mutilate: +25% Damage
+	[900602] = "+25%", -- Poisons: +25% Damage
 	[900603] = "NOVA", -- Poison Nova
 	[900605] = "+9", -- Mutilate: +9 Targets
 	[900606] = "JUMP", -- Hunger for Blood: Contagion
-	[900633] = "+50%", -- Sinister Strike: +50% Damage
+	[900633] = "+25%", -- Sinister Strike: +25% Damage
 	[900634] = "+9", -- Sinister Strike: +9 Targets
 	[900635] = "2min", -- Blade Flurry: 2 min Duration
 	[900636] = "+9", -- Blade Flurry: +9 Targets
@@ -126,10 +126,10 @@ local SPELL_BADGES = {
 	[900642] = "FAN", -- Killing Spree: Fan of Knives
 	[900643] = "BLEED", -- Fan of Knives: Serrated Blades
 	[900666] = "+50%", -- Energy: +50% Regeneration
-	[900667] = "+50%", -- Hemorrhage: +50% Damage
+	[900667] = "+25%", -- Hemorrhage: +25% Damage
 	[900668] = "+9", -- Hemorrhage: +9 Targets
 	[900670] = "+9", -- Ambush: +9 Targets
-	[900671] = "+50%", -- Ambush: +50% Damage
+	[900671] = "+25%", -- Ambush: +25% Damage
 	[900672] = "FLOW", -- Shadow Dance: Flow
 	[900674] = "ANY", -- Frontal Assault
 	[900900] = "BOOM", -- Power Word: Shield: Explosion
@@ -137,69 +137,69 @@ local SPELL_BADGES = {
 	[900902] = "5s", -- Weakened Soul: 5 sec
 	[900904] = "HEAL", -- Atonement
 	[900905] = "+9", -- Smite: +9 Targets
-	[900906] = "+50%", -- Smite: +50% Damage
-	[900907] = "+50%", -- Penance: +50% Healing
+	[900906] = "+25%", -- Smite: +25% Damage
+	[900907] = "+25%", -- Penance: +25% Healing
 	[900908] = "SHLD", -- Mana Burn: Burnt Reserve
 	[900910] = "x50", -- Inner Fire: Fifty Stacks
 	[900912] = "+4", -- Penance: Four More
 	[900933] = "PROC", -- Holy Fire Heals
 	[900935] = "+9", -- Holy Fire: +9 Targets
-	[900936] = "+50%", -- Holy Fire: +50% Damage
+	[900936] = "+25%", -- Holy Fire: +25% Damage
 	[900937] = "AUTO", -- Lightwell: Auto Renew
 	[900938] = "GUARD", -- Spirit of Redemption: Guardian
 	[900941] = "RAD", -- Holy Nova: +50% Radius
 	[900942] = "x10", -- Holy Nova: Kindled Fire
-	[900944] = "+50%", -- Holy Nova: +50% Damage and Healing
-	[900945] = "+50%", -- Prayer of Mending: +50% Healing
+	[900944] = "+25%", -- Holy Nova: +25% Damage and Healing
+	[900945] = "+25%", -- Prayer of Mending: +25% Healing
 	[900946] = "+1", -- Prayer of Mending: Second Jump
 	[900947] = "WAVE", -- Divine Hymn: Waves of Light
 	[900949] = "CAST", -- Spirit of Redemption: Spirit Casting
 	[900966] = "ERUPT", -- Shadow Eruption
 	[900967] = "SPRD", -- Spreading Shadows
-	[900969] = "+50%", -- Shadow Word: Pain: +50% Damage
-	[900970] = "+50%", -- Mind Blast: +50% Damage
+	[900969] = "+25%", -- Shadow Word: Pain: +25% Damage
+	[900970] = "+25%", -- Mind Blast: +25% Damage
 	[900971] = "+9", -- Mind Blast: +9 Targets
 	[900972] = "FEAST", -- Shadowform: Soul Feast
 	[900975] = "TENT", -- Shadowform: Lesser Tentacles
-	[900977] = "+50%", -- Mind Sear: +50% Damage
+	[900977] = "+25%", -- Mind Sear: +25% Damage
 	[900978] = "+25%", -- Mind Flay: Quickened Flay
 	[900980] = "+3", -- Mind Sear: Three More
 	[900981] = "PULL", -- Shadowfiend: Dark Pull
 	[900300] = "x2", -- Dancing Rune Weapon: Two Blades
 	[900301] = "ECHO", -- Dancing Rune Weapon: Double Cast
-	[900302] = "+50%", -- Heart Strike: +50% Damage
+	[900302] = "+25%", -- Heart Strike: +25% Damage
 	[900303] = "+9", -- Heart Strike: +9 Targets
 	[900304] = "PROC", -- Death Coil Strikes
 	[900306] = "BOOM", -- Bloodworm Burst
-	[900309] = "+50%", -- Death Strike: +50% Damage
+	[900309] = "+25%", -- Death Strike: +25% Damage
 	[900310] = "+9", -- Death Strike: +9 Targets
 	[900311] = "PROC", -- Plague Retaliation
 	[900312] = "+50%", -- Rune Tap: Shadow Power
 	[900333] = "WYRM", -- Raise Dead: Frost Wyrm
-	[900334] = "+50%", -- Obliterate: +50% Damage
+	[900334] = "+25%", -- Obliterate: +25% Damage
 	[900335] = "+9", -- Obliterate: +9 Targets
-	[900336] = "+50%", -- Howling Blast: +50% Damage
+	[900336] = "+25%", -- Howling Blast: +25% Damage
 	[900337] = "DoT", -- Howling Blast: Diseases
 	[900338] = "LEECH", -- Lichborne: Leech
 	[900340] = "PROC", -- Icy Talons: Frozen Strikes
-	[900343] = "+50%", -- Frost Strike: +50% Damage
+	[900343] = "+25%", -- Frost Strike: +25% Damage
 	[900344] = "+9", -- Frost Strike: +9 Targets
 	[900345] = "FROST", -- Frost Wyrm: Frozen Breath
 	[900366] = "ERUPT", -- Plague Eruption
 	[900369] = "AoE", -- Ghoul Cleave
 	[900371] = "PROC", -- Risen Army
 	[900373] = "MOVE", -- Death and Decay: Around You
-	[900375] = "+50%", -- Scourge Strike: +50% Damage
+	[900375] = "+25%", -- Scourge Strike: +25% Damage
 	[900376] = "+9", -- Scourge Strike: +9 Targets
-	[900377] = "+50%", -- Death Coil: +50% Damage
+	[900377] = "+25%", -- Death Coil: +25% Damage
 	[900378] = "+9", -- Death Coil: +9 Targets
 	[900379] = "x5", -- Summon Gargoyle: Army
 	[900380] = "AUTO", -- Corpse Explosion: Corpse Blast
 	[900381] = "WORM", -- Corpse Explosion: Corpse Worms
 	[900400] = "+6", -- Chain Lightning: +6 Targets
-	[900410] = "+50%", -- Lightning Bolt: +50% Damage
+	[900410] = "+25%", -- Lightning Bolt: +25% Damage
 	[900411] = "+9", -- Lightning Bolt: +9 Targets
-	[900412] = "+50%", -- Chain Lightning: +50% Damage
+	[900412] = "+25%", -- Chain Lightning: +25% Damage
 	[900401] = "SPRT", -- Totem Spirits
 	[900402] = "RAG", -- Fire Elemental: Ragnaros
 	[900403] = "OVER", -- Lava Overload
@@ -207,7 +207,7 @@ local SPELL_BADGES = {
 	[900405] = "RESET", -- Flame Shock: Lava Reset
 	[900406] = "x2", -- Lava Burst: Two Charges
 	[900407] = "INST", -- Lava Burst: Clearcast Instant
-	[900413] = "+50%", -- Lava Burst: +50% Damage
+	[900413] = "+25%", -- Lava Burst: +25% Damage
 	[900414] = "+9", -- Lava Burst: +9 Targets
 	[900415] = "+2%", -- Elemental Resonance
 	[900418] = "+CL", -- Lightning Shield: Chain Lightning
@@ -217,9 +217,9 @@ local SPELL_BADGES = {
 	[900436] = "PROC", -- Spirit Wolf Call
 	[900437] = "HASTE", -- Spirit Wolves: Haste
 	[900438] = "+CL", -- Spirit Wolves: Chain Lightning
-	[900441] = "+50%", -- Stormstrike: +50% Damage
+	[900441] = "+25%", -- Stormstrike: +25% Damage
 	[900442] = "+9", -- Stormstrike: +9 Targets
-	[900443] = "+50%", -- Lava Lash: +50% Damage
+	[900443] = "+25%", -- Lava Lash: +25% Damage
 	[900444] = "+9", -- Lava Lash: +9 Targets
 	[900445] = "RUSH", -- Ghost Wolf: Storm Rush
 	[900466] = "SPRT", -- Totem Spirits
@@ -230,7 +230,7 @@ local SPELL_BADGES = {
 	[900472] = "ALL", -- Earth Shield: Unlimited Targets
 	[900473] = "SURGE", -- Healing Stream: Surge
 	[900700] = "MANA", -- Deep Reserves
-	[900701] = "+50%", -- Arcane Barrage: +50% Damage
+	[900701] = "+25%", -- Arcane Barrage: +25% Damage
 	[900702] = "+9", -- Arcane Barrage: +9 Targets
 	[900703] = "-50%", -- Arcane Blast: -50% Cast Time
 	[900704] = "+9", -- Arcane Blast: +9 Targets
@@ -246,29 +246,29 @@ local SPELL_BADGES = {
 	[900721] = "+5%", -- Mirror Images: Strength in Numbers
 	[900713] = "GRND", -- Targeted Blink
 	[900723] = "THRU", -- Blink: Through the Enemy
-	[900733] = "+50%", -- Fireball: +50% Damage
+	[900733] = "+25%", -- Fireball: +25% Damage
 	[900734] = "+9", -- Fireball: +9 Targets
 	[900735] = "+9", -- Pyroblast: +9 Targets
-	[900736] = "+50%", -- Pyroblast: +50% Damage
+	[900736] = "+25%", -- Pyroblast: +25% Damage
 	[900737] = "CRIT", -- Fire Blast: Swift and Sure
 	[900738] = "INST", -- Pyroblast: Hot Streak
 	[900741] = "AoE", -- Meteor
 	[900744] = "+LB", -- Dragon's Breath: Living Bomb
 	[900745] = "+FS", -- Molten Armor: Flamestrike
-	[900766] = "+50%", -- Frostbolt: +50% Damage
+	[900766] = "+25%", -- Frostbolt: +25% Damage
 	[900767] = "+9", -- Frostbolt: +9 Targets
-	[900768] = "+50%", -- Ice Lance: +50% Damage
+	[900768] = "+25%", -- Ice Lance: +25% Damage
 	[900769] = "+9", -- Ice Lance: +9 Targets
 	[900770] = "PERM", -- Water Elemental: Permanent
 	[900771] = "AoE", -- Comet Shower
 	[900775] = "+IL", -- Ice Block: Ice Lance Barrage
 	[900776] = "BOOM", -- Ice Block: Detonation
 	[900800] = "ERUPT", -- Shadow Eruption
-	[900801] = "+50%", -- Corruption: +50% Damage
+	[900801] = "+25%", -- Corruption: +25% Damage
 	[900802] = "SPRD", -- Spreading Affliction
 	[900804] = "+1%", -- Withering Harvest
-	[900807] = "+50%", -- Curse of Agony: +50% Damage
-	[900808] = "+50%", -- Drain Life: +50% Damage
+	[900807] = "+25%", -- Curse of Agony: +25% Damage
+	[900808] = "+25%", -- Drain Life: +25% Damage
 	[900809] = "+10%", -- Life Tap: Dark Tithe
 	[900811] = "+9", -- Drain Life: +9 Targets
 	[900833] = "+5s", -- Metamorphosis: Feast
@@ -284,25 +284,25 @@ local SPELL_BADGES = {
 	[900839] = "+50%", -- Felguard: +50% Damage
 	[900858] = "x2", -- Second Demon
 	[900853] = "ALL", -- Shadow Cleave: Unlimited Targets
-	[900854] = "+50%", -- Shadow Cleave: +50% Damage
+	[900854] = "+25%", -- Shadow Cleave: +25% Damage
 	[900855] = "+25%", -- Felhunter: Spell Shackles
 	[900857] = "STUN", -- Demon Charge: Shockwave
 	[900866] = "+9", -- Shadow Bolt: +9 Targets
-	[900867] = "+50%", -- Shadow Bolt: +50% Damage
-	[900868] = "+50%", -- Chaos Bolt: +50% Damage
+	[900867] = "+25%", -- Shadow Bolt: +25% Damage
+	[900868] = "+25%", -- Chaos Bolt: +25% Damage
 	[900869] = "-2s", -- Chaos Bolt: -2 sec Cooldown
 	[900870] = "+9", -- Chaos Bolt: +9 Targets
 	[900873] = "FREE", -- Hellfire: Free Movement
 	[900875] = "SELF", -- Rain of Fire: Around You
-	[900878] = "+50%S", -- Soul Fire: +50% Damage
+	[900878] = "+25%S", -- Soul Fire: +25% Damage
 	[900879] = "+9S", -- Soul Fire: +9 Targets
 	[900880] = "+9", -- Immolate: +9 Targets
 	[900881] = "x10", -- Incinerate: Stoked Soul Fire
 	[900883] = "+15%", -- Shadow Bolt: Shadow Immolate
 	[901000] = "+9", -- Moonfire: +9 Targets
-	[901001] = "+50%", -- Moonfire: +50% Damage
+	[901001] = "+25%", -- Moonfire: +25% Damage
 	[901002] = "AREA", -- Starfall: +50% Area
-	[901003] = "+50%", -- Starfall: +50% Damage
+	[901003] = "+25%", -- Starfall: +25% Damage
 	[901004] = "RESET", -- Starfall: Starlight Reset
 	[901005] = "x10", -- Starfall: 10 Stacks
 	[901006] = "+1%", -- Lunar Frenzy
@@ -310,31 +310,31 @@ local SPELL_BADGES = {
 	[901010] = "OWLS", -- Force of Nature: Star Owls
 	[901033] = "BLEED", -- Swipe (Bear): Bleed
 	[901035] = "BLEED", -- Maul: Bleeding Wounds
-	[901036] = "+50%", -- Swipe (Bear): +50% Damage
+	[901036] = "+25%", -- Swipe (Bear): +25% Damage
 	[901037] = "OPEN", -- Thorns: Open Wounds
 	[901039] = "+1%", -- Ursine Bulwark
 	[901049] = "BLDC", -- Swipe (Cat): Bleed
 	[901051] = "+50%", -- Energy: +50% Regeneration
-	[901052] = "+50%C", -- Swipe (Cat): +50% Damage
+	[901052] = "+25%C", -- Swipe (Cat): +25% Damage
 	[901053] = "ANY", -- Frontal Assault
 	[901054] = "RUSH", -- Berserk: Unleashed
-	[901042] = "+50%", -- Maul: +50% Damage
+	[901042] = "+25%", -- Maul: +25% Damage
 	[901043] = "+9", -- Maul: +9 Targets
-	[901057] = "+50%", -- Claw: +50% Damage
+	[901057] = "+25%", -- Claw: +25% Damage
 	[901058] = "+9", -- Claw: +9 Targets
-	[901059] = "+50%", -- Shred: +50% Damage
+	[901059] = "+25%", -- Shred: +25% Damage
 	[901060] = "+9", -- Shred: +9 Targets
 	[901066] = "PROC", -- Treant Call
 	[901067] = "HP+", -- Summons: Healing Power
 	[901068] = "BLOOM", -- Summons: Parting Bloom
 	[901069] = "REJUV", -- Thorns: Rejuvenation
-	[901070] = "+50%", -- Heal over Time: +50%
+	[901070] = "+25%", -- Heal over Time: +25%
 	[901071] = "x2", -- Heal over Time: Double Speed
 	[901072] = "MANA", -- Deep Reserves
 	[901101] = "HEAL", -- Killing Blow: Recovery
 	[901102] = "+1", -- Extra Attack
 	[901103] = "PROC", -- Cleaving Strikes
-	[901104] = "+50%", -- Riposte
+	[901104] = "+10%", -- Riposte
 	[901111] = "+5%", -- Empowered
 }
 -- END GENERATED SPELL_BADGES
@@ -358,17 +358,17 @@ end
 
 local CLASS_SPELLS = {
 	[1] = { -- Warrior
-		{ 900100, "Mortal Strike: +50% Damage", "Arms" },
+		{ 900100, "Mortal Strike: +25% Damage", "Arms" },
 		{ 900101, "Mortal Strike: -2 sec Cooldown", "Arms" },
-		{ 900102, "Overpower: +50% Damage", "Arms" },
+		{ 900102, "Overpower: +25% Damage", "Arms" },
 		{ 900103, "Mortal Strike: +9 Targets", "Arms" },
 		{ 900104, "Overpower: +9 Targets", "Arms" },
 		{ 900105, "Critical Execution", "Arms" },
 		{ 900107, "Timed Attacks", "Arms" },
 		{ 900108, "Whirlwind: Unlimited Targets", "Fury" },
-		{ 900109, "Bloodthirst: +50% Damage", "Fury" },
+		{ 900109, "Bloodthirst: +25% Damage", "Fury" },
 		{ 900110, "Bloodthirst: +9 Targets", "Fury" },
-		{ 900111, "Whirlwind: +50% Damage", "Fury" },
+		{ 900111, "Whirlwind: +25% Damage", "Fury" },
 		{ 900112, "Cleave: Unlimited Targets", "Fury" },
 		{ 900114, "Whirly Attacks", "Fury" },
 		{ 900116, "Bloody Whirlwind", "Fury" },
@@ -376,10 +376,10 @@ local CLASS_SPELLS = {
 		{ 900118, "Whirlwind: Overpower", "Arms" },
 		{ 900119, "Whirlwind: Bloodthirst", "Fury" },
 		{ 900133, "Whirlwind: Any Stance", "Fury" },
-		{ 900168, "Revenge: +50% Damage", "Protection" },
+		{ 900168, "Revenge: +25% Damage", "Protection" },
 		{ 900169, "Revenge: Sweeping", "Protection" },
 		{ 900170, "Thunder Clap: Rend and Sunder", "Protection" },
-		{ 900171, "Thunder Clap: +50% Damage", "Protection" },
+		{ 900171, "Thunder Clap: +25% Damage", "Protection" },
 		{ 900172, "Devastate Lightning", "Protection" },
 		{ 900173, "Block: Enhanced Thunder Clap", "Protection" },
 	},
@@ -387,18 +387,18 @@ local CLASS_SPELLS = {
 		{ 900200, "Holy Shock: Burst", "Holy" },
 		{ 900201, "Holy Shock: Radiance", "Holy" },
 		{ 900202, "Holy Shock: Both Ways", "Holy" },
-		{ 900203, "Holy Shock: +50% Effect", "Holy" },
+		{ 900203, "Holy Shock: +25% Effect", "Holy" },
 		{ 900204, "Consecration: Healing", "Holy" },
 		{ 900205, "Consecration: Follows You", "Holy" },
-		{ 900206, "Consecration: +50% Damage", "Holy" },
+		{ 900206, "Consecration: +25% Damage", "Holy" },
 		{ 900207, "Consecration: +5 sec Duration", "Holy" },
 		{ 900213, "Enlightened Heals", "Holy" },
 		{ 900214, "Holy Shock: Light Erupts", "Holy" },
 		{ 900234, "Consecration: Follows You", "Protection" },
 		{ 900235, "Avenger's Shield: +9 Targets", "Protection" },
-		{ 900236, "Avenger's Shield: +50% Damage", "Protection" },
+		{ 900236, "Avenger's Shield: +25% Damage", "Protection" },
 		{ 900237, "Holy Shield: +99 Charges", "Protection" },
-		{ 900238, "Holy Shield: +50% Damage", "Protection" },
+		{ 900238, "Holy Shield: +25% Damage", "Protection" },
 		{ 900239, "Avenger's Shield: Consecration", "Protection" },
 		{ 900240, "Judgement: Avenger's Shield", "Protection" },
 		{ 900241, "Judgement: -2 sec Cooldown", "Protection" },
@@ -406,8 +406,8 @@ local CLASS_SPELLS = {
 		{ 900268, "Consecration: Follows You", "Retribution" },
 		{ 900269, "Judgement: -2 sec Cooldown", "Retribution" },
 		{ 900270, "Divine Storm: +6 Targets", "Retribution" },
-		{ 900271, "Divine Storm: +50% Damage", "Retribution" },
-		{ 900272, "Crusader Strike: +50% Damage", "Retribution" },
+		{ 900271, "Divine Storm: +25% Damage", "Retribution" },
+		{ 900272, "Crusader Strike: +25% Damage", "Retribution" },
 		{ 900273, "Crusader Strike: +9 Targets", "Retribution" },
 		{ 900274, "Exorcism Power", "Retribution" },
 		{ 900266, "Divine Barrage", "Retribution" },
@@ -425,25 +425,25 @@ local CLASS_SPELLS = {
 		{ 900534, "Barrage", "Marksmanship" },
 		{ 900537, "Multi-Shot: Serpent Sting", "Marksmanship" },
 		{ 900538, "Chimera Shot: +9 Targets", "Marksmanship" },
-		{ 900539, "Chimera Shot: +50% Damage", "Marksmanship" },
+		{ 900539, "Chimera Shot: +25% Damage", "Marksmanship" },
 		{ 900540, "Running Aim", "Marksmanship" },
 		{ 900566, "Explosive Traps", "Survival" },
 		{ 900568, "Blade and Shot", "Survival" },
 		{ 900571, "Raptor Strike: +9 Targets", "Survival" },
-		{ 900572, "Raptor Strike: +50% Damage", "Survival" },
-		{ 900573, "Traps: +50% Damage", "Survival" },
+		{ 900572, "Raptor Strike: +25% Damage", "Survival" },
+		{ 900573, "Traps: +25% Damage", "Survival" },
 		{ 900574, "Random Traps", "Survival" },
 		{ 900575, "Trap Echo", "Survival" },
 		{ 900576, "Trap Grab", "Survival" },
 	},
 	[4] = { -- Rogue
 		{ 900600, "Energy: +50% Regeneration", "Assassination" },
-		{ 900601, "Mutilate: +50% Damage", "Assassination" },
-		{ 900602, "Poisons: +50% Damage", "Assassination" },
+		{ 900601, "Mutilate: +25% Damage", "Assassination" },
+		{ 900602, "Poisons: +25% Damage", "Assassination" },
 		{ 900603, "Poison Nova", "Assassination" },
 		{ 900605, "Mutilate: +9 Targets", "Assassination" },
 		{ 900606, "Hunger for Blood: Contagion", "Assassination" },
-		{ 900633, "Sinister Strike: +50% Damage", "Combat" },
+		{ 900633, "Sinister Strike: +25% Damage", "Combat" },
 		{ 900634, "Sinister Strike: +9 Targets", "Combat" },
 		{ 900635, "Blade Flurry: 2 min Duration", "Combat" },
 		{ 900636, "Blade Flurry: +9 Targets", "Combat" },
@@ -452,10 +452,10 @@ local CLASS_SPELLS = {
 		{ 900642, "Killing Spree: Fan of Knives", "Combat" },
 		{ 900643, "Fan of Knives: Serrated Blades", "Combat" },
 		{ 900666, "Energy: +50% Regeneration", "Subtlety" },
-		{ 900667, "Hemorrhage: +50% Damage", "Subtlety" },
+		{ 900667, "Hemorrhage: +25% Damage", "Subtlety" },
 		{ 900668, "Hemorrhage: +9 Targets", "Subtlety" },
 		{ 900670, "Ambush: +9 Targets", "Subtlety" },
-		{ 900671, "Ambush: +50% Damage", "Subtlety" },
+		{ 900671, "Ambush: +25% Damage", "Subtlety" },
 		{ 900672, "Shadow Dance: Flow", "Subtlety" },
 		{ 900674, "Frontal Assault", "Subtlety" },
 	},
@@ -465,31 +465,31 @@ local CLASS_SPELLS = {
 		{ 900902, "Weakened Soul: 5 sec", "Discipline" },
 		{ 900904, "Atonement", "Discipline" },
 		{ 900905, "Smite: +9 Targets", "Discipline" },
-		{ 900906, "Smite: +50% Damage", "Discipline" },
-		{ 900907, "Penance: +50% Healing", "Discipline" },
+		{ 900906, "Smite: +25% Damage", "Discipline" },
+		{ 900907, "Penance: +25% Healing", "Discipline" },
 		{ 900908, "Mana Burn: Burnt Reserve", "Discipline" },
 		{ 900910, "Inner Fire: Fifty Stacks", "Discipline" },
 		{ 900912, "Penance: Four More", "Discipline" },
 		{ 900933, "Holy Fire Heals", "Holy" },
 		{ 900935, "Holy Fire: +9 Targets", "Holy" },
-		{ 900936, "Holy Fire: +50% Damage", "Holy" },
+		{ 900936, "Holy Fire: +25% Damage", "Holy" },
 		{ 900937, "Lightwell: Auto Renew", "Holy" },
 		{ 900938, "Spirit of Redemption: Guardian", "Holy" },
 		{ 900941, "Holy Nova: +50% Radius", "Holy" },
 		{ 900942, "Holy Nova: Kindled Fire", "Holy" },
-		{ 900944, "Holy Nova: +50% Damage and Healing", "Holy" },
-		{ 900945, "Prayer of Mending: +50% Healing", "Holy" },
+		{ 900944, "Holy Nova: +25% Damage and Healing", "Holy" },
+		{ 900945, "Prayer of Mending: +25% Healing", "Holy" },
 		{ 900946, "Prayer of Mending: Second Jump", "Holy" },
 		{ 900947, "Divine Hymn: Waves of Light", "Holy" },
 		{ 900949, "Spirit of Redemption: Spirit Casting", "Holy" },
 		{ 900966, "Shadow Eruption", "Shadow" },
 		{ 900967, "Spreading Shadows", "Shadow" },
-		{ 900969, "Shadow Word: Pain: +50% Damage", "Shadow" },
-		{ 900970, "Mind Blast: +50% Damage", "Shadow" },
+		{ 900969, "Shadow Word: Pain: +25% Damage", "Shadow" },
+		{ 900970, "Mind Blast: +25% Damage", "Shadow" },
 		{ 900971, "Mind Blast: +9 Targets", "Shadow" },
 		{ 900972, "Shadowform: Soul Feast", "Shadow" },
 		{ 900975, "Shadowform: Lesser Tentacles", "Shadow" },
-		{ 900977, "Mind Sear: +50% Damage", "Shadow" },
+		{ 900977, "Mind Sear: +25% Damage", "Shadow" },
 		{ 900978, "Mind Flay: Quickened Flay", "Shadow" },
 		{ 900980, "Mind Sear: Three More", "Shadow" },
 		{ 900981, "Shadowfiend: Dark Pull", "Shadow" },
@@ -497,31 +497,31 @@ local CLASS_SPELLS = {
 	[6] = { -- Death Knight
 		{ 900300, "Dancing Rune Weapon: Two Blades", "Blood" },
 		{ 900301, "Dancing Rune Weapon: Double Cast", "Blood" },
-		{ 900302, "Heart Strike: +50% Damage", "Blood" },
+		{ 900302, "Heart Strike: +25% Damage", "Blood" },
 		{ 900303, "Heart Strike: +9 Targets", "Blood" },
 		{ 900304, "Death Coil Strikes", "Blood" },
 		{ 900306, "Bloodworm Burst", "Blood" },
-		{ 900309, "Death Strike: +50% Damage", "Blood" },
+		{ 900309, "Death Strike: +25% Damage", "Blood" },
 		{ 900310, "Death Strike: +9 Targets", "Blood" },
 		{ 900311, "Plague Retaliation", "Blood" },
 		{ 900312, "Rune Tap: Shadow Power", "Blood" },
 		{ 900333, "Raise Dead: Frost Wyrm", "Frost" },
-		{ 900334, "Obliterate: +50% Damage", "Frost" },
+		{ 900334, "Obliterate: +25% Damage", "Frost" },
 		{ 900335, "Obliterate: +9 Targets", "Frost" },
-		{ 900336, "Howling Blast: +50% Damage", "Frost" },
+		{ 900336, "Howling Blast: +25% Damage", "Frost" },
 		{ 900337, "Howling Blast: Diseases", "Frost" },
 		{ 900338, "Lichborne: Leech", "Frost" },
 		{ 900340, "Icy Talons: Frozen Strikes", "Frost" },
-		{ 900343, "Frost Strike: +50% Damage", "Frost" },
+		{ 900343, "Frost Strike: +25% Damage", "Frost" },
 		{ 900344, "Frost Strike: +9 Targets", "Frost" },
 		{ 900345, "Frost Wyrm: Frozen Breath", "Frost" },
 		{ 900366, "Plague Eruption", "Unholy" },
 		{ 900369, "Ghoul Cleave", "Unholy" },
 		{ 900371, "Risen Army", "Unholy" },
 		{ 900373, "Death and Decay: Around You", "Unholy" },
-		{ 900375, "Scourge Strike: +50% Damage", "Unholy" },
+		{ 900375, "Scourge Strike: +25% Damage", "Unholy" },
 		{ 900376, "Scourge Strike: +9 Targets", "Unholy" },
-		{ 900377, "Death Coil: +50% Damage", "Unholy" },
+		{ 900377, "Death Coil: +25% Damage", "Unholy" },
 		{ 900378, "Death Coil: +9 Targets", "Unholy" },
 		{ 900379, "Summon Gargoyle: Army", "Unholy" },
 		{ 900380, "Corpse Explosion: Corpse Blast", "Unholy" },
@@ -529,9 +529,9 @@ local CLASS_SPELLS = {
 	},
 	[7] = { -- Shaman
 		{ 900400, "Chain Lightning: +6 Targets", "Elemental" },
-		{ 900410, "Lightning Bolt: +50% Damage", "Elemental" },
+		{ 900410, "Lightning Bolt: +25% Damage", "Elemental" },
 		{ 900411, "Lightning Bolt: +9 Targets", "Elemental" },
-		{ 900412, "Chain Lightning: +50% Damage", "Elemental" },
+		{ 900412, "Chain Lightning: +25% Damage", "Elemental" },
 		{ 900401, "Totem Spirits", "Elemental" },
 		{ 900402, "Fire Elemental: Ragnaros", "Elemental" },
 		{ 900403, "Lava Overload", "Elemental" },
@@ -539,7 +539,7 @@ local CLASS_SPELLS = {
 		{ 900405, "Flame Shock: Lava Reset", "Elemental" },
 		{ 900406, "Lava Burst: Two Charges", "Elemental" },
 		{ 900407, "Lava Burst: Clearcast Instant", "Elemental" },
-		{ 900413, "Lava Burst: +50% Damage", "Elemental" },
+		{ 900413, "Lava Burst: +25% Damage", "Elemental" },
 		{ 900414, "Lava Burst: +9 Targets", "Elemental" },
 		{ 900415, "Elemental Resonance", "Elemental" },
 		{ 900418, "Lightning Shield: Chain Lightning", "Elemental" },
@@ -549,9 +549,9 @@ local CLASS_SPELLS = {
 		{ 900436, "Spirit Wolf Call", "Enhancement" },
 		{ 900437, "Spirit Wolves: Haste", "Enhancement" },
 		{ 900438, "Spirit Wolves: Chain Lightning", "Enhancement" },
-		{ 900441, "Stormstrike: +50% Damage", "Enhancement" },
+		{ 900441, "Stormstrike: +25% Damage", "Enhancement" },
 		{ 900442, "Stormstrike: +9 Targets", "Enhancement" },
-		{ 900443, "Lava Lash: +50% Damage", "Enhancement" },
+		{ 900443, "Lava Lash: +25% Damage", "Enhancement" },
 		{ 900444, "Lava Lash: +9 Targets", "Enhancement" },
 		{ 900445, "Ghost Wolf: Storm Rush", "Enhancement" },
 		{ 900466, "Totem Spirits", "Restoration" },
@@ -564,7 +564,7 @@ local CLASS_SPELLS = {
 	},
 	[8] = { -- Mage
 		{ 900700, "Deep Reserves", "Arcane" },
-		{ 900701, "Arcane Barrage: +50% Damage", "Arcane" },
+		{ 900701, "Arcane Barrage: +25% Damage", "Arcane" },
 		{ 900702, "Arcane Barrage: +9 Targets", "Arcane" },
 		{ 900703, "Arcane Blast: -50% Cast Time", "Arcane" },
 		{ 900704, "Arcane Blast: +9 Targets", "Arcane" },
@@ -580,18 +580,18 @@ local CLASS_SPELLS = {
 		{ 900720, "Blink: Mirror Image", "Arcane" },
 		{ 900721, "Mirror Images: Strength in Numbers", "Arcane" },
 		{ 900723, "Blink: Through the Enemy", "Arcane" },
-		{ 900733, "Fireball: +50% Damage", "Fire" },
+		{ 900733, "Fireball: +25% Damage", "Fire" },
 		{ 900734, "Fireball: +9 Targets", "Fire" },
 		{ 900735, "Pyroblast: +9 Targets", "Fire" },
-		{ 900736, "Pyroblast: +50% Damage", "Fire" },
+		{ 900736, "Pyroblast: +25% Damage", "Fire" },
 		{ 900737, "Fire Blast: Swift and Sure", "Fire" },
 		{ 900738, "Pyroblast: Hot Streak", "Fire" },
 		{ 900741, "Meteor", "Fire" },
 		{ 900744, "Dragon's Breath: Living Bomb", "Fire" },
 		{ 900745, "Molten Armor: Flamestrike", "Fire" },
-		{ 900766, "Frostbolt: +50% Damage", "Frost" },
+		{ 900766, "Frostbolt: +25% Damage", "Frost" },
 		{ 900767, "Frostbolt: +9 Targets", "Frost" },
-		{ 900768, "Ice Lance: +50% Damage", "Frost" },
+		{ 900768, "Ice Lance: +25% Damage", "Frost" },
 		{ 900769, "Ice Lance: +9 Targets", "Frost" },
 		{ 900770, "Water Elemental: Permanent", "Frost" },
 		{ 900771, "Comet Shower", "Frost" },
@@ -600,11 +600,11 @@ local CLASS_SPELLS = {
 	},
 	[9] = { -- Warlock
 		{ 900800, "Shadow Eruption", "Affliction" },
-		{ 900801, "Corruption: +50% Damage", "Affliction" },
+		{ 900801, "Corruption: +25% Damage", "Affliction" },
 		{ 900802, "Spreading Affliction", "Affliction" },
 		{ 900804, "Withering Harvest", "Affliction" },
-		{ 900807, "Curse of Agony: +50% Damage", "Affliction" },
-		{ 900808, "Drain Life: +50% Damage", "Affliction" },
+		{ 900807, "Curse of Agony: +25% Damage", "Affliction" },
+		{ 900808, "Drain Life: +25% Damage", "Affliction" },
 		{ 900809, "Life Tap: Dark Tithe", "Affliction" },
 		{ 900811, "Drain Life: +9 Targets", "Affliction" },
 		{ 900833, "Metamorphosis: Feast", "Demonology" },
@@ -620,17 +620,17 @@ local CLASS_SPELLS = {
 		{ 900839, "Felguard: +50% Damage", "Demonology" },
 		{ 900858, "Second Demon", "Demonology" },
 		{ 900853, "Shadow Cleave: Unlimited Targets", "Demonology" },
-		{ 900854, "Shadow Cleave: +50% Damage", "Demonology" },
+		{ 900854, "Shadow Cleave: +25% Damage", "Demonology" },
 		{ 900855, "Felhunter: Spell Shackles", "Demonology" },
 		{ 900857, "Demon Charge: Shockwave", "Demonology" },
 		{ 900866, "Shadow Bolt: +9 Targets", "Destruction" },
-		{ 900867, "Shadow Bolt: +50% Damage", "Destruction" },
-		{ 900868, "Chaos Bolt: +50% Damage", "Destruction" },
+		{ 900867, "Shadow Bolt: +25% Damage", "Destruction" },
+		{ 900868, "Chaos Bolt: +25% Damage", "Destruction" },
 		{ 900869, "Chaos Bolt: -2 sec Cooldown", "Destruction" },
 		{ 900870, "Chaos Bolt: +9 Targets", "Destruction" },
 		{ 900873, "Hellfire: Free Movement", "Destruction" },
 		{ 900875, "Rain of Fire: Around You", "Destruction" },
-		{ 900878, "Soul Fire: +50% Damage", "Destruction" },
+		{ 900878, "Soul Fire: +25% Damage", "Destruction" },
 		{ 900879, "Soul Fire: +9 Targets", "Destruction" },
 		{ 900880, "Immolate: +9 Targets", "Destruction" },
 		{ 900881, "Incinerate: Stoked Soul Fire", "Destruction" },
@@ -638,9 +638,9 @@ local CLASS_SPELLS = {
 	},
 	[11] = { -- Druid
 		{ 901000, "Moonfire: +9 Targets", "Balance" },
-		{ 901001, "Moonfire: +50% Damage", "Balance" },
+		{ 901001, "Moonfire: +25% Damage", "Balance" },
 		{ 901002, "Starfall: +50% Area", "Balance" },
-		{ 901003, "Starfall: +50% Damage", "Balance" },
+		{ 901003, "Starfall: +25% Damage", "Balance" },
 		{ 901004, "Starfall: Starlight Reset", "Balance" },
 		{ 901005, "Starfall: 10 Stacks", "Balance" },
 		{ 901006, "Lunar Frenzy", "Balance" },
@@ -648,25 +648,25 @@ local CLASS_SPELLS = {
 		{ 901010, "Force of Nature: Star Owls", "Balance" },
 		{ 901033, "Swipe (Bear): Bleed", "Feral" },
 		{ 901035, "Maul: Bleeding Wounds", "Feral" },
-		{ 901036, "Swipe (Bear): +50% Damage", "Feral" },
+		{ 901036, "Swipe (Bear): +25% Damage", "Feral" },
 		{ 901037, "Thorns: Open Wounds", "Feral" },
 		{ 901039, "Ursine Bulwark", "Feral" },
 		{ 901049, "Swipe (Cat): Bleed", "Feral" },
 		{ 901051, "Energy: +50% Regeneration", "Feral" },
-		{ 901052, "Swipe (Cat): +50% Damage", "Feral" },
+		{ 901052, "Swipe (Cat): +25% Damage", "Feral" },
 		{ 901053, "Frontal Assault", "Feral" },
 		{ 901054, "Berserk: Unleashed", "Feral" },
-		{ 901042, "Maul: +50% Damage", "Feral" },
+		{ 901042, "Maul: +25% Damage", "Feral" },
 		{ 901043, "Maul: +9 Targets", "Feral" },
-		{ 901057, "Claw: +50% Damage", "Feral" },
+		{ 901057, "Claw: +25% Damage", "Feral" },
 		{ 901058, "Claw: +9 Targets", "Feral" },
-		{ 901059, "Shred: +50% Damage", "Feral" },
+		{ 901059, "Shred: +25% Damage", "Feral" },
 		{ 901060, "Shred: +9 Targets", "Feral" },
 		{ 901066, "Treant Call", "Restoration" },
 		{ 901067, "Summons: Healing Power", "Restoration" },
 		{ 901068, "Summons: Parting Bloom", "Restoration" },
 		{ 901069, "Thorns: Rejuvenation", "Restoration" },
-		{ 901070, "Heal over Time: +50%", "Restoration" },
+		{ 901070, "Heal over Time: +25%", "Restoration" },
 		{ 901071, "Heal over Time: Double Speed", "Restoration" },
 		{ 901072, "Deep Reserves", "Restoration" },
 	},

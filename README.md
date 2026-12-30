@@ -22,7 +22,7 @@ The module defines new class spell effects and modifiers through `spell_dbc` ove
   | Druid | 901000-901099 |
   | Non-class (global) | 901100-901199 |
 
-- Effects range from pure DBC modifiers (e.g. *"Mortal Strike +50 % damage"*, *"Bloodthirst cooldown -2 s"*) to custom C++ logic: recursion-guarded procs, multi-spell triggers, single-target to AoE conversions, custom damage formulas, on-block / on-dodge / on-parry effects, summon overrides (*"Ghoul -> Frost Wyrm"*).
+- Effects range from pure DBC modifiers (e.g. *"Mortal Strike +25 % damage"*, *"Bloodthirst cooldown -2 s"*) to custom C++ logic: recursion-guarded procs, multi-spell triggers, single-target to AoE conversions, custom damage formulas, on-block / on-dodge / on-parry effects, summon overrides (*"Ghoul -> Frost Wyrm"*).
 - Custom NPCs with their own scripts, e.g. Frost Wyrm (900333), Spirit Wolf (900436), Healing Treant (901066), and a second pet for hunters and warlocks (Beast Companion, 900525) with its own pet bar.
 - Per-class C++ source files (`custom_spells_warrior.cpp`, `..._paladin.cpp`, ...).
 - In-game spell picker (`/spells` or `/cs`) built on AIO: players toggle which custom spells they know; the server validates every request against a per-class whitelist.

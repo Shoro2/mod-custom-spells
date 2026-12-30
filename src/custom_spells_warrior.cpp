@@ -23,7 +23,8 @@
 //  Overrides the School Damage effect with custom calculation:
 //  - Base damage: 666
 //  - Bonus: 66% Attack Power
-//  - +1% total damage per Paragon level (true level via GetParagonLevel)
+//  No bonus per Paragon level since 2026-12-30: the attack power already
+//  carries the Paragon points.
 // ============================================================
 class spell_custom_paragon_strike : public SpellScript
 {
@@ -45,24 +46,14 @@ class spell_custom_paragon_strike : public SpellScript
 
         // 66% of melee attack power
         float ap = player->GetTotalAttackPowerValue(BASE_ATTACK);
-        float bonusDmg = ap * CUSTOM_AP_COEFF;
-
-        // True Paragon level from mod-paragon (the marker aura 100000 stack
-        // caps at 255, so GetAuraCount would be wrong above level 255).
-        uint32 paragonLevel = GetParagonLevel(player);
-        float paragonMult = 1.0f + (paragonLevel * CUSTOM_PARAGON_BONUS);
-
-        // Final damage = (base + AP bonus) * paragon multiplier
         int32 totalDmg = static_cast<int32>(
-            (CUSTOM_BASE_DAMAGE + bonusDmg) * paragonMult);
+            CUSTOM_BASE_DAMAGE + ap * CUSTOM_AP_COEFF);
 
         SetHitDamage(totalDmg);
 
-        LOG_INFO("module", "mod-custom-spells: Player {} -> "
-            "Paragon Strike {} dmg on {} "
-            "(AP: {:.0f}, Paragon Lv: {}, Mult: {:.2f})",
-            player->GetName(), totalDmg, target->GetName(),
-            ap, paragonLevel, paragonMult);
+        LOG_DEBUG("module", "mod-custom-spells: Player {} -> "
+            "Paragon Strike {} dmg on {} (AP: {:.0f})",
+            player->GetName(), totalDmg, target->GetName(), ap);
     }
 
     void Register() override

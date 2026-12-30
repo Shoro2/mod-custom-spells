@@ -25,7 +25,7 @@ DELETE FROM `spell_dbc` WHERE `ID` IN (900809, 900810, 900855, 900856, 900857, 9
 -- 900908 Priest Discipline "Mana Burn: Burnt Reserve" (C++ on Mana Burn 8129).
 -- 900911 Inner Fire's healing: aura 136 (+% healing done), amount = the charge
 -- count (C++ keeps it), passive so it shows no icon.
--- 900945 Priest Holy "Prayer of Mending: +50% Healing": op 0 +50 % on the heal
+-- 900945 Priest Holy "Prayer of Mending: +25% Healing": op 0 +25 % on the heal
 -- 33110 (family 6 flags1 0x20); DBC only. 900946 the second jump (C++).
 -- 900947 "Divine Hymn: Waves of Light" (C++). 900978 "Mind Flay: Quickened Flay"
 -- (C++: a stack of 900979 when a Mind Flay channel ends); 900980 "Mind Sear:
@@ -38,7 +38,7 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx3`, `CastingTimeIndex`
 (900882, 0, 0, 1, 9, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0x80, 0, 10, 5, 184, 0, 'Stoked Flames', 0x003F3F),
 (900908, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 6, 212, 0, 'Mana Burn: Burnt Reserve', 0x003F3F),
 (900911, 0x40, 0, 1, 21, 1, -1, 6, 0, 1, 1, 136, 0, 0, 0, 0, 0, 6, 51, 0, 'Inner Fire: Healing', 0x003F3F),
-(900945, 0x40, 0, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0x20, 0, 0, 6, 2219, 0, 'Prayer of Mending: +50% Healing', 0x003F3F),
+(900945, 0x40, 0, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0x20, 0, 0, 6, 2219, 0, 'Prayer of Mending: +25% Healing', 0x003F3F),
 (900946, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 6, 2219, 0, 'Prayer of Mending: Second Jump', 0x003F3F),
 (900947, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 6, 3209, 0, 'Divine Hymn: Waves of Light', 0x003F3F),
 (900978, 0x10000040, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 0, 0, 6, 548, 0, 'Mind Flay: Quickened Flay', 0x003F3F),

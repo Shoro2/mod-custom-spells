@@ -22,9 +22,9 @@
 # 48568 (a bleed), Thorns 53307, Barkskin 22812, Cat Form 768, Swipe (Cat)
 # 62078, Shred 48572 (needs you behind the target), Mangle (Cat) 48566 (a
 # combo point), Ferocious Bite 48577 (a finisher), Berserk 50334 (talent).
-# New: 901006 Lunar Frenzy (buff 901007), 901036 Swipe (Bear) +50 %, 901037
+# New: 901006 Lunar Frenzy (buff 901007), 901036 Swipe (Bear) +25 %, 901037
 # Thorns: Open Wounds (901038), 901039 Ursine Bulwark (buff 901040, burst
-# 901041), 901052 Swipe (Cat) +50 %, 901053 Frontal Assault, 901054 Berserk:
+# 901041), 901052 Swipe (Cat) +25 %, 901053 Frontal Assault, 901054 Berserk:
 # Unleashed (speed 901055, burst 901056).
 name    Custom spells - Druid revision 2026-10-08
 timeout 300s
@@ -111,7 +111,7 @@ wait 300ms
 do dr approach d1 20
 wait 300ms
 as gm .aura stack 901007 98
-expect dr aurastacks 901007 == 100
+expect dr aurastacks 901007 == 30
 spelllog start
 do dr cast 48463 on d1 triggered
 wait 7s
@@ -124,9 +124,9 @@ as gm .unaura 24858
 as gm .unlearn 901006
 
 # ---------------------------------------------------------------- Feral tank
-log Feral tank - 901036 Swipe (Bear) +50 %
+log Feral tank - 901036 Swipe (Bear) +25 %
 do dr learn 901036
-expect dr spellmod 48562 damage 100 == 150
+expect dr spellmod 48562 damage 100 == 125
 as gm .unlearn 901036
 
 log Feral tank - 901039 Ursine Bulwark: hits taken in Bear Form stack 901040 (+1 % maximum health) - a sabercat taunted onto the druid in Dire Bear Form
@@ -206,9 +206,9 @@ as gm .unaura 9634
 as gm .unlearn 901037
 
 # ---------------------------------------------------------------- Feral DPS
-log Feral DPS - 901052 Swipe (Cat) +50 %
+log Feral DPS - 901052 Swipe (Cat) +25 %
 do dr learn 901052
-expect dr spellmod 62078 damage 100 == 150
+expect dr spellmod 62078 damage 100 == 125
 as gm .unlearn 901052
 
 log Feral DPS - control: Shred (48572) from in front of d1 (it faces the ring's middle) is refused: "must be behind" (SpellCastResult 57)

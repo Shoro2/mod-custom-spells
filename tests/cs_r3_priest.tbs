@@ -42,19 +42,19 @@ log Control - without the passives nothing is modified
 expect pr spellmod 52985 damage 100 == 100
 expect pr spellmod 48078 damage 100 == 100
 
-log Discipline - 900907 "penance +50% healing": the heal ticks only, the damage ticks stay
+log Discipline - 900907 "penance +25 % healing": the heal ticks only, the damage ticks stay
 do pr learn 900907
-expect pr spellmod 52985 damage 100 == 150
+expect pr spellmod 52985 damage 100 == 125
 expect pr spellmod 52998 damage 100 == 100
 
-log Holy - 900944 "holy nova damage/heal +50%": both parts
+log Holy - 900944 "holy nova damage/heal +25 %": both parts
 do pr learn 900944
-expect pr spellmod 48078 damage 100 == 150
-expect pr spellmod 48076 damage 100 == 150
+expect pr spellmod 48078 damage 100 == 125
+expect pr spellmod 48076 damage 100 == 125
 
-log Shadow - 900977 "mind sear +50% dmg": the damage tick (a direct damage spell)
+log Shadow - 900977 "mind sear +25 % dmg": the damage tick (a direct damage spell)
 do pr learn 900977
-expect pr spellmod 53022 damage 100 == 150
+expect pr spellmod 53022 damage 100 == 125
 
 # ================================================================ wave 2
 # Procs and stacking buffs (agent C, 2026-10-31). Spells: Mana Burn 8129
@@ -168,10 +168,10 @@ do pr reset
 do gm target pr
 
 # ---------------------------------------------------------------- Holy
-log Holy - 900945 CONCEPT "prayer of mending healing +50%": the heal 33110 (family flags1 0x20) reads +50 %
+log Holy - 900945 CONCEPT "prayer of mending healing +50%": the heal 33110 (family flags1 0x20) reads +25 % (since 2026-12-30)
 expect pr spellmod 33110 damage 100 == 100
 do pr learn 900945
-expect pr spellmod 33110 damage 100 == 150
+expect pr spellmod 33110 damage 100 == 125
 
 log Holy - 900946 CONCEPT "... and it jumps to 2 allies (only if they dont have the buff yet)": the priest, the director and the warrior bot form the group; the bot is 3000 down, so the core's own jump goes to it. Control - without the passive the priest does not get the buff
 do pr learn 48113

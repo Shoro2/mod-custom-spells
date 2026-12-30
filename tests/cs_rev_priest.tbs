@@ -141,13 +141,13 @@ as gm .unlearn 900900
 as gm .unaura 6788
 do pr reset
 
-log Discipline - 900905 Smite +9 targets (jump targets 0 -> 10), 900906 Smite +50 %
+log Discipline - 900905 Smite +9 targets (jump targets 0 -> 10), 900906 Smite +25 %
 do pr goto -279 150 -423.2
 wait 500ms
 do pr approach d1
 do pr learn 900905
 do pr learn 900906
-expect pr spellmod 48123 damage 100 == 150
+expect pr spellmod 48123 damage 100 == 125
 expect pr spellmod 48123 jumptargets 0 == 10
 spelllog start
 do pr cast 48123 on d1 triggered
@@ -243,14 +243,14 @@ expect pr spell 900934 maxtargets == 1
 as gm .unlearn 900933
 do pr reset
 
-log Holy - 900935 Holy Fire +9 targets (0 -> 10), 900936 Holy Fire +50 % (the direct damage and the DoT)
+log Holy - 900935 Holy Fire +9 targets (0 -> 10), 900936 Holy Fire +25 % (the direct damage and the DoT)
 do pr goto -279 150 -423.2
 wait 500ms
 do pr approach d1
 do pr learn 900935
 do pr learn 900936
-expect pr spellmod 48135 damage 100 == 150
-expect pr spellmod 48135 dot 100 == 150
+expect pr spellmod 48135 damage 100 == 125
+expect pr spellmod 48135 dot 100 == 125
 expect pr spellmod 48135 jumptargets 0 == 10
 spelllog start
 do pr cast 48135 on d1 triggered
@@ -369,15 +369,15 @@ do gm gm off
 do pr reset
 
 # ---------------------------------------------------------------- Shadow
-log Shadow - 900969 Shadow Word: Pain +50 % (a pure DoT: the periodic modifier), 900970 Mind Blast +50 %, 900971 Mind Blast +9 targets (0 -> 10)
+log Shadow - 900969 Shadow Word: Pain +25 % (a pure DoT: the periodic modifier), 900970 Mind Blast +25 %, 900971 Mind Blast +9 targets (0 -> 10)
 do pr goto -279 150 -423.2
 wait 500ms
 do pr approach d1
 do pr learn 900969
 do pr learn 900970
 do pr learn 900971
-expect pr spellmod 48125 dot 100 == 150
-expect pr spellmod 48127 damage 100 == 150
+expect pr spellmod 48125 dot 100 == 125
+expect pr spellmod 48127 damage 100 == 125
 expect pr spellmod 48127 jumptargets 0 == 10
 spelllog start
 do pr cast 48127 on d1 triggered
@@ -385,7 +385,7 @@ wait 1500ms
 spelllog stop
 expect pr spell 48127 maxtargets >= 8
 
-log Shadow - 900972 CONCEPT "killing an enemy in shadow form ... increases your shadow damage by 1% (100 stacks)" and 900975 "killing an enemy while in shadowform spawns a lesser tentacle on its position (doesnt move, hits small-medium)": in Shadowform a Mind Blast (+9 targets) kills a level-1 wolf in the ring's middle -> one stack of Soul Feast (900973) and a Lesser Tentacle (900999) there for 15 s that lashes (900976) the dummies the Mind Blasts keep in combat, without moving
+log Shadow - 900972 CONCEPT "killing an enemy in shadow form ... increases your shadow damage by 1% (30 stacks since 2026-12-30)" and 900975 "killing an enemy while in shadowform spawns a lesser tentacle on its position (doesnt move, hits small-medium)": in Shadowform a Mind Blast (+9 targets) kills a level-1 wolf in the ring's middle -> one stack of Soul Feast (900973) and a Lesser Tentacle (900999) there for 15 s that lashes (900976) the dummies the Mind Blasts keep in combat, without moving
 do pr cast 15473 triggered
 wait 300ms
 expect pr aura 15473
@@ -420,9 +420,9 @@ expect tn at t0 1
 wait 10s
 expect pr minions 900999 == 0
 
-log Shadow - 900972 CONCEPT at 100 stacks: every 5 s a free Mind Flay (900974) on a random enemy in combat within 30 yd - an aura on the enemy, no channel: the priest's own Mind Blast (1.5-s cast) goes on meanwhile (6 Mind Blasts complete)
+log Shadow - 900972 CONCEPT at 30 stacks (the cap since 2026-12-30): every 5 s a free Mind Flay (900974) on a random enemy in combat within 30 yd - an aura on the enemy, no channel: the priest's own Mind Blast (1.5-s cast) goes on meanwhile (6 Mind Blasts complete)
 as gm .aura stack 900973 99
-expect pr aurastacks 900973 == 100
+expect pr aurastacks 900973 == 30
 do pr goto -279 150 -423.2
 wait 500ms
 do pr approach d1

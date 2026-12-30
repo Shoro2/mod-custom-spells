@@ -7,10 +7,10 @@
    "id": 900100,
    "class": "Warrior",
    "spec": "Arms",
-   "name": "Mortal Strike: +50% Damage",
-   "description": "Increases the damage of your Mortal Strike by 50%.",
+   "name": "Mortal Strike: +25% Damage",
+   "description": "Increases the damage of your Mortal Strike by 25%.",
    "icon_spell": 47486,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900101,
@@ -25,10 +25,10 @@
    "id": 900102,
    "class": "Warrior",
    "spec": "Arms",
-   "name": "Overpower: +50% Damage",
-   "description": "Increases the damage of your Overpower by 50%.",
+   "name": "Overpower: +25% Damage",
+   "description": "Increases the damage of your Overpower by 25%.",
    "icon_spell": 7384,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900103,
@@ -53,7 +53,7 @@
    "class": "Warrior",
    "spec": "Arms",
    "name": "Critical Execution",
-   "description": "Your critical melee abilities have a 20% chance to unleash a Paragon Strike at your target, dealing 666 Physical damage plus 66% of your attack power. Its damage is increased by 1% per Paragon level.",
+   "description": "Your critical melee abilities have a 20% chance to unleash a Paragon Strike at your target, dealing 666 Physical damage plus 66% of your attack power. Can occur once every 3 sec.",
    "icon_spell": 47471,
    "badge": "PROC"
   },
@@ -79,10 +79,10 @@
    "id": 900109,
    "class": "Warrior",
    "spec": "Fury",
-   "name": "Bloodthirst: +50% Damage",
-   "description": "Increases the damage of your Bloodthirst by 50%.",
+   "name": "Bloodthirst: +25% Damage",
+   "description": "Increases the damage of your Bloodthirst by 25%.",
    "icon_spell": 23881,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900110,
@@ -97,10 +97,10 @@
    "id": 900111,
    "class": "Warrior",
    "spec": "Fury",
-   "name": "Whirlwind: +50% Damage",
-   "description": "Increases the damage of your Whirlwind by 50%.",
+   "name": "Whirlwind: +25% Damage",
+   "description": "Increases the damage of your Whirlwind by 25%.",
    "icon_spell": 1680,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900112,
@@ -169,10 +169,10 @@
    "id": 900168,
    "class": "Warrior",
    "spec": "Protection",
-   "name": "Revenge: +50% Damage",
-   "description": "Increases the damage of your Revenge by 50%.",
+   "name": "Revenge: +25% Damage",
+   "description": "Increases the damage of your Revenge by 25%.",
    "icon_spell": 57823,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900169,
@@ -196,10 +196,10 @@
    "id": 900171,
    "class": "Warrior",
    "spec": "Protection",
-   "name": "Thunder Clap: +50% Damage",
-   "description": "Increases the damage of your Thunder Clap by 50%.",
+   "name": "Thunder Clap: +25% Damage",
+   "description": "Increases the damage of your Thunder Clap by 25%.",
    "icon_spell": 47502,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900172,
@@ -250,10 +250,10 @@
    "id": 900203,
    "class": "Paladin",
    "spec": "Holy",
-   "name": "Holy Shock: +50% Effect",
-   "description": "Increases the damage and healing of your Holy Shock by 50%.",
+   "name": "Holy Shock: +25% Effect",
+   "description": "Increases the damage and healing of your Holy Shock by 25%.",
    "icon_spell": 20473,
-   "badge": "+50%S"
+   "badge": "+25%S"
   },
   {
    "id": 900204,
@@ -277,10 +277,10 @@
    "id": 900206,
    "class": "Paladin",
    "spec": "Holy",
-   "name": "Consecration: +50% Damage",
-   "description": "Increases the damage of your Consecration by 50%.",
+   "name": "Consecration: +25% Damage",
+   "description": "Increases the damage of your Consecration by 25%.",
    "icon_spell": 48819,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900207,
@@ -331,10 +331,10 @@
    "id": 900236,
    "class": "Paladin",
    "spec": "Protection",
-   "name": "Avenger's Shield: +50% Damage",
-   "description": "Increases the damage of your Avenger's Shield by 50%.",
+   "name": "Avenger's Shield: +25% Damage",
+   "description": "Increases the damage of your Avenger's Shield by 25%.",
    "icon_spell": 48827,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900237,
@@ -349,10 +349,10 @@
    "id": 900238,
    "class": "Paladin",
    "spec": "Protection",
-   "name": "Holy Shield: +50% Damage",
-   "description": "Increases the damage of your Holy Shield by 50%.",
+   "name": "Holy Shield: +25% Damage",
+   "description": "Increases the damage of your Holy Shield by 25%.",
    "icon_spell": 48952,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900239,
@@ -421,19 +421,19 @@
    "id": 900271,
    "class": "Paladin",
    "spec": "Retribution",
-   "name": "Divine Storm: +50% Damage",
-   "description": "Increases the damage of your Divine Storm by 50%.",
+   "name": "Divine Storm: +25% Damage",
+   "description": "Increases the damage of your Divine Storm by 25%.",
    "icon_spell": 53385,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900272,
    "class": "Paladin",
    "spec": "Retribution",
-   "name": "Crusader Strike: +50% Damage",
-   "description": "Increases the damage of your Crusader Strike by 50%.",
+   "name": "Crusader Strike: +25% Damage",
+   "description": "Increases the damage of your Crusader Strike by 25%.",
    "icon_spell": 35395,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900273,
@@ -574,10 +574,10 @@
    "id": 900539,
    "class": "Hunter",
    "spec": "Marksmanship",
-   "name": "Chimera Shot: +50% Damage",
-   "description": "Increases the damage of your Chimera Shot by 50%.",
+   "name": "Chimera Shot: +25% Damage",
+   "description": "Increases the damage of your Chimera Shot by 25%.",
    "icon_spell": 53209,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900540,
@@ -619,19 +619,19 @@
    "id": 900572,
    "class": "Hunter",
    "spec": "Survival",
-   "name": "Raptor Strike: +50% Damage",
-   "description": "Increases the damage of your Raptor Strike by 50%.",
+   "name": "Raptor Strike: +25% Damage",
+   "description": "Increases the damage of your Raptor Strike by 25%.",
    "icon_spell": 48996,
-   "badge": "+50%R"
+   "badge": "+25%R"
   },
   {
    "id": 900573,
    "class": "Hunter",
    "spec": "Survival",
-   "name": "Traps: +50% Damage",
-   "description": "Increases the damage of your Explosive Trap and Immolation Trap, their burn included, by 50%.",
+   "name": "Traps: +25% Damage",
+   "description": "Increases the damage of your Explosive Trap and Immolation Trap, their burn included, by 25%.",
    "icon_spell": 49067,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900574,
@@ -673,19 +673,19 @@
    "id": 900601,
    "class": "Rogue",
    "spec": "Assassination",
-   "name": "Mutilate: +50% Damage",
-   "description": "Increases the damage of your Mutilate by 50%.",
+   "name": "Mutilate: +25% Damage",
+   "description": "Increases the damage of your Mutilate by 25%.",
    "icon_spell": 48666,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900602,
    "class": "Rogue",
    "spec": "Assassination",
-   "name": "Poisons: +50% Damage",
-   "description": "Increases the damage of your Instant, Deadly and Wound Poisons by 50%.",
+   "name": "Poisons: +25% Damage",
+   "description": "Increases the damage of your Instant, Deadly and Wound Poisons by 25%.",
    "icon_spell": 57970,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900603,
@@ -718,10 +718,10 @@
    "id": 900633,
    "class": "Rogue",
    "spec": "Combat",
-   "name": "Sinister Strike: +50% Damage",
-   "description": "Increases the damage of your Sinister Strike by 50%.",
+   "name": "Sinister Strike: +25% Damage",
+   "description": "Increases the damage of your Sinister Strike by 25%.",
    "icon_spell": 48638,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900634,
@@ -799,10 +799,10 @@
    "id": 900667,
    "class": "Rogue",
    "spec": "Subtlety",
-   "name": "Hemorrhage: +50% Damage",
-   "description": "Increases the damage of your Hemorrhage by 50%.",
+   "name": "Hemorrhage: +25% Damage",
+   "description": "Increases the damage of your Hemorrhage by 25%.",
    "icon_spell": 48660,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900668,
@@ -826,10 +826,10 @@
    "id": 900671,
    "class": "Rogue",
    "spec": "Subtlety",
-   "name": "Ambush: +50% Damage",
-   "description": "Increases the damage of your Ambush by 50%.",
+   "name": "Ambush: +25% Damage",
+   "description": "Increases the damage of your Ambush by 25%.",
    "icon_spell": 48691,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900672,
@@ -898,19 +898,19 @@
    "id": 900906,
    "class": "Priest",
    "spec": "Discipline",
-   "name": "Smite: +50% Damage",
-   "description": "Increases the damage of your Smite by 50%.",
+   "name": "Smite: +25% Damage",
+   "description": "Increases the damage of your Smite by 25%.",
    "icon_spell": 48123,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900907,
    "class": "Priest",
    "spec": "Discipline",
-   "name": "Penance: +50% Healing",
-   "description": "Increases the healing of your Penance by 50%.",
+   "name": "Penance: +25% Healing",
+   "description": "Increases the healing of your Penance by 25%.",
    "icon_spell": 53007,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900908,
@@ -944,7 +944,7 @@
    "class": "Priest",
    "spec": "Holy",
    "name": "Holy Fire Heals",
-   "description": "Your direct heals have a 50% chance to cast Holy Fire at a random enemy in combat within 30 yards of the healed target.",
+   "description": "Your direct heals have a 50% chance to cast Holy Fire at a random enemy in combat within 30 yards of the healed target. Can occur once every 1 sec.",
    "icon_spell": 48135,
    "badge": "PROC"
   },
@@ -961,10 +961,10 @@
    "id": 900936,
    "class": "Priest",
    "spec": "Holy",
-   "name": "Holy Fire: +50% Damage",
-   "description": "Increases the damage of your Holy Fire, its burn included, by 50%.",
+   "name": "Holy Fire: +25% Damage",
+   "description": "Increases the damage of your Holy Fire, its burn included, by 25%.",
    "icon_spell": 48135,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900937,
@@ -1006,19 +1006,19 @@
    "id": 900944,
    "class": "Priest",
    "spec": "Holy",
-   "name": "Holy Nova: +50% Damage and Healing",
-   "description": "Increases the damage and healing of your Holy Nova by 50%.",
+   "name": "Holy Nova: +25% Damage and Healing",
+   "description": "Increases the damage and healing of your Holy Nova by 25%.",
    "icon_spell": 48078,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900945,
    "class": "Priest",
    "spec": "Holy",
-   "name": "Prayer of Mending: +50% Healing",
-   "description": "Increases the healing of your Prayer of Mending by 50%.",
+   "name": "Prayer of Mending: +25% Healing",
+   "description": "Increases the healing of your Prayer of Mending by 25%.",
    "icon_spell": 48113,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900946,
@@ -1069,19 +1069,19 @@
    "id": 900969,
    "class": "Priest",
    "spec": "Shadow",
-   "name": "Shadow Word: Pain: +50% Damage",
-   "description": "Increases the damage of your Shadow Word: Pain by 50%.",
+   "name": "Shadow Word: Pain: +25% Damage",
+   "description": "Increases the damage of your Shadow Word: Pain by 25%.",
    "icon_spell": 48125,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900970,
    "class": "Priest",
    "spec": "Shadow",
-   "name": "Mind Blast: +50% Damage",
-   "description": "Increases the damage of your Mind Blast by 50%.",
+   "name": "Mind Blast: +25% Damage",
+   "description": "Increases the damage of your Mind Blast by 25%.",
    "icon_spell": 48127,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900971,
@@ -1097,7 +1097,7 @@
    "class": "Priest",
    "spec": "Shadow",
    "name": "Shadowform: Soul Feast",
-   "description": "Each enemy you kill in Shadowform increases your Shadow damage by 1% for 60 sec, stacking up to 100 times. At 100 stacks, every 5 sec a free Mind Flay strikes a random enemy in combat within 30 yards, dealing 196 Shadow damage every 1 sec for 3 sec and slowing it by 50%. It is not channeled: your own casts go on.",
+   "description": "Each enemy you kill in Shadowform increases your Shadow damage by 1% for 60 sec, stacking up to 30 times. At 30 stacks, every 5 sec a free Mind Flay strikes a random enemy in combat within 30 yards, dealing 196 Shadow damage every 1 sec for 3 sec and slowing it by 50%. It is not channeled: your own casts go on.",
    "icon_spell": 15473,
    "badge": "FEAST"
   },
@@ -1114,10 +1114,10 @@
    "id": 900977,
    "class": "Priest",
    "spec": "Shadow",
-   "name": "Mind Sear: +50% Damage",
-   "description": "Increases the damage of your Mind Sear by 50%.",
+   "name": "Mind Sear: +25% Damage",
+   "description": "Increases the damage of your Mind Sear by 25%.",
    "icon_spell": 53023,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900978,
@@ -1168,10 +1168,10 @@
    "id": 900302,
    "class": "Death Knight",
    "spec": "Blood",
-   "name": "Heart Strike: +50% Damage",
-   "description": "Increases the damage of your Heart Strike by 50%.",
+   "name": "Heart Strike: +25% Damage",
+   "description": "Increases the damage of your Heart Strike by 25%.",
    "icon_spell": 55050,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900303,
@@ -1187,7 +1187,7 @@
    "class": "Death Knight",
    "spec": "Blood",
    "name": "Death Coil Strikes",
-   "description": "Your damage - melee, spells and damage over time - has a 5% chance to cast a free Death Coil at the target. The free Death Coil cannot trigger itself.",
+   "description": "Your damage - melee, spells and damage over time - has a 5% chance to cast a free Death Coil at the target. Can occur once every 1 sec. The free Death Coil cannot trigger itself.",
    "icon_spell": 47541,
    "badge": "PROC"
   },
@@ -1204,10 +1204,10 @@
    "id": 900309,
    "class": "Death Knight",
    "spec": "Blood",
-   "name": "Death Strike: +50% Damage",
-   "description": "Increases the damage of your Death Strike by 50%.",
+   "name": "Death Strike: +25% Damage",
+   "description": "Increases the damage of your Death Strike by 25%.",
    "icon_spell": 49924,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900310,
@@ -1249,10 +1249,10 @@
    "id": 900334,
    "class": "Death Knight",
    "spec": "Frost",
-   "name": "Obliterate: +50% Damage",
-   "description": "Increases the damage of your Obliterate by 50%.",
+   "name": "Obliterate: +25% Damage",
+   "description": "Increases the damage of your Obliterate by 25%.",
    "icon_spell": 49020,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900335,
@@ -1267,10 +1267,10 @@
    "id": 900336,
    "class": "Death Knight",
    "spec": "Frost",
-   "name": "Howling Blast: +50% Damage",
-   "description": "Increases the damage of your Howling Blast by 50%.",
+   "name": "Howling Blast: +25% Damage",
+   "description": "Increases the damage of your Howling Blast by 25%.",
    "icon_spell": 49184,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900337,
@@ -1303,10 +1303,10 @@
    "id": 900343,
    "class": "Death Knight",
    "spec": "Frost",
-   "name": "Frost Strike: +50% Damage",
-   "description": "Increases the damage of your Frost Strike by 50%.",
+   "name": "Frost Strike: +25% Damage",
+   "description": "Increases the damage of your Frost Strike by 25%.",
    "icon_spell": 55268,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900344,
@@ -1349,7 +1349,7 @@
    "class": "Death Knight",
    "spec": "Unholy",
    "name": "Risen Army",
-   "description": "Your melee abilities have a 10% chance to raise an Army of the Dead ghoul that fights for you for 5 sec.",
+   "description": "Your melee abilities have a 10% chance to raise an Army of the Dead ghoul that fights for you for 5 sec. Can occur once every 1 sec.",
    "icon_spell": 42650,
    "badge": "PROC"
   },
@@ -1366,10 +1366,10 @@
    "id": 900375,
    "class": "Death Knight",
    "spec": "Unholy",
-   "name": "Scourge Strike: +50% Damage",
-   "description": "Increases the damage of your Scourge Strike by 50%.",
+   "name": "Scourge Strike: +25% Damage",
+   "description": "Increases the damage of your Scourge Strike by 25%.",
    "icon_spell": 55271,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900376,
@@ -1384,10 +1384,10 @@
    "id": 900377,
    "class": "Death Knight",
    "spec": "Unholy",
-   "name": "Death Coil: +50% Damage",
-   "description": "Increases the damage of your Death Coil by 50%.",
+   "name": "Death Coil: +25% Damage",
+   "description": "Increases the damage of your Death Coil by 25%.",
    "icon_spell": 49895,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900378,
@@ -1438,10 +1438,10 @@
    "id": 900410,
    "class": "Shaman",
    "spec": "Elemental",
-   "name": "Lightning Bolt: +50% Damage",
-   "description": "Increases the damage of your Lightning Bolt by 50%.",
+   "name": "Lightning Bolt: +25% Damage",
+   "description": "Increases the damage of your Lightning Bolt by 25%.",
    "icon_spell": 49238,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900411,
@@ -1456,10 +1456,10 @@
    "id": 900412,
    "class": "Shaman",
    "spec": "Elemental",
-   "name": "Chain Lightning: +50% Damage",
-   "description": "Increases the damage of your Chain Lightning by 50%.",
+   "name": "Chain Lightning: +25% Damage",
+   "description": "Increases the damage of your Chain Lightning by 25%.",
    "icon_spell": 49271,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900401,
@@ -1528,10 +1528,10 @@
    "id": 900413,
    "class": "Shaman",
    "spec": "Elemental",
-   "name": "Lava Burst: +50% Damage",
-   "description": "Increases the damage of your Lava Burst by 50%.",
+   "name": "Lava Burst: +25% Damage",
+   "description": "Increases the damage of your Lava Burst by 25%.",
    "icon_spell": 60043,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900414,
@@ -1618,10 +1618,10 @@
    "id": 900441,
    "class": "Shaman",
    "spec": "Enhancement",
-   "name": "Stormstrike: +50% Damage",
-   "description": "Increases the damage of your Stormstrike by 50%.",
+   "name": "Stormstrike: +25% Damage",
+   "description": "Increases the damage of your Stormstrike by 25%.",
    "icon_spell": 17364,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900442,
@@ -1636,10 +1636,10 @@
    "id": 900443,
    "class": "Shaman",
    "spec": "Enhancement",
-   "name": "Lava Lash: +50% Damage",
-   "description": "Increases the damage of your Lava Lash by 50%.",
+   "name": "Lava Lash: +25% Damage",
+   "description": "Increases the damage of your Lava Lash by 25%.",
    "icon_spell": 60103,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900444,
@@ -1735,10 +1735,10 @@
    "id": 900701,
    "class": "Mage",
    "spec": "Arcane",
-   "name": "Arcane Barrage: +50% Damage",
-   "description": "Increases the damage of your Arcane Barrage by 50%.",
+   "name": "Arcane Barrage: +25% Damage",
+   "description": "Increases the damage of your Arcane Barrage by 25%.",
    "icon_spell": 44781,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900702,
@@ -1879,10 +1879,10 @@
    "id": 900733,
    "class": "Mage",
    "spec": "Fire",
-   "name": "Fireball: +50% Damage",
-   "description": "Increases the damage of your Fireball by 50%.",
+   "name": "Fireball: +25% Damage",
+   "description": "Increases the damage of your Fireball by 25%.",
    "icon_spell": 42833,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900734,
@@ -1906,10 +1906,10 @@
    "id": 900736,
    "class": "Mage",
    "spec": "Fire",
-   "name": "Pyroblast: +50% Damage",
-   "description": "Increases the damage of your Pyroblast by 50%.",
+   "name": "Pyroblast: +25% Damage",
+   "description": "Increases the damage of your Pyroblast by 25%.",
    "icon_spell": 42891,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900737,
@@ -1960,10 +1960,10 @@
    "id": 900766,
    "class": "Mage",
    "spec": "Frost",
-   "name": "Frostbolt: +50% Damage",
-   "description": "Increases the damage of your Frostbolt by 50%.",
+   "name": "Frostbolt: +25% Damage",
+   "description": "Increases the damage of your Frostbolt by 25%.",
    "icon_spell": 42842,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900767,
@@ -1978,10 +1978,10 @@
    "id": 900768,
    "class": "Mage",
    "spec": "Frost",
-   "name": "Ice Lance: +50% Damage",
-   "description": "Increases the damage of your Ice Lance by 50%.",
+   "name": "Ice Lance: +25% Damage",
+   "description": "Increases the damage of your Ice Lance by 25%.",
    "icon_spell": 42914,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900769,
@@ -2041,10 +2041,10 @@
    "id": 900801,
    "class": "Warlock",
    "spec": "Affliction",
-   "name": "Corruption: +50% Damage",
-   "description": "Increases the damage of your Corruption by 50%.",
+   "name": "Corruption: +25% Damage",
+   "description": "Increases the damage of your Corruption by 25%.",
    "icon_spell": 47813,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900802,
@@ -2060,7 +2060,7 @@
    "class": "Warlock",
    "spec": "Affliction",
    "name": "Withering Harvest",
-   "description": "Each tick of your damage-over-time effects increases the damage of your damage-over-time effects by 1% for 30 sec, stacking up to 100 times. At 100 stacks, every 5 sec a free Drain Life strikes a random enemy in combat within 30 yards, draining 133 health every 1 sec for 5 sec. It is not channeled: your own casts go on.",
+   "description": "Each tick of your damage-over-time effects increases the damage of your damage-over-time effects by 1% for 30 sec, stacking up to 30 times. At 30 stacks, every 5 sec a free Drain Life strikes a random enemy in combat within 30 yards, draining 133 health every 1 sec for 5 sec. It is not channeled: your own casts go on.",
    "icon_spell": 47857,
    "badge": "+1%"
   },
@@ -2068,19 +2068,19 @@
    "id": 900807,
    "class": "Warlock",
    "spec": "Affliction",
-   "name": "Curse of Agony: +50% Damage",
-   "description": "Increases the damage of your Curse of Agony by 50%.",
+   "name": "Curse of Agony: +25% Damage",
+   "description": "Increases the damage of your Curse of Agony by 25%.",
    "icon_spell": 47864,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900808,
    "class": "Warlock",
    "spec": "Affliction",
-   "name": "Drain Life: +50% Damage",
-   "description": "Increases the damage of your Drain Life by 50%.",
+   "name": "Drain Life: +25% Damage",
+   "description": "Increases the damage of your Drain Life by 25%.",
    "icon_spell": 47857,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900809,
@@ -2221,10 +2221,10 @@
    "id": 900854,
    "class": "Warlock",
    "spec": "Demonology",
-   "name": "Shadow Cleave: +50% Damage",
-   "description": "Increases the damage of your Shadow Cleave in Metamorphosis by 50%.",
+   "name": "Shadow Cleave: +25% Damage",
+   "description": "Increases the damage of your Shadow Cleave in Metamorphosis by 25%.",
    "icon_spell": 50581,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900855,
@@ -2257,19 +2257,19 @@
    "id": 900867,
    "class": "Warlock",
    "spec": "Destruction",
-   "name": "Shadow Bolt: +50% Damage",
-   "description": "Increases the damage of your Shadow Bolt by 50%.",
+   "name": "Shadow Bolt: +25% Damage",
+   "description": "Increases the damage of your Shadow Bolt by 25%.",
    "icon_spell": 47809,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900868,
    "class": "Warlock",
    "spec": "Destruction",
-   "name": "Chaos Bolt: +50% Damage",
-   "description": "Increases the damage of your Chaos Bolt by 50%.",
+   "name": "Chaos Bolt: +25% Damage",
+   "description": "Increases the damage of your Chaos Bolt by 25%.",
    "icon_spell": 59172,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 900869,
@@ -2311,10 +2311,10 @@
    "id": 900878,
    "class": "Warlock",
    "spec": "Destruction",
-   "name": "Soul Fire: +50% Damage",
-   "description": "Increases the damage of your Soul Fire by 50%.",
+   "name": "Soul Fire: +25% Damage",
+   "description": "Increases the damage of your Soul Fire by 25%.",
    "icon_spell": 47825,
-   "badge": "+50%S"
+   "badge": "+25%S"
   },
   {
    "id": 900879,
@@ -2365,10 +2365,10 @@
    "id": 901001,
    "class": "Druid",
    "spec": "Balance",
-   "name": "Moonfire: +50% Damage",
-   "description": "Increases the damage of your Moonfire, including its damage over time, by 50%.",
+   "name": "Moonfire: +25% Damage",
+   "description": "Increases the damage of your Moonfire, including its damage over time, by 25%.",
    "icon_spell": 48463,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 901002,
@@ -2383,10 +2383,10 @@
    "id": 901003,
    "class": "Druid",
    "spec": "Balance",
-   "name": "Starfall: +50% Damage",
-   "description": "Increases the damage of your Starfall by 50%.",
+   "name": "Starfall: +25% Damage",
+   "description": "Increases the damage of your Starfall by 25%.",
    "icon_spell": 53201,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 901004,
@@ -2411,7 +2411,7 @@
    "class": "Druid",
    "spec": "Balance",
    "name": "Lunar Frenzy",
-   "description": "In Moonkin Form every killing blow grants Lunar Frenzy for 60 sec: +1% damage and casting speed, stacking up to 100 times. At 100 stacks you cast a free instant Starfire at a random enemy in front of you every 3 sec while in combat.",
+   "description": "In Moonkin Form every killing blow grants Lunar Frenzy for 60 sec: +1% damage and casting speed, stacking up to 30 times. At 30 stacks you cast a free instant Starfire at a random enemy in front of you every 3 sec while in combat.",
    "icon_spell": 24858,
    "badge": "+1%"
   },
@@ -2455,10 +2455,10 @@
    "id": 901036,
    "class": "Druid",
    "spec": "Feral",
-   "name": "Swipe (Bear): +50% Damage",
-   "description": "Increases the damage of your Swipe in Bear Form by 50%.",
+   "name": "Swipe (Bear): +25% Damage",
+   "description": "Increases the damage of your Swipe in Bear Form by 25%.",
    "icon_spell": 48562,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 901037,
@@ -2500,10 +2500,10 @@
    "id": 901052,
    "class": "Druid",
    "spec": "Feral",
-   "name": "Swipe (Cat): +50% Damage",
-   "description": "Increases the damage of your Swipe in Cat Form by 50%.",
+   "name": "Swipe (Cat): +25% Damage",
+   "description": "Increases the damage of your Swipe in Cat Form by 25%.",
    "icon_spell": 62078,
-   "badge": "+50%C"
+   "badge": "+25%C"
   },
   {
    "id": 901053,
@@ -2527,10 +2527,10 @@
    "id": 901042,
    "class": "Druid",
    "spec": "Feral",
-   "name": "Maul: +50% Damage",
-   "description": "Increases the damage of your Maul by 50%.",
+   "name": "Maul: +25% Damage",
+   "description": "Increases the damage of your Maul by 25%.",
    "icon_spell": 48480,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 901043,
@@ -2545,10 +2545,10 @@
    "id": 901057,
    "class": "Druid",
    "spec": "Feral",
-   "name": "Claw: +50% Damage",
-   "description": "Increases the damage of your Claw by 50%.",
+   "name": "Claw: +25% Damage",
+   "description": "Increases the damage of your Claw by 25%.",
    "icon_spell": 48570,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 901058,
@@ -2563,10 +2563,10 @@
    "id": 901059,
    "class": "Druid",
    "spec": "Feral",
-   "name": "Shred: +50% Damage",
-   "description": "Increases the damage of your Shred by 50%.",
+   "name": "Shred: +25% Damage",
+   "description": "Increases the damage of your Shred by 25%.",
    "icon_spell": 48572,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 901060,
@@ -2617,10 +2617,10 @@
    "id": 901070,
    "class": "Druid",
    "spec": "Restoration",
-   "name": "Heal over Time: +50%",
-   "description": "Increases the periodic healing of your Rejuvenation, Regrowth, Lifebloom and Wild Growth by 50%.",
+   "name": "Heal over Time: +25%",
+   "description": "Increases the periodic healing of your Rejuvenation, Regrowth, Lifebloom and Wild Growth by 25%.",
    "icon_spell": 48441,
-   "badge": "+50%"
+   "badge": "+25%"
   },
   {
    "id": 901071,
@@ -2654,7 +2654,7 @@
    "class": "Global",
    "spec": "Global",
    "name": "Extra Attack",
-   "description": "Your melee attacks have a 25% chance to grant you an extra attack. Can occur once every 1 sec.",
+   "description": "Your melee attacks have a 15% chance to grant you an extra attack. Can occur once every 1 sec.",
    "icon_spell": 25504,
    "badge": "+1"
   },
@@ -2672,9 +2672,9 @@
    "class": "Global",
    "spec": "Global",
    "name": "Riposte",
-   "description": "When you avoid an attack - a miss, dodge, parry or block - you counter-attack for 50% of your attack power. Can occur once every 2 sec.",
+   "description": "When you avoid an attack - a miss, dodge, parry or block - you counter-attack for 10% of your attack power. Can occur once every 2 sec.",
    "icon_spell": 14251,
-   "badge": "+50%"
+   "badge": "+10%"
   },
   {
    "id": 901111,

@@ -6,7 +6,7 @@
 -- triggers itself.
 DELETE FROM `spell_proc` WHERE `SpellId` = 900304;
 INSERT INTO `spell_proc` (`SpellId`, `SchoolMask`, `SpellFamilyName`, `SpellFamilyMask0`, `SpellFamilyMask1`, `SpellFamilyMask2`, `ProcFlags`, `SpellTypeMask`, `SpellPhaseMask`, `HitMask`, `AttributesMask`, `DisableEffectsMask`, `ProcsPerMinute`, `Chance`, `Cooldown`, `Charges`) VALUES
-(900304, 0, 0, 0, 0, 0, 0x50014, 1, 2, 0, 0, 0, 0, 5, 0, 0);
+(900304, 0, 0, 0, 0, 0, 0x50014, 1, 2, 0, 0, 0, 0, 5, 1000, 0);
 
 -- DK Unholy: DoT->AoE proc 900366 (DONE_PERIODIC=0x40000)
 DELETE FROM `spell_proc` WHERE `SpellId` = 900366;
@@ -18,7 +18,7 @@ DELETE FROM `spell_dbc` WHERE `ID` IN (900300, 900301, 900302, 900303, 900304, 9
 INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `AttributesEx3`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `EffectRadiusIndex_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectTriggerSpell_1`, `EffectSpellClassMaskA_1`, `EffectSpellClassMaskB_1`, `SpellClassSet`, `SpellIconID`, `SchoolMask`, `CumulativeAura`, `Name_Lang_enUS`, `Name_Lang_Mask`) VALUES
 (900300, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 0, 4, 0, 0, 0, 0, 15, 3735, 0, 0, 'DKB: 2 Rune Weapons', 0x003F3F),
 (900301, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 0, 4, 0, 0, 0, 0, 15, 3735, 0, 0, 'DKB: Double Cast', 0x003F3F),
-(900302, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 50, 1, 0, 108, 0, 0, 0x1000000, 0, 15, 3547, 0, 0, 'DKB: HS +50%', 0x003F3F),
+(900302, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 25, 1, 0, 108, 0, 0, 0x1000000, 0, 15, 3547, 0, 0, 'DKB: HS +25%', 0x003F3F),
 (900303, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 9, 1, 0, 107, 17, 0, 0x1000000, 0, 15, 3547, 0, 0, 'DKB: HS +9 Targets', 0x003F3F),
 (900304, 0x10000040, 0, 0, 0x10000000, 1, 21, 1, -1, 6, 0, 0, 1, 0, 4, 0, 0, 0, 0, 15, 136, 0, 0, 'DKB: DC Proc', 0x003F3F),
 (900305, 0, 0, 0, 0, 1, 0, 1, -1, 2, 0, 0, 6, 0, 0, 0, 0, 0, 0, 15, 3547, 1, 0, 'HS Bounce', 0x003F3F),
@@ -27,9 +27,9 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `A
 (900367, 0, 0, 0, 0, 1, 0, 1, -1, 2, 150, 600, 16, 13, 0, 0, 0, 0, 0, 15, 2770, 32, 0, 'Shadow Eruption', 0x003F3F);
 
 -- DK concept spells built 2026-10-08 (operator: "ja neue spells im anschluss bauen").
--- Markers 900306 Bloodworm Burst, 900334/900335 Obliterate +50 % / +9 targets
+-- Markers 900306 Bloodworm Burst, 900334/900335 Obliterate +25 % / +9 targets
 -- (flags1 0x20000, value 10: Obliterate has no chain of its own), 900336 Howling
--- Blast +50 % (flags1 0x2), 900337 Howling Blast -> Frost Fever, 900338 Lichborne
+-- Blast +25 % (flags1 0x2), 900337 Howling Blast -> Frost Fever, 900338 Lichborne
 -- leech, 900340 Improved Icy Talons -> Frozen Strikes, 900369 Ghoul Cleave,
 -- 900371 Risen Army (proc -> 900372: one Army of the Dead ghoul for 5 s, the
 -- summon of 42651 with its SummonProperties 687), 900373 Death and Decay around
@@ -42,9 +42,9 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `CastingTimeIndex`, `DurationIndex`
 (900306, 0x40, 1, 21, 1, -1, 6, 0, 0, 1, 0, 4, 0, 0, 0, 0, 0, 15, 1987, 0, 0, 'Bloodworm Burst', 0x003F3F),
 (900307, 0, 1, 0, 13, -1, 2, 0, 666, 16, 13, 0, 0, 0, 0, 0, 0, 15, 1987, 32, 0, 'Bloodworm Burst', 0x003F3F),
 (900308, 0x80, 1, 804, 1, -1, 6, 0, 0, 1, 0, 4, 0, 0, 0, 0, 0, 15, 1987, 0, 0, 'Bloodworm Fuse', 0x003F3F),
-(900334, 0x40, 1, 21, 1, -1, 6, 0, 50, 1, 0, 108, 0, 0, 0, 0, 0x20000, 15, 2639, 0, 0, 'Obliterate: +50% Damage', 0x003F3F),
+(900334, 0x40, 1, 21, 1, -1, 6, 0, 25, 1, 0, 108, 0, 0, 0, 0, 0x20000, 15, 2639, 0, 0, 'Obliterate: +25% Damage', 0x003F3F),
 (900335, 0x40, 1, 21, 1, -1, 6, 0, 10, 1, 0, 107, 17, 0, 0, 0, 0x20000, 15, 2639, 0, 0, 'Obliterate: +9 Targets', 0x003F3F),
-(900336, 0x40, 1, 21, 1, -1, 6, 0, 50, 1, 0, 108, 0, 0, 0, 0, 0x2, 15, 2131, 0, 0, 'Howling Blast: +50% Damage', 0x003F3F),
+(900336, 0x40, 1, 21, 1, -1, 6, 0, 25, 1, 0, 108, 0, 0, 0, 0, 0x2, 15, 2131, 0, 0, 'Howling Blast: +25% Damage', 0x003F3F),
 (900337, 0x40, 1, 21, 1, -1, 6, 0, 0, 1, 0, 4, 0, 0, 0, 0, 0, 15, 3142, 0, 0, 'Howling Blast: Frost Fever', 0x003F3F),
 (900338, 0x40, 1, 21, 1, -1, 6, 0, 0, 1, 0, 4, 0, 0, 0, 0, 0, 15, 61, 0, 0, 'Lichborne: Leech', 0x003F3F),
 (900339, 0, 1, 1, 1, -1, 6, 0, 0, 1, 0, 4, 0, 0, 0, 0, 0, 15, 61, 32, 0, 'Lichborne Leech', 0x003F3F),
@@ -60,12 +60,13 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `CastingTimeIndex`, `DurationIndex`
 UPDATE `spell_dbc` SET `EffectAuraPeriod_1` = 1000 WHERE `ID` = 900374;
 
 -- procs: 900339 leech (damage done: melee, ranged, spells, ticks), 900341 Frozen
--- Strikes (melee hits 10 %), 900371 Risen Army (melee abilities 10 %)
+-- Strikes (melee hits 10 %), 900371 Risen Army (melee abilities 10 %,
+-- once a second)
 DELETE FROM `spell_proc` WHERE `SpellId` IN (900339, 900341, 900371);
 INSERT INTO `spell_proc` (`SpellId`, `SchoolMask`, `SpellFamilyName`, `SpellFamilyMask0`, `SpellFamilyMask1`, `SpellFamilyMask2`, `ProcFlags`, `SpellTypeMask`, `SpellPhaseMask`, `HitMask`, `AttributesMask`, `DisableEffectsMask`, `ProcsPerMinute`, `Chance`, `Cooldown`, `Charges`) VALUES
 (900339, 0, 0, 0, 0, 0, 0x50154, 1, 2, 0, 0, 0, 0, 100, 0, 0),
 (900341, 0, 0, 0, 0, 0, 0x14, 1, 2, 0, 0, 0, 0, 10, 0, 0),
-(900371, 0, 0, 0, 0, 0, 0x10, 1, 2, 0, 0, 0, 0, 10, 0, 0);
+(900371, 0, 0, 0, 0, 0, 0x10, 1, 2, 0, 0, 0, 0, 10, 1000, 0);
 
 -- 900368: Frost Breath
 DELETE FROM `spell_dbc` WHERE `ID` = 900368;
@@ -107,18 +108,18 @@ INSERT INTO `spell_dbc` (`ID`, `Attributes`, `AttributesEx`, `AttributesEx2`, `A
 (900408, 0, 0, 0, 0, 1, 0, 4, -1, 2, 0, 0, 6, 0, 0, 0, 0, 0, 11, 62, 8, 0, 'Chain Lightning Arc', 0x003F3F, 0, 0, 0, 0, 0, 0, 0),
 (900409, 0x40, 0, 0, 0, 1, 21, 1, -1, 6, 0, -100, 1, 108, 10, 0, 0, 0x1000, 11, 3064, 0, 0, 'Lava Burst: Instant', 0x003F3F, 0, 0, 0, 0, 0, 0, 0);
 
--- Shaman Elemental concept spells built 2026-10-08: Lightning Bolt +50 % / +9
+-- Shaman Elemental concept spells built 2026-10-08: Lightning Bolt +25 % / +9
 -- targets (flags0 0x1, value 10: Lightning Bolt has no chain of its own), Chain
--- Lightning +50 % (flags0 0x2), Lava Burst +50 % / +9 targets (flags1 0x1000),
+-- Lightning +25 % (flags0 0x2), Lava Burst +25 % / +9 targets (flags1 0x1000),
 -- 900415 Elemental Resonance (proc: Nature damage -> 900416 +2 % Fire, Fire
 -- damage -> 900417 +2 % Nature, 5 stacks, 10 s each), 900418 Lightning Shield
 -- -> Chain Lightning (20 %, C++ on the shield's damage spells).
 DELETE FROM `spell_dbc` WHERE `ID` IN (900410, 900411, 900412, 900413, 900414, 900415, 900416, 900417, 900418);
 INSERT INTO `spell_dbc` (`ID`, `Attributes`, `CastingTimeIndex`, `DurationIndex`, `RangeIndex`, `EquippedItemClass`, `Effect_1`, `EffectDieSides_1`, `EffectBasePoints_1`, `ImplicitTargetA_1`, `EffectAura_1`, `EffectMiscValue_1`, `EffectSpellClassMaskA_1`, `EffectSpellClassMaskA_2`, `SpellClassSet`, `SpellIconID`, `SchoolMask`, `CumulativeAura`, `Name_Lang_enUS`, `Name_Lang_Mask`) VALUES
-(900410, 0x40, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0x1, 0, 11, 62, 0, 0, 'Lightning Bolt: +50% Damage', 0x003F3F),
+(900410, 0x40, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0x1, 0, 11, 62, 0, 0, 'Lightning Bolt: +25% Damage', 0x003F3F),
 (900411, 0x40, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0x1, 0, 11, 62, 0, 0, 'Lightning Bolt: +9 Targets', 0x003F3F),
-(900412, 0x40, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0x2, 0, 11, 165, 0, 0, 'Chain Lightning: +50% Damage', 0x003F3F),
-(900413, 0x40, 1, 21, 1, -1, 6, 0, 50, 1, 108, 0, 0, 0x1000, 11, 3064, 0, 0, 'Lava Burst: +50% Damage', 0x003F3F),
+(900412, 0x40, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0x2, 0, 11, 165, 0, 0, 'Chain Lightning: +25% Damage', 0x003F3F),
+(900413, 0x40, 1, 21, 1, -1, 6, 0, 25, 1, 108, 0, 0, 0x1000, 11, 3064, 0, 0, 'Lava Burst: +25% Damage', 0x003F3F),
 (900414, 0x40, 1, 21, 1, -1, 6, 0, 10, 1, 107, 17, 0, 0x1000, 11, 3064, 0, 0, 'Lava Burst: +9 Targets', 0x003F3F),
 (900415, 0x40, 1, 21, 1, -1, 6, 0, 0, 1, 4, 0, 0, 0, 11, 62, 0, 0, 'Elemental Resonance', 0x003F3F),
 (900416, 0, 1, 1, 1, -1, 6, 0, 2, 1, 79, 4, 0, 0, 11, 3064, 4, 5, 'Charged Flames', 0x003F3F),

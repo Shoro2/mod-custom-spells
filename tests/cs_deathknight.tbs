@@ -160,10 +160,10 @@ expect dk spell 47632 casts <= 48
 as gm .unlearn 900300
 as gm .unlearn 900301
 
-log Blood - 900302 Heart Strike +50 %, 900303 +9 targets (a melee chain in front of you; natively 3)
+log Blood - 900302 Heart Strike +25 %, 900303 +9 targets (a melee chain in front of you; natively 3)
 do dk learn 900302
 do dk learn 900303
-expect dk spellmod 55262 damage 100 == 150
+expect dk spellmod 55262 damage 100 == 125
 expect dk spellmod 55262 jumptargets 0 == 9
 spelllog start
 do dk cast 55262 on d1 triggered

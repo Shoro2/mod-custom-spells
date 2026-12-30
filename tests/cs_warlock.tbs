@@ -71,9 +71,9 @@ do wl approach d1
 wait 500ms
 
 # ---------------------------------------------------------------- Affliction
-log Affliction - 900801 CONCEPT Corruption +50 % (a pure DoT: the ticks read the periodic modifier)
+log Affliction - 900801 CONCEPT Corruption +25 % (a pure DoT: the ticks read the periodic modifier)
 do wl learn 900801
-expect wl spellmod 47813 dot 100 == 150
+expect wl spellmod 47813 dot 100 == 125
 as gm .unlearn 900801
 
 log Affliction - 900800 CONCEPT DoT ticks (20 %, 2 s ICD) erupt in Shadow damage AROUND THE DOT TARGET (helper 900803); 900802 DoT ticks (15 %, 3 s ICD) copy the DoT to up to 2 nearby enemies - Corruption on 5 dummies from 23 yd away, statistical (about 30 ticks); a copy is a cast of its own, so the copies are counted as casts (5 + at least 2) - a missed copy damages nobody (the hit-roll trap of cs_priest, bot run 485)
@@ -101,13 +101,13 @@ as gm .unlearn 900800
 as gm .unlearn 900802
 
 # ---------------------------------------------------------------- Destruction
-log Destruction - 900867 Shadow Bolt +50 %, 900866 Shadow Bolt +9 targets (the target and 9 more = 10: jump-target value 0 -> 10)
+log Destruction - 900867 Shadow Bolt +25 %, 900866 Shadow Bolt +9 targets (the target and 9 more = 10: jump-target value 0 -> 10)
 do wl goto -279 150 -423.2
 wait 500ms
 do wl approach d1
 do wl learn 900866
 do wl learn 900867
-expect wl spellmod 47809 damage 100 == 150
+expect wl spellmod 47809 damage 100 == 125
 expect wl spellmod 47809 jumptargets 0 == 10
 spelllog start
 do wl cast 47809 on d1 triggered
@@ -117,11 +117,11 @@ expect wl spell 47809 maxtargets >= 8
 as gm .unlearn 900866
 as gm .unlearn 900867
 
-log Destruction - CONCEPT Chaos Bolt (59172): 900868 +50 %, 900869 cooldown -2 s (12 -> 10 s), 900870 +9 targets (10 in all)
+log Destruction - CONCEPT Chaos Bolt (59172): 900868 +25 %, 900869 cooldown -2 s (12 -> 10 s), 900870 +9 targets (10 in all)
 do wl learn 900868
 do wl learn 900869
 do wl learn 900870
-expect wl spellmod 59172 damage 100 == 150
+expect wl spellmod 59172 damage 100 == 125
 expect wl spellmod 59172 cooldown 12000 == 10000
 expect wl spellmod 59172 jumptargets 0 == 10
 spelllog start

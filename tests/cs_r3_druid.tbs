@@ -41,16 +41,16 @@ log Control - without the passives nothing is modified
 expect dr spellmod 48480 damage 100 == 100
 expect dr spellmod 48570 jumptargets 0 == 0
 
-log Feral tank - 901042 "maul +50% dmg", 901043 "maul +9 targets" (= 10)
+log Feral tank - 901042 "maul +25 % dmg", 901043 "maul +9 targets" (= 10)
 do dr learn 901042
 do dr learn 901043
-expect dr spellmod 48480 damage 100 == 150
+expect dr spellmod 48480 damage 100 == 125
 expect dr spellmod 48480 jumptargets 0 == 10
 
-log Feral dps - 901057 "claw +50% dmg", 901058 "claw +9 targets" (= 10): a Claw in Cat Form chains to the ring in front
+log Feral dps - 901057 "claw +25 % dmg", 901058 "claw +9 targets" (= 10): a Claw in Cat Form chains to the ring in front
 do dr learn 901057
 do dr learn 901058
-expect dr spellmod 48570 damage 100 == 150
+expect dr spellmod 48570 damage 100 == 125
 expect dr spellmod 48570 jumptargets 0 == 10
 do dr cast 768 triggered
 do dr approach d1
@@ -61,10 +61,10 @@ wait 1500ms
 spelllog stop
 expect dr spell 48570 maxtargets >= 6
 
-log Feral dps - 901059 "shred +50% dmg", 901060 "shred +9 targets" (= 10)
+log Feral dps - 901059 "shred +25 % dmg", 901060 "shred +9 targets" (= 10)
 do dr learn 901059
 do dr learn 901060
-expect dr spellmod 48572 damage 100 == 150
+expect dr spellmod 48572 damage 100 == 125
 expect dr spellmod 48572 jumptargets 0 == 10
 
 # ---------------------------------------------------------------- wave 2

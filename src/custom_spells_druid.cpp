@@ -29,7 +29,7 @@ namespace
     {
         // ---- Balance (901006-901032) ----
         SPELL_BAL_LUNAR_FRENZY_PASSIVE     = 901006,
-        SPELL_BAL_LUNAR_FRENZY_BUFF        = 901007, // +1 % damage and haste, 100
+        SPELL_BAL_LUNAR_FRENZY_BUFF        = 901007, // +1 % damage and haste, 30
 
         // ---- Feral tank (901036-901048) ----
         SPELL_FERAL_BEAR_SWIPE_DMG_PASSIVE = 901036, // DBC only
@@ -51,7 +51,7 @@ namespace
     constexpr uint32 SPELL_DRUID_BARKSKIN    = 22812;
     constexpr uint32 SPELL_DRUID_BERSERK     = 50334;
 
-    constexpr uint8  LUNAR_FRENZY_MAX_STACKS = 100;
+    constexpr uint8  LUNAR_FRENZY_MAX_STACKS = 30;  // the aura's CumulativeAura
     constexpr uint8  URSINE_MAX_STACKS       = 100;
     constexpr uint32 URSINE_RAGE_PER_QUAKE   = 1000;  // 100 rage, stored in tenths
     constexpr uint32 THORNS_WOUND_CD_MS      = 5000;  // per target
@@ -532,13 +532,13 @@ class spell_custom_feral_maul_bleed : public SpellScript
 // ============================================================
 //  DRUID BALANCE: 901006 Lunar Frenzy
 //  Concept: while in Moonkin Form killing an enemy enrages you,
-//  increasing your damage and haste by 1 % (100 stacks); at 100 stacks
+//  increasing your damage and haste by 1 % (30 stacks); at 30 stacks
 //  a free instant Starfire at a random enemy in range every 3 sec.
 //  - Kill proc (spell_proc PROC_FLAG_KILL; any killing blow of the
 //    druid, a critter included): in Moonkin Form a stack of 901007
-//    (+1 % damage done, +1 % casting speed per stack, 100 stacks, 60 s,
+//    (+1 % damage done, +1 % casting speed per stack, 30 stacks, 60 s,
 //    each kill renews it without restarting its 3-s tick).
-//  - 901007 ticks every 3 s: at 100 stacks, in combat, in caster or
+//  - 901007 ticks every 3 s: at 30 stacks, in combat, in caster or
 //    Moonkin Form, the highest Starfire rank the druid knows goes off,
 //    triggered (instant, free, it does not touch the druid's own cast),
 //    at a random enemy within Starfire's range, in line of sight and in

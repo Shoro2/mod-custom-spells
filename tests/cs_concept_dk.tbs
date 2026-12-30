@@ -46,10 +46,10 @@ do dk approach d1
 wait 1s
 
 # ---------------------------------------------------------------- Frost
-log Frost - 900334 Obliterate +50 %, 900335 Obliterate +9 targets (= 10: a melee chain in front of you)
+log Frost - 900334 Obliterate +25 %, 900335 Obliterate +9 targets (= 10: a melee chain in front of you)
 do dk learn 900334
 do dk learn 900335
-expect dk spellmod 51425 damage 100 == 150
+expect dk spellmod 51425 damage 100 == 125
 expect dk spellmod 51425 jumptargets 0 == 10
 spelllog start
 do dk cast 51425 on d1 triggered
@@ -57,10 +57,10 @@ wait 1500ms
 spelllog stop
 expect dk spell 51425 maxtargets >= 6
 
-log Frost - 900336 Howling Blast +50 %, 900337 every enemy it hits gets Frost Fever (55095) and Blood Plague (55078; third list 2026-10-31)
+log Frost - 900336 Howling Blast +25 %, 900337 every enemy it hits gets Frost Fever (55095) and Blood Plague (55078; third list 2026-10-31)
 do dk learn 900336
 do dk learn 900337
-expect dk spellmod 51411 damage 100 == 150
+expect dk spellmod 51411 damage 100 == 125
 spelllog start
 do dk cast 51411 on d1 triggered
 wait 1500ms

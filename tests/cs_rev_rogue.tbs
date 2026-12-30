@@ -22,7 +22,7 @@
 # Backstab 48657 (needs you behind the target).
 # New: 900605 Mutilate +9 targets, 900639 Adrenaline Rush: Unleashed (speed
 # 900640, burst 900641), 900642 Killing Spree: Fan of Knives, 900670 / 900671
-# Ambush +9 targets / +50 %, 900672 Shadow Dance: Flow (aura 900673), 900674
+# Ambush +9 targets / +25 %, 900672 Shadow Dance: Flow (aura 900673), 900674
 # Frontal Assault.
 name    Custom spells - Rogue revision 2026-10-08
 timeout 300s
@@ -168,11 +168,11 @@ expect ro spell 51723 targets >= 6
 as gm .unlearn 900642
 
 # ---------------------------------------------------------------- Subtlety
-log Subtlety - 900670 / 900671 Ambush +9 targets (jump targets 0 -> 10, a melee chain in front of you) and +50 % (a triggered Ambush needs no stealth; from the west, behind d1)
+log Subtlety - 900670 / 900671 Ambush +9 targets (jump targets 0 -> 10, a melee chain in front of you) and +25 % (a triggered Ambush needs no stealth; from the west, behind d1)
 do ro learn 900670
 do ro learn 900671
 expect ro spellmod 48691 jumptargets 0 == 10
-expect ro spellmod 48691 damage 100 == 150
+expect ro spellmod 48691 damage 100 == 125
 do ro goto -279 150 -423.2
 wait 300ms
 do ro approach d1

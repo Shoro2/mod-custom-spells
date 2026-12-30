@@ -209,7 +209,8 @@ class spell_custom_global_cleave_proc : public AuraScript
 //  901104: Avoid attack â†’ counter attack
 //  Proc aura: on dodge/parry/block of a melee attack, deal
 //  instant physical damage back to the attacker via helper
-//  spell 901107. Damage = 50% of player's AP.
+//  spell 901107. Damage = 10% of player's AP (50% until 2026-12-30:
+//  one hit was worth more than the tank's own rotation).
 // ============================================================
 class spell_custom_global_counter_attack : public AuraScript
 {
@@ -241,9 +242,9 @@ class spell_custom_global_counter_attack : public AuraScript
         if (!attacker || !attacker->IsAlive() || attacker == player)
             return;
 
-        // Counter damage = 50% of AP
+        // Counter damage = 10% of AP
         int32 counterDamage = static_cast<int32>(
-            player->GetTotalAttackPowerValue(BASE_ATTACK) * 0.5f);
+            player->GetTotalAttackPowerValue(BASE_ATTACK) * 0.1f);
         if (counterDamage <= 0)
             counterDamage = 100; // minimum floor
 

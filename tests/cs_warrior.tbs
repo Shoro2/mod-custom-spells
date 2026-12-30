@@ -74,11 +74,11 @@ expect wa spellmod 47486 cooldown 6000 == 4000
 expect wa spellmod 47486 damage 100 == 100
 as gm .unlearn 900101
 
-log Arms - 900100 Mortal Strike +50 %, 900102 Overpower +50 %
+log Arms - 900100 Mortal Strike +25 %, 900102 Overpower +25 %
 do wa learn 900100
 do wa learn 900102
-expect wa spellmod 47486 damage 100 == 150
-expect wa spellmod 7384 damage 100 == 150
+expect wa spellmod 47486 damage 100 == 125
+expect wa spellmod 7384 damage 100 == 125
 
 log Arms - 900103 Mortal Strike +9 targets (a cleave in front of you)
 do wa learn 900103
@@ -98,7 +98,7 @@ wait 1500ms
 spelllog stop
 expect wa spell 7384 maxtargets >= 6
 
-log Arms - 900106 Critical Execution strike: (666 + 66 % AP) x (1 + 1 % per Paragon level), before armour
+log Arms - 900106 Critical Execution strike: 666 + 66 % AP, before armour (no Paragon bonus since 2026-12-30)
 spelllog start
 do wa cast 900106 on d1 triggered
 wait 1500ms
@@ -106,7 +106,7 @@ spelllog stop
 expect wa spell 900106 hits == 1
 expect wa spell 900106 damage >= 400
 
-log Arms - 900105 a critical ability has a 20 % chance to set off the strike (Primal Instinct 24353 = +1000 % weapon crit)
+log Arms - 900105 a critical ability has a 20 % chance to set off the strike, once every 3 s - 20 crits in 6 s, three strikes at most (Primal Instinct 24353 = +1000 % weapon crit)
 do wa learn 900105
 as gm .aura 24353
 spelllog start
@@ -154,6 +154,7 @@ wait 500ms
 spelllog stop
 expect wa spell 47486 crits >= 15
 expect wa spell 900106 hits >= 1
+expect wa spell 900106 hits <= 3
 as gm .unaura 24353
 as gm .unlearn 900105
 
@@ -190,11 +191,11 @@ wait 1500ms
 spelllog stop
 expect wa spell 1680 maxtargets >= 8
 
-log Fury - 900109 Bloodthirst +50 %, 900111 Whirlwind +50 %
+log Fury - 900109 Bloodthirst +25 %, 900111 Whirlwind +25 %
 do wa learn 900109
 do wa learn 900111
-expect wa spellmod 23881 damage 100 == 150
-expect wa spellmod 1680 damage 100 == 150
+expect wa spellmod 23881 damage 100 == 125
+expect wa spellmod 1680 damage 100 == 125
 
 log Fury - 900110 Bloodthirst +9 targets (a cleave in front of you)
 do wa learn 900110
@@ -269,11 +270,11 @@ do wa cast 2458
 wait 1600ms
 
 # ---------------------------------------------------------------- Protection
-log Protection - 900168 Revenge +50 %, 900171 Thunder Clap +50 %
+log Protection - 900168 Revenge +25 %, 900171 Thunder Clap +25 %
 do wa learn 900168
 do wa learn 900171
-expect wa spellmod 57823 damage 100 == 150
-expect wa spellmod 47502 damage 100 == 150
+expect wa spellmod 57823 damage 100 == 125
+expect wa spellmod 47502 damage 100 == 125
 
 log Protection - 900169 Revenge hits every enemy within 8 yd (from the middle)
 do wa learn 900169

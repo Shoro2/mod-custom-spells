@@ -56,17 +56,17 @@ expect wl spellmod 47864 dot 100 == 100
 expect wl spellmod 47811 jumptargets 0 == 0
 
 # ---------------------------------------------------------------- Affliction
-log Affliction - 900807 "curse of agony +50% dmg" (its ticks), 900808 "drain life +50% damage" (its ticks)
+log Affliction - 900807 "curse of agony +25 % dmg" (its ticks), 900808 "drain life +25 % damage" (its ticks)
 do wl learn 900807
 do wl learn 900808
-expect wl spellmod 47864 dot 100 == 150
-expect wl spellmod 47857 dot 100 == 150
+expect wl spellmod 47864 dot 100 == 125
+expect wl spellmod 47857 dot 100 == 125
 
 # ---------------------------------------------------------------- Destruction
-log Destruction - 900878 "soulfire +50% dmg", 900879 "soulfire +9 targets" (= 10)
+log Destruction - 900878 "soulfire +25 % dmg", 900879 "soulfire +9 targets" (= 10)
 do wl learn 900878
 do wl learn 900879
-expect wl spellmod 47825 damage 100 == 150
+expect wl spellmod 47825 damage 100 == 125
 expect wl spellmod 47825 jumptargets 0 == 10
 spelllog start
 do wl cast 47825 on d1 triggered
@@ -129,8 +129,9 @@ do wl cast 57946 triggered
 wait 500ms
 expect wl aurastacks 900810 == 3
 expect wl spellmod 47813 dot 100 == 130
-# percent modifiers multiply: Curse of Agony +50 % (900807) x 3 stacks +30 % = 1.5 x 1.3
-expect wl spellmod 47864 dot 100 == 195
+# percent modifiers multiply: Curse of Agony +25 % (900807) x 3 stacks +30 % = 1.25 x 1.3
+expect wl spellmod 47864 dot 100 >= 162
+expect wl spellmod 47864 dot 100 <= 163
 expect wl spellmod 47811 dot 100 == 130
 expect wl auramaxduration 900810 == 30000
 
@@ -323,20 +324,20 @@ expect d1 auramaxduration 900884 <= 15000
 expect d1 auraduration 900884 > 3000
 expect d1 auraduration 900884 < 11000
 
-log Destruction - 900881 with Shadow Immolate on the dummy every Incinerate hit adds a stack of Stoked Flames (900882, +50 % Soul Fire damage each): two hits = 2 stacks, the Soul Fire modifier reads 100 + 50 (900878, learned above) + 2 x 50
+log Destruction - 900881 with Shadow Immolate on the dummy every Incinerate hit adds a stack of Stoked Flames (900882, +50 % Soul Fire damage each): two hits = 2 stacks, the Soul Fire modifier reads 1.25 (900878, learned above) x 2
 do wl cast 47838 on d1 triggered
 wait 1500ms
 do wl cast 47838 on d1 triggered
 wait 1500ms
 expect wl aurastacks 900882 == 2
-# multiplying: Soul Fire +50 % (900878, learned above) x 2 stacks +100 % = 1.5 x 2.0
-expect wl spellmod 47825 damage 100 == 300
+# multiplying: Soul Fire +25 % (900878, learned above) x 2 stacks +100 % = 1.25 x 2.0
+expect wl spellmod 47825 damage 100 == 250
 
 log Destruction - 900881 the next Soul Fire uses every stack up
 do wl cast 47825 on d1 triggered
 wait 700ms
 expect wl noaura 900882
-expect wl spellmod 47825 damage 100 == 150
+expect wl spellmod 47825 damage 100 == 125
 
 log Destruction - 900883 a new Immolate on the dummy replaces Shadow Immolate (two DoTs of the family would tick side by side): Immolate back, Shadow Immolate gone
 do wl cast 47811 on d1 triggered

@@ -111,7 +111,7 @@ as gm .unlearn 901101
 do gl cast 47502 triggered
 
 # ---------------------------------------------------------------- 901102
-log Global - 901102 Extra Attack: melee attacks have a 25 % chance (1 sec cooldown) to hit again (helper 901108) - statistical, 25 s of melee
+log Global - 901102 Extra Attack: melee attacks have a 15 % chance (1 sec cooldown) to hit again (helper 901108) - statistical, 25 s of melee
 do gl approach d1
 wait 500ms
 do gl learn 901102
@@ -184,7 +184,7 @@ expect gl spell 901103 targets >= 5
 as gm .unlearn 901103
 
 # ---------------------------------------------------------------- 901104
-log Global - 901104 Counter Attack: an avoided attack (miss, dodge, parry, block) strikes back for 50 % attack power (2 sec cooldown; the warrior's 568 AP: 284) - a level-1 zombie taunted onto the warrior swings at it for 20 s
+log Global - 901104 Counter Attack: an avoided attack (miss, dodge, parry, block) strikes back for 10 % attack power (2 sec cooldown; the warrior's 568 AP: 56) - a level-1 zombie taunted onto the warrior swings at it for 20 s
 do gl learn 901104
 as gm .npc add temp 1501
 pick mob2 creature:1501 near gm
@@ -195,7 +195,8 @@ do gl cast 355 on mob2 triggered
 wait 20s
 spelllog stop
 expect gl spell 901104 hits >= 1
-expect gl spell 901104 damage >= 250
+expect gl spell 901104 damage >= 45
+expect gl spell 901104 damage <= 620
 as gm .unlearn 901104
 do gl cast 47502 triggered
 

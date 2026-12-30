@@ -609,7 +609,6 @@ constexpr uint32 SPELLFAMILY_HUNTER_ID      = 9;
 // ---- Paragon Strike constants ----
 constexpr int32  CUSTOM_BASE_DAMAGE   = 666;
 constexpr float  CUSTOM_AP_COEFF      = 0.66f;   // 66% of Attack Power
-constexpr float  CUSTOM_PARAGON_BONUS = 0.01f;    // +1% damage per Paragon level
 
 // ---- Bladestorm CD Reduction constants ----
 constexpr uint32 SPELL_BLADESTORM     = 46924;
